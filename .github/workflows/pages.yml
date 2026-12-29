@@ -1,0 +1,54 @@
+name: Publish Quizwink
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check script and local assets
+        run: |
+          node --check site/home.js
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          import xml.etree.ElementTree as xml
+          root = Path('site')
+          files = [p for p in root.rglob('*') if p.is_file()]
+          assert not any(p.is_symlink() for p in root.rglob('*'))
+          assert all(p.suffix in {'.html', '.css', '.js', '.svg', '.woff2', '.txt'} for p in files)
+          for f in root.glob('*.svg'):
+              xml.parse(f)
+          for f in [root/'index.html', root/'home.css']:
+              for ref in re.findall(r'(?:src=|href=|url\()"([^"]+)"', f.read_text(encoding='utf-8')):
+                  if not ref.startswith(('https://', '#')) and ref != './':
+                      assert (root/ref).is_file(), ref
+          PY
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v4

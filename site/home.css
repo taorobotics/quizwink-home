@@ -92,6 +92,10 @@ footer{text-align:center;margin-top:auto;color:#5d748c;padding:0 0 24px;font-wei
   .balloon{left:14%}
   .birds{right:13%}
 }
+@media (min-width:791px) and (max-width:880px){
+  .launch{padding-inline:12px}
+  .code{padding-inline:2px}
+}
 @media (max-width:790px){
   :root{--width:min(520px,90%)}
   .projects{grid-template-columns:1fr;gap:24px}
