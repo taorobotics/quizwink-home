@@ -13,11 +13,6 @@ article::before,.ruler{transition:opacity 200ms ease}
   .shop:hover .visit{background:#ffe69c}
 }
 
-/* Stop continuous illustration motion at its current frame instead of jumping back. */
-.animated:not(.moving) :is(.sky,.scene,.pitch-art,.headline,.brand) *,
-.animated .offscreen *{animation-play-state:paused}
-
-
 /* One entrance, starting at the title and finishing with the three scenes. */
 @media (prefers-reduced-motion:no-preference){
   .moving.arrive h1 span{animation:letters 500ms var(--ease) both}
@@ -160,4 +155,10 @@ article,.offer,.school,.spruce,.ribbon,.paper,.mountains,.book-float,.pen-hover,
   46%{opacity:1;transform:translate(325px,124px)}
   48%{opacity:0;transform:translate(340px,114px)}
   100%{opacity:0;transform:translate(340px,114px)}
+}
+
+/* Keep these rules after the animation shorthands, which reset play-state. */
+html.animated:not(.moving) :is(.sky,.scene,.pitch-art,.headline,.brand) *,
+html.animated :is(.sky,.scene,.pitch-art,.headline,.brand).offscreen *{
+  animation-play-state:paused;
 }
