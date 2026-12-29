@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 216">
+ <defs>
+  <linearGradient id="bg" x2=".5" y2="1"><stop stop-color="#fff5c7"/><stop offset=".7" stop-color="#ffe396"/><stop offset="1" stop-color="#ffce67"/></linearGradient>
+  <linearGradient id="metal" x2=".76" y2=".55"><stop stop-color="white"/><stop offset=".65" stop-color="#fffdfa"/><stop offset="1" stop-color="#ffd579"/></linearGradient>
+  <linearGradient id="dark" x2=".25" y2="1"><stop stop-color="#495575"/><stop offset=".66" stop-color="#1b2645"/><stop offset="1" stop-color="#263251"/></linearGradient>
+  <linearGradient id="gold" x2=".5" y2="1"><stop stop-color="#fff768"/><stop offset=".64" stop-color="#ffc000"/><stop offset="1" stop-color="#ff9905"/></linearGradient>
+  <linearGradient id="petal" x2=".7" y2="1"><stop stop-color="#ffafac"/><stop offset=".7" stop-color="#ff767b"/><stop offset="1" stop-color="#ff5449"/></linearGradient>
+  <linearGradient id="blue" x2=".5" y2="1"><stop stop-color="#96bbff"/><stop offset=".5" stop-color="#498aff"/><stop offset="1" stop-color="#2546e1"/></linearGradient>
+  <radialGradient id="shade"><stop stop-color="#ae6700" stop-opacity=".48"/><stop offset="1" stop-color="#e28c11" stop-opacity="0"/></radialGradient>
+  <pattern id="dot" width="16" height="16" patternUnits="userSpaceOnUse"><circle r="1" cx="8" cy="8" fill="#b38928" opacity=".32"/></pattern>
+  <path id="star" d="M0-25C4-9 8-5 24 0 8 4 4 8 0 25-5 8-9 4-25 0-9-6-5-9 0-25Z"/>
+  <rect id="handle" x="-5" y="-5" width="10" height="10" rx="2" fill="#fff" stroke="#2e4884" stroke-width="2.4"/>
+  <path id="flower" d="M0-16C11-36 28-20 16-9C36-8 31 12 15 10C26 27 4 34 0 16C-7 35-25 25-15 9C-34 14-36-10-16-9C-30-25-6-34 0-16Z"/>
+ </defs>
+ <path fill="url(#bg)" d="M0 0h360v216H0z"/>
+ <path fill="url(#dot)" d="M0 0h360v216H0z"/>
+ <ellipse cx="182" cy="185" rx="111" ry="19" fill="url(#shade)"/>
+ <!-- Editable cubic curve with its control handles. -->
+ <g fill="none" stroke-linecap="round">
+  <path d="M19 132C77 141 81 15 168 32S277 167 340 114" stroke="white" stroke-width="6" opacity=".62"/>
+  <path d="M19 132C77 141 81 15 168 32S277 167 340 114" stroke="#4073d4" stroke-width="2.8"/>
+  <path d="m81 15 174 34M17 131l60 10M277 167l63-53" stroke="#4975bb" stroke-width="1.4"/>
+ </g>
+ <use href="#handle" x="19" y="132"/><use href="#handle" x="168" y="32"/><use href="#handle" x="340" y="114"/>
+ <g stroke="#34528f" fill="#fff" stroke-width="2"><circle cx="77" cy="141" r="4"/><circle cx="81" cy="15" r="4"/><circle cx="255" cy="49" r="4"/><circle cx="277" cy="167" r="4"/></g>
+ <g transform="translate(175 109) rotate(-12)">
+  <rect x="-63" y="-57" width="128" height="128" rx="32" fill="#b36b10"/>
+  <rect x="-64" y="-61" width="128" height="128" rx="32" fill="#ffa707"/>
+  <rect x="-65" y="-66" width="128" height="128" rx="32" fill="url(#gold)" stroke="#fff9bd" stroke-width="2"/>
+  <path d="M-38 46-27 0 8-14 29 8 15 42-32 51-5 24A11 11 0 1 0-11 18Z" fill="#ce8407"/>
+  <path d="M-39 40-28-6 7-20 28 2 14 36-33 45-6 18A11 11 0 1 0-12 12Z" fill="url(#dark)"/>
+  <path d="M12-26 21-35Q25-39 29-35L43-21Q47-17 43-13L34-4Z" fill="#151e3d"/>
+  <path d="m20-32 3-3q2-2 6 2l12 13" stroke="#5c6680" fill="none" stroke-width="2"/>
+ </g>
+ <g transform="translate(254 103) rotate(13)">
+  <rect x="-35" y="-30" width="70" height="70" rx="18" fill="#edaf68"/><rect x="-35" y="-36" width="70" height="70" rx="18" fill="url(#metal)" stroke="white" stroke-width="2"/>
+  <use href="#flower" y="2" fill="#b34741"/><use href="#flower" y="-1" fill="url(#petal)"/><circle cy="-1" r="7" fill="#ffd250"/>
+ </g>
+ <g transform="translate(93 120) rotate(-15)"><use href="#star" y="5" fill="#30349e"/><use href="#star" fill="url(#blue)"/></g>
+ <use href="#star" transform="translate(295 51) scale(.45)" fill="#fff"/><use href="#star" transform="translate(70 64) scale(.58)" fill="#fff"/>
+ <path d="m52 178 14-12 14 12-14 12Z" fill="url(#petal)"/>
+ <circle cx="317" cy="162" r="10" fill="url(#blue)"/><circle cx="51" cy="101" r="6" fill="url(#gold)"/>
+</svg>

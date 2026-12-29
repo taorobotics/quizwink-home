@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 216">
+ <defs>
+  <linearGradient id="air" x2="0" y2="1"><stop stop-color="#9fd8ff"/><stop offset=".84" stop-color="#e0f5ff"/><stop offset="1" stop-color="#c6e6fe"/></linearGradient>
+  <linearGradient id="cloth" x2=".2" y2="1"><stop stop-color="#508aff"/><stop offset="1" stop-color="#1841b2"/></linearGradient>
+  <linearGradient id="page"><stop stop-color="#ffefc8"/><stop offset=".35" stop-color="#fffefa"/><stop offset=".5" stop-color="#ffc680"/><stop offset=".61" stop-color="#fff7db"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#d9eb55"/><stop offset=".55" stop-color="#94ce4b"/><stop offset="1" stop-color="#3ca57a"/></linearGradient>
+  <linearGradient id="wood" x2="1" y2=".4"><stop stop-color="#55c897"/><stop offset="1" stop-color="#087b78"/></linearGradient>
+  <linearGradient id="water" x2="0" y2="1"><stop stop-color="#82e9ff"/><stop offset=".46" stop-color="#2bbbea"/><stop offset="1" stop-color="#3286eb"/></linearGradient>
+  <radialGradient id="sun" cx=".4" cy=".26" r=".75"><stop stop-color="#fffab1"/><stop offset=".65" stop-color="#ffe46b"/><stop offset="1" stop-color="#ffb932"/></radialGradient>
+  <radialGradient id="shade"><stop stop-color="#4469b9" stop-opacity=".37"/><stop offset="1" stop-color="#5087ce" stop-opacity="0"/></radialGradient>
+  <g id="tree">
+   <path d="M0-2v-12" stroke="#95723f" stroke-width="3"/>
+   <path d="M0-52Q-20-15-10-10Q0-5 11-10Q17-14 0-52" fill="url(#wood)"/>
+   <path d="M0-52Q-19-14-10-10L-1-9Z" fill="#a6e556" opacity=".45"/>
+  </g>
+  <g id="flower"><path d="M0 4v4" stroke="#0b9157"/><path d="M0 2v-4M-2 0h4" stroke="white" stroke-width="3" stroke-linecap="round"/><circle r="1.5" fill="#ffae00"/></g>
+ </defs>
+ <path fill="url(#air)" d="M0 0h360v216H0z"/>
+ <circle cx="227" cy="56" r="36" fill="#fffaca" opacity=".27"/><circle cx="227" cy="56" r="28" fill="url(#sun)"/>
+ <g fill="white">
+  <path d="M-5 87q9-20 29-16C25 44 64 39 75 69Q91 58 99 78Q110 76 115 87Z"/>
+  <path d="M281 71q2-12 18-13q8-21 25-17c8 1 14 8 16 16q18-4 24 14Z"/>
+  <path d="M53 40q6-8 15-8q12-24 33-5q14-3 20 13Z" opacity=".64"/>
+ </g>
+ <path d="M126 36q8-2 13 6 3-8 12-9M159 21q6-1 9 4 4-5 9-5M279 33q6-1 9 5 4-6 9-6" fill="none" stroke="#418bc2" stroke-width="2.4" stroke-linecap="round"/>
+ <ellipse cx="182" cy="187" rx="154" ry="20" fill="url(#shade)"/>
+ <!-- A bound blue cover, warm paper edges and bookmark. -->
+ <path d="M24 157 56 115 180 133 304 115 336 157Q339 164 332 166L204 187Q179 206 155 187L28 166Q20 165 24 157" fill="#163e96"/>
+ <path d="M24 157 58 110H302L336 157Q337 160 331 161L202 182Q180 201 158 182L29 161Q23 161 24 157" fill="url(#cloth)" stroke="#619ffd" stroke-width="2"/>
+ <path d="M37 154 61 112 180 136 300 111 323 154Q219 156 180 180Q124 153 37 154" fill="url(#page)" stroke="#c99658" stroke-width=".8"/>
+ <g stroke="#deac6e" fill="none" opacity=".77">
+  <path d="M39 151Q138 151 180 177Q220 151 321 151M41 147Q133 147 180 173Q225 146 319 147M44 143Q126 139 180 169Q233 139 317 143"/>
+ </g>
+ <path d="M215 163l14-5 18 28-11-1-7 7Z" fill="#ff7645"/>
+ <path d="M42 136Q69 102 65 93Q121 89 180 128Q240 90 295 94Q292 103 318 136Q238 131 180 168Q116 131 42 136" fill="url(#page)" stroke="#fff" stroke-width="3"/>
+ <!-- A miniature landscape grows out of the spread. -->
+ <path d="M104 112 147 73 160 79 195 46 235 88 247 77 281 111Z" fill="#699fdd"/>
+ <path d="M170 70 195 46 222 75 199 62 193 68 186 62Z" fill="#fff"/>
+ <path d="m195 46 4 16 23 13-8 1 21 12-22 15Z" fill="#387ac4" opacity=".67"/>
+ <path d="M101 108q31-36 64-17 28 16 48 0t60 3l28 28-123 21Z" fill="#57babb"/>
+ <path d="M56 126q34-51 96-27 36 15 77-4 40-19 75 31-70 0-124 34-61-35-124-34" fill="url(#hill)"/>
+ <path d="M62 125q51-28 119 8 57-34 118-7-55 2-119 34-63-31-118-35" fill="#c9df51"/>
+ <path d="M179 105q42 0 29 11t-31 9q-23 2-6 7l27 8q6 4 3 9l-21 11-28-14q-25-23 32-27t-5-14" fill="url(#water)"/>
+ <path d="M198 110q20 6-16 12t-25 16M180 143q12 2 9 7" fill="none" stroke="#dcfaff" stroke-width="2.8" stroke-linecap="round"/>
+ <use href="#tree" transform="translate(83 115) scale(.67)"/><use href="#tree" transform="translate(97 112) scale(.9)"/>
+ <!-- Schoolhouse -->
+ <path d="M111 83h47v28h-47z" fill="#fff4d7"/><path d="M111 83h47v6h-47z" fill="#f4c174"/>
+ <path d="M102 85l9-17h48l11 17Z" fill="#ff7b36"/><path d="M132 51h2v14h-2z" fill="#564f49"/><path d="M133 47q7 3 16 1l-2 4 2 4q-9 2-16-1Z" fill="#fa5151"/>
+ <path d="M123 71l10-11 11 11v40h-21z" fill="#fff9e8"/><path d="M120 72l13-13 14 13" stroke="#dd4f2f" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <circle cx="133" cy="77" r="6.4" fill="#ffd060"/><circle cx="133" cy="77" r="5" fill="#fff"/>
+ <path d="M133 73v4l3 1" stroke="#34465d" fill="none"/>
+ <path d="M114 92h6v11h-6zM147 92h7v11h-7zM128 111V98a5.5 5.5 0 0111 0v13" fill="#4985a6"/>
+ <path d="M99 115q28-9 56-4l9 5Z" fill="#9fd745"/>
+ <use href="#tree" transform="translate(247 109) scale(.82)"/><use href="#tree" transform="translate(274 117) scale(.78)"/>
+ <use href="#tree" transform="translate(262 118) scale(1.21)"/><use href="#tree" transform="translate(232 118) scale(.54)"/>
+ <use href="#tree" transform="translate(105 125) scale(.55)"/>
+ <use href="#flower" x="89" y="118"/><use href="#flower" x="116" y="125"/><use href="#flower" x="127" y="121"/><use href="#flower" x="208" y="130"/><use href="#flower" x="221" y="125"/><use href="#flower" x="256" y="122"/>
+</svg>
