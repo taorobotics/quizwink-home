@@ -20,10 +20,20 @@ python -m http.server 8080 --bind 127.0.0.1 --directory site
 
 页面使用原生 HTML、CSS、JavaScript 和 SVG。字体和插图都来自站内，关闭 JavaScript 后仍可访问三个工具和源码。推送至 `main` 后，GitHub Actions 只发布 `site/` 目录。
 
+## 插图与字体
+
+鼠标移到插图上，可以看到书页展开、钢笔图标和户型图的分层效果。手机滚动到每幅插图时会播放一次入场动画。页头的暂停键会记住选择，也可以在系统设置中开启“减少动态效果”。
+
+插图图层在 [index.html](site/index.html) 内，动画在 [motion.css](site/motion.css) 中。页面只加载当前语言需要的字体。修改中日文文案后，可用 FontTools 和 Brotli 重新生成字体子集。将可变字体 `NotoSansSC.ttf`、`NotoSansTC.ttf`、`NotoSansJP.ttf` 放在同一目录后运行以下命令。
+
+```sh
+python tools/subset_fonts.py /path/to/fonts
+```
+
 ## 赞助商
 
 [LinoRoute API 中转站](https://linoroute.com/)　·　[LinoRoute AI 代充](https://shop.linoroute.com/)
 
 ## 许可
 
-原创代码和插图采用 [MIT](LICENSE)。[Manrope](site/fonts/OFL-Manrope.txt) 与 [Noto Sans SC](site/fonts/OFL-NotoSansSC.txt) 字体按各自的 SIL OFL 1.1 授权。GitHub 图标来自 [SVG Picker 收录的 TheSVG](https://thesvg.org/icon/github)，品牌标志归各自权利人所有。
+原创代码和插图采用 [MIT](LICENSE)。[Manrope](site/fonts/OFL-Manrope.txt) 与 [Noto Sans SC、TC、JP](site/fonts/OFL-NotoSansSC.txt) 字体按各自的 SIL OFL 1.1 授权。GitHub 图标来自 [SVG Picker 收录的 TheSVG](https://thesvg.org/icon/github)。LinoRoute 赞助插图沿用 [SVG Picker](https://github.com/taorobotics/svg-picker) 中的品牌素材，品牌标志归各自权利人所有。

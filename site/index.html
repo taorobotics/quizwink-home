@@ -4,26 +4,44 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Quizwink 开源工具箱，收录九年义务教育·书架、SVG Picker 和 Lino CAD。在线读课本、查找 SVG 图标、绘制户型图。">
-  <meta name="theme-color" content="#ccecff">
+  <meta name="theme-color" content="#a8dfff">
   <meta property="og:title" content="Quizwink · 开源工具箱">
   <meta property="og:description" content="读课本、找图标、画户型，在浏览器里就能完成。">
   <title>Quizwink · 开源工具箱</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="motion.css">
   <script defer src="home.js"></script>
 </head>
 <body>
   <div class="sky" aria-hidden="true">
-    <img class="cloud left" src="cloud.svg" width="500" height="204" alt="">
-    <img class="cloud right" src="cloud.svg" width="500" height="204" alt="">
-    <svg class="birds" viewBox="0 0 150 65" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round">
-      <path d="M4 16q14-3 22 10Q32 9 48 7m34 38q17 1 24 14 8-16 26-14M110 8q9-2 14 6 5-8 15-8"/>
+    <img class="cloud distant" src="cloud.svg" width="620" height="260" alt="">
+    <img class="cloud right" src="cloud.svg" width="620" height="260" alt="">
+    <img class="cloud left" src="cloud.svg" width="620" height="260" alt="">
+    <div class="balloon"><img src="balloon.svg" width="88" height="116" alt=""></div>
+    <svg class="birds" viewBox="0 0 194 82" fill="none" stroke="white" stroke-width="4" stroke-linecap="round">
+      <path d="M16 55q16-5 29 9c3-11 13-20 24-22"/>
+      <path d="M91 22q14-2 24 10 5-13 22-15"/>
+      <path d="M142 60q10-1 16 6 5-11 16-12"/>
     </svg>
-    <img class="balloon" src="balloon.svg" width="87" height="113" alt="">
   </div>
   <header>
-    <a class="brand" href="./" aria-label="Quizwink"><img src="mark.svg" width="40" height="40" alt="">Quizwink</a>
+    <a class="brand" href="./" aria-label="Quizwink">
+      <svg aria-hidden="true" width="40" height="40" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+        <defs><linearGradient id="blue" x2=".25" y2="1"><stop stop-color="#2686fa"/><stop offset="1" stop-color="#0954cf"/></linearGradient></defs>
+        <path d="M42 29Q45 24 44 19C42 7 31 1 20 3 7 5 1 15 3 28c2 12 14 19 26 15q5-2 9 1l5 2c2 1 3-1 2-3q-5-8-3-14" fill="url(#blue)"/>
+        <ellipse class="wink" cx="16" cy="20" rx="2.35" ry="3.4" fill="white"/>
+        <path d="M26 20q3.5-5 7 0M15 28q8 8 17-1" stroke="white" stroke-width="3.2" stroke-linecap="round"/>
+      </svg>
+      Quizwink
+    </a>
     <div class="tools">
+      <button class="motion-switch" hidden type="button" aria-label="暂停动效" title="暂停动效">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path class="pause" d="M6 6a2 2 0 0 1 4 0v12a2 2 0 0 1-4 0Zm8 0a2 2 0 0 1 4 0v12a2 2 0 0 1-4 0Z"/>
+          <path class="play" d="M6 5.7A1.8 1.8 0 0 1 8.7 4L20 10.6a1.7 1.7 0 0 1 0 2.8L8.7 20A1.8 1.8 0 0 1 6 18.3Z"/>
+        </svg>
+      </button>
       <label class="language">
         <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M3 12h18"/></svg>
         <select aria-label="语言 / Language"><option value="zh-CN">简体中文</option><option value="zh-Hant">繁體中文</option><option value="en">English</option><option value="ja">日本語</option></select>
@@ -33,54 +51,386 @@
   </header>
   <main>
     <section class="intro">
-      <h1 data-i="title">开源工具箱</h1>
+      <div class="headline">
+        <svg class="twinkle" aria-hidden="true" width="52" height="52" viewBox="0 0 52 52">
+          <path d="M27 9c3 13 5 16 18 19-13 2-15 6-18 19-3-13-6-17-19-19C21 25 24 22 27 9Z" fill="#ffc94b" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M8 0Q9 7 16 8Q9 9 8 16Q7 9 0 8Q7 7 8 0Z" fill="white"/>
+        </svg>
+        <h1 data-i="title">开源工具箱</h1>
+        <svg class="rays" aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="#ffb627" stroke-width="6" stroke-linecap="round">
+          <path d="M7 20 14 5M19 26l16-12M26 37l14-1"/>
+        </svg>
+      </div>
       <p data-i="lead">读课本、找图标、画户型，打开浏览器就能用。</p>
     </section>
     <div class="projects">
       <article class="edu">
-        <div class="scene"><img width="360" height="216" src="books.svg" alt=""></div>
+        <div class="scene">
+          <svg class="poster" aria-hidden="true" viewBox="0 0 360 216" fill="none" xmlns="http://www.w3.org/2000/svg">
+           <defs>
+            <linearGradient id="book-air" x2="0" y2="1"><stop stop-color="#9fd8ff"/><stop offset=".84" stop-color="#e0f5ff"/><stop offset="1" stop-color="#c6e6fe"/></linearGradient>
+            <linearGradient id="book-cloth" x2=".2" y2="1"><stop stop-color="#508aff"/><stop offset="1" stop-color="#1841b2"/></linearGradient>
+            <linearGradient id="book-page"><stop stop-color="#ffefc8"/><stop offset=".35" stop-color="#fffefa"/><stop offset=".5" stop-color="#ffc680"/><stop offset=".61" stop-color="#fff7db"/><stop offset="1" stop-color="#fff"/></linearGradient>
+            <linearGradient id="book-hill" x2="0" y2="1"><stop stop-color="#d9eb55"/><stop offset=".55" stop-color="#94ce4b"/><stop offset="1" stop-color="#3ca57a"/></linearGradient>
+            <linearGradient id="book-wood" x2="1" y2=".4"><stop stop-color="#55c897"/><stop offset="1" stop-color="#087b78"/></linearGradient>
+            <linearGradient id="book-water" x2="0" y2="1"><stop stop-color="#82e9ff"/><stop offset=".46" stop-color="#2bbbea"/><stop offset="1" stop-color="#3286eb"/></linearGradient>
+            <radialGradient id="book-sun" cx=".4" cy=".26" r=".75"><stop stop-color="#fffab1"/><stop offset=".65" stop-color="#ffe46b"/><stop offset="1" stop-color="#ffb932"/></radialGradient>
+            <radialGradient id="book-shade"><stop stop-color="#4469b9" stop-opacity=".37"/><stop offset="1" stop-color="#5087ce" stop-opacity="0"/></radialGradient>
+            <g id="book-tree">
+             <path d="M0-2v-12" stroke="#95723f" stroke-width="3"/>
+             <path d="M0-52Q-20-15-10-10Q0-5 11-10Q17-14 0-52" fill="url(#book-wood)"/>
+             <path d="M0-52Q-19-14-10-10L-1-9Z" fill="#a6e556" opacity=".45"/>
+            </g>
+            <g id="book-flower"><path d="M0 4v4" stroke="#0b9157"/><path d="M0 2v-4M-2 0h4" stroke="white" stroke-width="3" stroke-linecap="round"/><circle r="1.5" fill="#ffae00"/></g>
+           </defs>
+           <g class="sunrise" data-depth="12">
+           <circle cx="227" cy="56" r="36" fill="#fffaca" opacity=".27"/><circle cx="227" cy="56" r="28" fill="url(#book-sun)"/>
+            <path d="M227 17v-7M206 23l-4-6M248 23l4-6m9 19 6-3m-2 23h7m-13 20 7 4" stroke="#fff9cd" stroke-width="4" stroke-linecap="round"/>
+           </g>
+           <g class="school-clouds">
+           <g fill="white">
+            <path d="M-5 87q9-20 29-16C25 44 64 39 75 69Q91 58 99 78Q110 76 115 87Z"/>
+            <path d="M281 71q2-12 18-13q8-21 25-17c8 1 14 8 16 16q18-4 24 14Z"/>
+            <path d="M53 40q6-8 15-8q12-24 33-5q14-3 20 13Z" opacity=".64"/>
+           </g>
+           </g>
+           <g class="swallows" data-depth="14">
+           <path d="M126 36q8-2 13 6 3-8 12-9M159 21q6-1 9 4 4-5 9-5M279 33q6-1 9 5 4-6 9-6" fill="none" stroke="#418bc2" stroke-width="2.4" stroke-linecap="round"/>
+           </g>
+           <ellipse cx="182" cy="187" rx="154" ry="20" fill="url(#book-shade)"/>
+           <g class="book-float" data-depth="5">
+           <!-- A bound blue cover, warm paper edges and bookmark. -->
+           <path d="M24 157 56 115 180 133 304 115 336 157Q339 164 332 166L204 187Q179 206 155 187L28 166Q20 165 24 157" fill="#163e96"/>
+           <path d="M24 157 58 110H302L336 157Q337 160 331 161L202 182Q180 201 158 182L29 161Q23 161 24 157" fill="url(#book-cloth)" stroke="#619ffd" stroke-width="2"/>
+           <path d="M37 154 61 112 180 136 300 111 323 154Q219 156 180 180Q124 153 37 154" fill="url(#book-page)" stroke="#c99658" stroke-width=".8"/>
+           <g stroke="#deac6e" fill="none" opacity=".77">
+            <path d="M39 151Q138 151 180 177Q220 151 321 151M41 147Q133 147 180 173Q225 146 319 147M44 143Q126 139 180 169Q233 139 317 143"/>
+           </g>
+            <g class="ribbon">
+           <path d="M215 163l14-5 18 28-11-1-7 7Z" fill="#ff7645"/>
+            </g>
+            <g class="paper">
+             <path d="M42 144Q109 118 180 164Q239 120 318 144Q235 138 180 174Q116 140 42 144" fill="#fff7e5" stroke="#e6ba7b"/>
+            </g>
+            <g class="spread">
+           <path d="M42 136Q69 102 65 93Q121 89 180 128Q240 90 295 94Q292 103 318 136Q238 131 180 168Q116 131 42 136" fill="url(#book-page)" stroke="#fff" stroke-width="3"/>
+             <g class="mountains" data-depth="3">
+           <!-- A miniature landscape grows out of the spread. -->
+           <path d="M104 112 147 73 160 79 195 46 235 88 247 77 281 111Z" fill="#699fdd"/>
+           <path d="M170 70 195 46 222 75 199 62 193 68 186 62Z" fill="#fff"/>
+           <path d="m195 46 4 16 23 13-8 1 21 12-22 15Z" fill="#387ac4" opacity=".67"/>
+           <path d="M101 108q31-36 64-17 28 16 48 0t60 3l28 28-123 21Z" fill="#57babb"/>
+             </g>
+           <path d="M56 126q34-51 96-27 36 15 77-4 40-19 75 31-70 0-124 34-61-35-124-34" fill="url(#book-hill)"/>
+           <path d="M62 125q51-28 119 8 57-34 118-7-55 2-119 34-63-31-118-35" fill="#c9df51"/>
+           <path d="M179 105q42 0 29 11t-31 9q-23 2-6 7l27 8q6 4 3 9l-21 11-28-14q-25-23 32-27t-5-14" fill="url(#book-water)"/>
+           <path d="M198 110q20 6-16 12t-25 16M180 143q12 2 9 7" fill="none" stroke="#dcfaff" stroke-width="2.8" stroke-linecap="round"/>
+             <g class="pines">
+           <use href="#book-tree" transform="translate(83 115) scale(.67)"/><use href="#book-tree" transform="translate(97 112) scale(.9)"/>
+             </g>
+             <g class="school">
+           <!-- Schoolhouse -->
+           <path d="M111 83h47v28h-47z" fill="#fff4d7"/><path d="M111 83h47v6h-47z" fill="#f4c174"/>
+           <path d="M102 85l9-17h48l11 17Z" fill="#ff7b36"/><path d="M132 51h2v14h-2z" fill="#564f49"/><path d="M133 47q7 3 16 1l-2 4 2 4q-9 2-16-1Z" fill="#fa5151"/>
+           <path d="M123 71l10-11 11 11v40h-21z" fill="#fff9e8"/><path d="M120 72l13-13 14 13" stroke="#dd4f2f" stroke-width="5" fill="none" stroke-linecap="round"/>
+           <circle cx="133" cy="77" r="6.4" fill="#ffd060"/><circle cx="133" cy="77" r="5" fill="#fff"/>
+           <path d="M133 73v4l3 1" stroke="#34465d" fill="none"/>
+           <path d="M114 92h6v11h-6zM147 92h7v11h-7zM128 111V98a5.5 5.5 0 0111 0v13" fill="#4985a6"/>
+             </g>
+           <path d="M99 115q28-9 56-4l9 5Z" fill="#9fd745"/>
+             <g class="spruce">
+           <use href="#book-tree" transform="translate(247 109) scale(.82)"/><use href="#book-tree" transform="translate(274 117) scale(.78)"/>
+           <use href="#book-tree" transform="translate(262 118) scale(1.21)"/><use href="#book-tree" transform="translate(232 118) scale(.54)"/>
+           <use href="#book-tree" transform="translate(105 125) scale(.55)"/>
+             </g>
+             <g class="meadow">
+           <use href="#book-flower" x="89" y="118"/><use href="#book-flower" x="116" y="125"/><use href="#book-flower" x="127" y="121"/><use href="#book-flower" x="208" y="130"/><use href="#book-flower" x="221" y="125"/><use href="#book-flower" x="256" y="122"/>
+             </g>
+            </g>
+           </g>
+          </svg>
+        </div>
         <div class="details">
           <h2 id="edu" data-i="book">九年义务教育<span class="dot">·</span>书架</h2>
-          <p data-i="edu">按年级和学科找课本，体验互动插图和双人同屏单词 PK。</p>
+          <p data-i="edu">按年级和学科查课本，<br>体验互动插图和双人单词 PK。</p>
           <div class="actions">
-            <a class="launch" href="https://taorobotics.github.io/AI_Education/" aria-labelledby="edu edu-action" data-site="edu"><span id="edu-action" data-i="eduCTA">打开书架</span></a>
+            <a class="launch" href="https://taorobotics.github.io/AI_Education/" aria-labelledby="edu edu-action" data-site="edu"><span class="button-face"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 6C9 4 5 4 2 5v14q5-1.8 10 1 5-2.8 10-1V5q-5-1.8-10 1Zm0 0v14"/></svg><span id="edu-action" data-i="eduCTA">打开书架</span></span></a>
             <a class="code" href="https://github.com/taorobotics/AI_Education" aria-labelledby="edu edu-code"><svg aria-hidden="true" width="19" height="19"><use href="#code"/></svg><span id="edu-code" data-i="source">源码</span></a>
           </div>
         </div>
       </article>
       <article class="svg">
-        <div class="scene"><img width="360" height="216" src="picker.svg" alt=""></div>
+        <div class="scene">
+          <svg class="poster" aria-hidden="true" viewBox="0 0 360 216" fill="none" xmlns="http://www.w3.org/2000/svg">
+           <defs>
+            <linearGradient id="pen-bg" x2=".5" y2="1"><stop stop-color="#fff5c7"/><stop offset=".7" stop-color="#ffe396"/><stop offset="1" stop-color="#ffce67"/></linearGradient>
+            <linearGradient id="pen-metal" x2=".76" y2=".55"><stop stop-color="white"/><stop offset=".65" stop-color="#fffdfa"/><stop offset="1" stop-color="#ffd579"/></linearGradient>
+            <linearGradient id="pen-dark" x2=".25" y2="1"><stop stop-color="#495575"/><stop offset=".66" stop-color="#1b2645"/><stop offset="1" stop-color="#263251"/></linearGradient>
+            <linearGradient id="pen-gold" x2=".5" y2="1"><stop stop-color="#fff768"/><stop offset=".64" stop-color="#ffc000"/><stop offset="1" stop-color="#ff9905"/></linearGradient>
+            <linearGradient id="pen-petal" x2=".7" y2="1"><stop stop-color="#ffafac"/><stop offset=".7" stop-color="#ff767b"/><stop offset="1" stop-color="#ff5449"/></linearGradient>
+            <linearGradient id="pen-blue" x2=".5" y2="1"><stop stop-color="#96bbff"/><stop offset=".5" stop-color="#498aff"/><stop offset="1" stop-color="#2546e1"/></linearGradient>
+            <radialGradient id="pen-shade"><stop stop-color="#ae6700" stop-opacity=".48"/><stop offset="1" stop-color="#e28c11" stop-opacity="0"/></radialGradient>
+            <pattern id="pen-dot" width="16" height="16" patternUnits="userSpaceOnUse"><circle r="1" cx="8" cy="8" fill="#b38928" opacity=".32"/></pattern>
+            <path id="pen-star" d="M0-25C4-9 8-5 24 0 8 4 4 8 0 25-5 8-9 4-25 0-9-6-5-9 0-25Z"/>
+            <rect id="pen-handle" x="-5" y="-5" width="10" height="10" rx="2" fill="#fff" stroke="#2e4884" stroke-width="2.4"/>
+            <path id="pen-flower" d="M0-16C11-36 28-20 16-9C36-8 31 12 15 10C26 27 4 34 0 16C-7 35-25 25-15 9C-34 14-36-10-16-9C-30-25-6-34 0-16Z"/>
+           </defs>
+           <ellipse cx="182" cy="185" rx="111" ry="19" fill="url(#pen-shade)"/>
+           <g class="bezier">
+           <!-- Editable cubic curve with its control handles. -->
+           <g fill="none" stroke-linecap="round">
+            <path d="M19 132C77 141 81 15 168 32S277 167 340 114" stroke="white" stroke-width="6" opacity=".62"/>
+            <path d="M19 132C77 141 81 15 168 32S277 167 340 114" stroke="#4073d4" stroke-width="2.8"/>
+            <path d="m81 15 174 34M17 131l60 10M277 167l63-53" stroke="#4975bb" stroke-width="1.4"/>
+           </g>
+           <use href="#pen-handle" x="19" y="132"/><use href="#pen-handle" x="168" y="32"/><use href="#pen-handle" x="340" y="114"/>
+           <g stroke="#34528f" fill="#fff" stroke-width="2"><circle cx="77" cy="141" r="4"/><circle cx="81" cy="15" r="4"/><circle cx="255" cy="49" r="4"/><circle cx="277" cy="167" r="4"/></g>
+            <g class="pen-light" opacity="0"><circle r="10" fill="#568cff" opacity=".35"/><circle r="5" fill="white" stroke="#3159d6" stroke-width="2"/></g>
+           </g>
+           <g class="pen-hover" data-depth="7">
+            <g class="nib">
+           <g transform="translate(175 109) rotate(-12)">
+            <rect x="-63" y="-57" width="128" height="128" rx="32" fill="#b36b10"/>
+            <rect x="-64" y="-61" width="128" height="128" rx="32" fill="#ffa707"/>
+            <rect x="-65" y="-66" width="128" height="128" rx="32" fill="url(#pen-gold)" stroke="#fff9bd" stroke-width="2"/>
+            <path d="M-38 46-27 0 8-14 29 8 15 42-32 51-5 24A11 11 0 1 0-11 18Z" fill="#ce8407"/>
+            <path d="M-39 40-28-6 7-20 28 2 14 36-33 45-6 18A11 11 0 1 0-12 12Z" fill="url(#pen-dark)"/>
+            <path d="M12-26 21-35Q25-39 29-35L43-21Q47-17 43-13L34-4Z" fill="#151e3d"/>
+            <path d="m20-32 3-3q2-2 6 2l12 13" stroke="#5c6680" fill="none" stroke-width="2"/>
+           </g>
+            </g>
+           </g>
+           <g class="petal-hover" data-depth="13">
+            <g class="flower">
+           <g transform="translate(254 103) rotate(13)">
+            <rect x="-35" y="-30" width="70" height="70" rx="18" fill="#edaf68"/><rect x="-35" y="-36" width="70" height="70" rx="18" fill="url(#pen-metal)" stroke="white" stroke-width="2"/>
+            <use href="#pen-flower" y="2" fill="#b34741"/><use href="#pen-flower" y="-1" fill="url(#pen-petal)"/><circle cy="-1" r="7" fill="#ffd250"/>
+           </g>
+            </g>
+           </g>
+           <g class="blue-star" data-depth="17">
+           <g transform="translate(93 120) rotate(-15)"><use href="#pen-star" y="5" fill="#30349e"/><use href="#pen-star" fill="url(#pen-blue)"/></g>
+           </g>
+           <g class="starlets">
+           <use href="#pen-star" transform="translate(295 51) scale(.45)" fill="#fff"/><use href="#pen-star" transform="translate(70 64) scale(.58)" fill="#fff"/>
+           </g>
+           <g class="beads" data-depth="-7">
+           <path d="m52 178 14-12 14 12-14 12Z" fill="url(#pen-petal)"/>
+           <circle cx="317" cy="162" r="10" fill="url(#pen-blue)"/><circle cx="51" cy="101" r="6" fill="url(#pen-gold)"/>
+           </g>
+          </svg>
+        </div>
         <div class="details">
           <h2 id="svg">SVG Picker</h2>
-          <p data-i="svg">搜索品牌标志和界面图标，复制 SVG 代码或批量下载。</p>
+          <p data-i="svg">搜索品牌标志和界面图标，<br>复制 SVG 代码或批量下载。</p>
           <div class="actions">
-            <a class="launch" href="https://taorobotics.github.io/svg-picker/" aria-labelledby="svg svg-action" data-site="svg"><span id="svg-action" data-i="svgCTA">查找图标</span></a>
+            <a class="launch" href="https://taorobotics.github.io/svg-picker/" aria-labelledby="svg svg-action" data-site="svg"><span class="button-face"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.7"/><circle cx="17.5" cy="6.5" r="3.5"/><rect x="14" y="14" width="7" height="7" rx="1.7"/><path d="m6.5 13 4 8h-8z"/></svg><span id="svg-action" data-i="svgCTA">查找图标</span></span></a>
             <a class="code" href="https://github.com/taorobotics/svg-picker" aria-labelledby="svg svg-code"><svg aria-hidden="true" width="19" height="19"><use href="#code"/></svg><span id="svg-code" data-i="source">源码</span></a>
           </div>
         </div>
       </article>
       <article class="cad">
-        <div class="scene"><img width="360" height="216" src="cad.svg" alt=""></div>
+        <div class="scene">
+          <svg class="poster" aria-hidden="true" viewBox="0 0 360 216" fill="none" xmlns="http://www.w3.org/2000/svg">
+           <defs>
+            <linearGradient id="room-bg" x2=".4" y2="1"><stop stop-color="#d7fbef"/><stop offset="1" stop-color="#90ddd6"/></linearGradient>
+            <linearGradient id="room-wall" x2=".12" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#c7e9e5"/></linearGradient>
+            <linearGradient id="room-oak" x2=".4" y2="1"><stop stop-color="#d59c65"/><stop offset=".5" stop-color="#f8ce94"/><stop offset="1" stop-color="#ffdda7"/></linearGradient>
+            <linearGradient id="room-glass" x2=".5" y2="1"><stop stop-color="#4fabe1"/><stop offset="1" stop-color="#bbf7ff"/></linearGradient>
+            <linearGradient id="room-teal" x2="0" y2="1"><stop stop-color="#60dec9"/><stop offset="1" stop-color="#209ca4"/></linearGradient>
+            <pattern id="room-grid" width="40" height="20" patternUnits="userSpaceOnUse"><path d="M0 0 40 20M0 20 40 0" stroke="white" stroke-width=".9" opacity=".53"/></pattern>
+            <pattern id="room-plank" width="20" height="10" patternUnits="userSpaceOnUse"><path d="M0 0 20 10" stroke="#bd8754" opacity=".45"/></pattern>
+            <path id="room-floor" d="M72 129 177 77 285 131 181 183Z"/>
+            <radialGradient id="room-shadow"><stop stop-color="#176e77" stop-opacity=".56"/><stop offset="1" stop-color="#176e77" stop-opacity="0"/></radialGradient>
+            <g id="room-plant">
+             <ellipse rx="18" ry="6" cx="3" cy="1" fill="url(#room-shadow)"/>
+             <path d="M-10-16H10L7 0Q0 5-7 0Z" fill="url(#room-wall)"/><ellipse cy="-16" rx="10" ry="4" fill="#ab8456"/>
+             <path d="M0-13Q-8-29-15-36M0-13Q8-33 15-38M0-13V-50" stroke="#237a5e" fill="none" stroke-width="1.5"/>
+             <path d="M0-30Q-13-47 2-54Q11-40 0-30M5-26Q4-42 18-41Q19-28 5-26" fill="#219761"/>
+             <path d="M-5-24Q-23-26-20-41Q-4-38-5-24M3-18Q10-32 21-26Q16-13 3-18" fill="#77c83f"/>
+            </g>
+           </defs>
+           <g class="dimensions" data-depth="-9">
+           <g fill="none" stroke="#147882" stroke-width="1.1" stroke-linecap="round" opacity=".7">
+            <path d="m39 66 125-62M35 60l9 13M45 58l-11 17M159 0l9 13M166-2l-9 14M317 150l-116 58M310 145l12 10M319 143l-7 14M196 201l11 12M206 198l-8 16"/>
+            <path d="M50 78v75m11-9-26-13m141 63-23 12m149-64 27-14M185 12l134 67v52" stroke-dasharray="4 5"/>
+           </g>
+           </g>
+           <ellipse cx="186" cy="149" rx="145" ry="54" fill="url(#room-shadow)"/>
+           <g class="room-float" data-depth="7">
+            <g class="floorboard">
+           <path d="M59 130v12l122 60 119-60v-12Z" fill="#428da0"/>
+           <path d="M59 130v12l122 60v-13Z" fill="#75bcc6"/>
+           <path d="M59 130 177 72l123 58-119 60Z" fill="#fff"/>
+           <use href="#room-floor" fill="url(#room-oak)"/><use href="#room-floor" fill="url(#room-plank)"/>
+            </g>
+            <g class="structure">
+           <!-- Two walls and a glazed opening -->
+           <path d="M59 130V74L177 15l123 61v54l-14 1-109-54-105 53Z" fill="#fff"/>
+           <path d="M59 74v56l13 6V80Z" fill="#7bbac0"/>
+           <path d="M72 80 177 28V77L72 130Z" fill="#a7d3d4"/>
+           <path d="M177 28 286 82V131L177 77Z" fill="url(#room-wall)"/>
+           <path d="M286 82v55l14-7V76Z" fill="#61a8ad"/>
+           <g transform="matrix(1 -.5 0 1 83 80)">
+            <rect width="68" height="40" fill="#559ba9"/><rect x="4" y="3" width="63" height="36" fill="url(#room-glass)"/>
+            <path d="M7 38 25 3h11L18 38zm35 0L57 3h3L45 38" fill="#e5ffff" opacity=".52"/>
+            <path d="M1 1h67v39H1ZM23 2v38M46 2v38" fill="none" stroke="white" stroke-width="3.6"/>
+           </g>
+           <g transform="matrix(1 .5 0 1 205 53)">
+            <rect width="38" height="26" fill="#b87640"/><rect x="2" width="36" height="24" fill="#fffef9"/>
+            <circle cx="24" cy="9" r="5" fill="#ffac32"/><path d="m5 20 11-12 8 10 6-5 4 7Z" fill="#519ca1"/>
+           </g>
+            </g>
+            <g class="furniture">
+           <path d="m121 138 59-30 60 31-58 31Z" fill="#fffae9"/><path d="m130 138 50-25 50 26-48 25Z" stroke="#eab570" stroke-width="1.6" fill="none"/>
+           <!-- Modular sofa -->
+           <g transform="translate(177 89) skewY(26.565)">
+            <path d="M0 0h75v29H0Z" fill="#14767d"/>
+            <rect x="0" y="-10" width="74" height="27" rx="5" fill="url(#room-teal)"/>
+            <path d="M0-8v23l-26 26V16Z" fill="#218d91"/>
+            <path d="M0 6h73L48 31h-74Z" fill="#8bf1d9"/>
+            <path d="M-26 31H48V43H-26Z" fill="#36afa9"/>
+            <path d="M48 31 73 6v12L48 43Z" fill="#126b76"/>
+            <path d="M34 6 8 32v10M35 5v-13" stroke="#278e91" fill="none" stroke-width="1.4"/>
+            <path d="m48 19 22-22 7 3-24 24h-7Z" fill="#67ead2"/>
+            <path d="m53 24 24-24v18L53 42Z" fill="#15858c"/>
+            <path d="M46 24h7v18h-7Z" fill="#32bfad"/>
+            <rect x="1" y="-4" width="15" height="17" rx="4" transform="rotate(11)" fill="#ffc14c"/>
+            <rect x="46" y="-5" width="14" height="16" rx="4" transform="rotate(4)" fill="#e9ffe9"/>
+           </g>
+            </g>
+            <g class="plants">
+           <use href="#room-plant" transform="translate(109 122) scale(.9)"/><use href="#room-plant" transform="translate(260 133) scale(.68)"/>
+            </g>
+            <g class="table">
+           <g transform="translate(173 132)">
+            <ellipse cy="11" rx="29" ry="11" fill="url(#room-shadow)"/>
+            <path d="M-14 0v11M14 0v11M0 6v11" stroke="#865034" stroke-width="3.3" stroke-linecap="round"/>
+            <ellipse rx="23" ry="10.8" fill="#bc8043"/><ellipse cy="-3" rx="23" ry="10.8" fill="#f8cc87"/>
+            <path d="m-14-4 9-4 10 5-9 5Z" fill="white"/><ellipse cx="9" cy="-3" rx="4.2" ry="2.1" fill="#875b2e"/><path d="M5-9h8v6q-4 3-8 0Z" fill="#fff"/><ellipse cx="9" cy="-9" rx="4" ry="2" fill="#794d27"/>
+           </g>
+            </g>
+           </g>
+           <g class="ruler">
+            <path d="M52 111v27L181 202l125-62v-32M178 12 53 74v26M178 12l128 62v22" stroke="#087f8f" stroke-width="1.5" stroke-dasharray="5 4"/>
+            <g fill="white" stroke="#097a85" stroke-width="2"><circle r="3.5" cx="52" cy="138"/><circle r="3.5" cx="181" cy="202"/><circle r="3.5" cx="306" cy="140"/><circle r="3.5" cx="178" cy="12"/></g>
+           </g>
+          </svg>
+        </div>
         <div class="details">
           <h2 id="cad">Lino CAD</h2>
-          <p data-i="cad">用中文描述户型，预览三维空间，导出可编辑的 DXF 图纸。</p>
+          <p data-i="cad">用中文描述户型，预览 3D 空间，<br>导出可编辑的 DXF 图纸。</p>
           <div class="actions">
-            <a class="launch" href="https://taorobotics.github.io/lino-cad/" aria-labelledby="cad cad-action" data-site="cad"><span id="cad-action" data-i="cadCTA">开始绘图</span></a>
+            <a class="launch" href="https://taorobotics.github.io/lino-cad/" aria-labelledby="cad cad-action" data-site="cad"><span class="button-face"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 20V5h18v15ZM10 5v10h4m4 0h3M3 13h3"/></svg><span id="cad-action" data-i="cadCTA">开始绘图</span></span></a>
             <a class="code" href="https://github.com/taorobotics/lino-cad" aria-labelledby="cad cad-code"><svg aria-hidden="true" width="19" height="19"><use href="#code"/></svg><span id="cad-code" data-i="source">源码</span></a>
           </div>
         </div>
       </article>
     </div>
-    <aside>
-      <h2 data-i="sponsor">赞助商</h2>
+    <aside aria-labelledby="sponsors">
+      <h2 id="sponsors" data-i="sponsor">赞助商</h2>
       <div class="partners">
-        <a href="https://linoroute.com/" rel="sponsored noreferrer">
-          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m14 2-11 12h8l-1 8 11-13h-8Z"/></svg>
-          <span>LinoRoute <span data-i="api">API 中转站</span></span>
+        <a class="offer api" href="https://linoroute.com/" rel="sponsored noopener noreferrer" target="_blank">
+          <div class="pitch">
+            <div class="lockup">
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 38 38" xmlns="http://www.w3.org/2000/svg">
+                 <rect width="38" height="38" rx="12" fill="#1f56e6"/>
+                 <path d="M11 12a2.9 2.9 0 1 1 5.8 0v12a3 3 0 0 0 6 0v-2.8a2.9 2.9 0 0 1 5.8 0V24A8.8 8.8 0 0 1 11 24Z" fill="#fff" transform="translate(-1.2 -1.95)"/>
+                 <circle cx="24.5" cy="10.4" r="3.1" fill="#fff"/>
+              </svg>
+              LinoRoute
+            </div>
+            <h3 data-i="api">AI API 中转站</h3>
+            <p data-i="apiInfo">用一个接口调用 GPT、Claude、Gemini 等模型。</p>
+            <span class="visit" data-i="apiCTA">查看接入方式</span>
+          </div>
+          <svg class="pitch-art" aria-hidden="true" viewBox="210 -4 230 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+           <defs>
+            <pattern id="api-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="5" r=".95" fill="#477ffd" opacity=".28"/></pattern>
+            <filter id="api-shadow" x="-1" y="-3" width="3" height="7"><feGaussianBlur stdDeviation="8"/></filter>
+            <linearGradient id="api-lr-base" x2="100%" y2="0%"><stop offset="0%" stop-color="#7199fc"/><stop offset="32%" stop-color="#244cf0"/><stop offset="53%" stop-color="#0a3cb8"/><stop offset="70%" stop-color="#468aff"/><stop offset="100%" stop-color="#1385ff"/></linearGradient><linearGradient id="api-lr-wall" x2="100%" y2="0%"><stop offset="0%" stop-color="#eafcff"/><stop offset="18%" stop-color="#81d5ff"/><stop offset="40%" stop-color="#b4d3ff"/><stop offset="51%" stop-color="#5489dc"/><stop offset="77%" stop-color="#96c2ff"/><stop offset="100%" stop-color="#a1f6ff"/></linearGradient><linearGradient id="api-lr-plate" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="35%" stop-color="#b5dbff"/><stop offset="67%" stop-color="#f2f6ff"/><stop offset="100%" stop-color="#64baff"/></linearGradient><linearGradient id="api-lr-tile" x1="25%" y1="93%" x2="67%" y2="0%"><stop offset="0%" stop-color="#2f6fff"/><stop offset="29%" stop-color="#1d49ec"/><stop offset="66%" stop-color="#0978fe"/><stop offset="100%" stop-color="#37d4ff"/></linearGradient><linearGradient id="api-lr-rim" x2="100%" y2="100%"><stop offset="0%" stop-color="#e0fbff"/><stop offset="35%" stop-color="#c8e9ff"/><stop offset="65%" stop-color="#95aefe"/><stop offset="89%" stop-color="#cbfbff"/><stop offset="100%" stop-color="#c9e2ff"/></linearGradient>
+           </defs>
+           <g class="net">
+            <rect x="208" width="240" height="192" fill="url(#api-dots)"/>
+            <g stroke="#477ffd" stroke-width=".8" opacity=".36">
+             <path d="M162 222 468 69M187 225 465 86M203 64 394 -31M302 213 509 110"/>
+             <path d="M210 -19 458 105M233 95 440 198" opacity=".55"/>
+            </g>
+            <g fill="#477ffd" opacity=".8"><circle cx="231" cy="187.5" r="2.4"/><circle cx="221" cy="55" r="2.1"/><circle cx="416" cy="156" r="2.1"/></g>
+           </g>
+            <ellipse cx="335" cy="167" rx="68" ry="8" fill="#4377ec" opacity=".4" filter="url(#api-shadow)"/>
+           <g class="product" data-depth="8">
+            <g transform="translate(221 -3) scale(1.24)"><ellipse cx="91" cy="127" rx="54" ry="16" fill="#225dde" opacity=".11"/><g transform="translate(0 47)">
+              <g class="chip-47"><path d="M23 51V62Q23 66 30 69L77 94Q89 100 101 94L150 69Q156 66 156 62V51Z" fill="url(#api-lr-base)" stroke="#6aa7ff" stroke-width=".6"/><path d="M29 45L77 20Q89 14 101 20L150 45Q162 51 150 58L101 84Q89 90 77 84L29 58Q17 51 29 45Z" fill="url(#api-lr-tile)" stroke="url(#api-lr-rim)" stroke-width="2"/><path d="M24 56V62Q24 65 30 68L78 93Q89 98 101 93L149 68" stroke="#9fdaff" opacity=".65"/><circle cx="124" cy="78" r="1.3" fill="#ddffff"/><circle cx="130" cy="75" r="1.3" fill="#ddffff"/><circle cx="136" cy="72" r="1.3" fill="#ddffff"/></g></g>
+             <g transform="translate(0 25)">
+              <g class="chip-25"><path d="M23 51V62Q23 66 30 69L77 94Q89 100 101 94L150 69Q156 66 156 62V51Z" fill="url(#api-lr-wall)" stroke="#6aa7ff" stroke-width=".6"/><path d="M29 45L77 20Q89 14 101 20L150 45Q162 51 150 58L101 84Q89 90 77 84L29 58Q17 51 29 45Z" fill="url(#api-lr-plate)" stroke="url(#api-lr-rim)" stroke-width="2"/><path d="M24 56V62Q24 65 30 68L78 93Q89 98 101 93L149 68" stroke="#9fdaff" opacity=".65"/><circle cx="124" cy="78" r="1.3" fill="#ddffff"/><circle cx="130" cy="75" r="1.3" fill="#ddffff"/><circle cx="136" cy="72" r="1.3" fill="#ddffff"/></g></g>
+             <g transform="translate(0 2)">
+              <g class="chip-2" data-depth="4"><path d="M23 51V62Q23 66 30 69L77 94Q89 100 101 94L150 69Q156 66 156 62V51Z" fill="url(#api-lr-base)" stroke="#6aa7ff" stroke-width=".6"/><path d="M29 45L77 20Q89 14 101 20L150 45Q162 51 150 58L101 84Q89 90 77 84L29 58Q17 51 29 45Z" fill="url(#api-lr-tile)" stroke="url(#api-lr-rim)" stroke-width="2"/><path d="M24 56V62Q24 65 30 68L78 93Q89 98 101 93L149 68" stroke="#9fdaff" opacity=".65"/><circle cx="124" cy="78" r="1.3" fill="#ddffff"/><circle cx="130" cy="75" r="1.3" fill="#ddffff"/><circle cx="136" cy="72" r="1.3" fill="#ddffff"/><path d="M32 49L80 24Q89 20 99 24L146 48" stroke="#f3fbff" stroke-opacity=".46"/>
+             <path d="M29 47L76 22Q88 15 99 21L129 36L30 57Q20 52 29 47" fill="#fff" opacity=".08"/>
+             <path d="M69 44L53 52L69 60 M109 44L125 52L109 60 M98 38L80 66" stroke="white" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></g></g>
+             <g stroke="#346efa" stroke-width="1.5" stroke-linecap="round"><path d="M149 18v10m-5-5h10M21 88v8m-4-4h8"/></g><circle cx="35" cy="29" r="2" fill="#88b7ff"/></g>
+           </g>
+          </svg>
         </a>
-        <a href="https://shop.linoroute.com/" rel="sponsored noreferrer">
-          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l1 10a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z"/><path d="M8 11V7a4 4 0 1 1 8 0v4"/></svg>
-          <span>LinoRoute <span data-i="shop">AI 代充</span></span>
+        <a class="offer shop" href="https://shop.linoroute.com/" rel="sponsored noopener noreferrer" target="_blank">
+          <div class="pitch">
+            <div class="lockup">
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 38 38" xmlns="http://www.w3.org/2000/svg">
+                 <rect width="38" height="38" rx="12" fill="#ffd138"/>
+                 <path d="M11 12a2.9 2.9 0 1 1 5.8 0v12a3 3 0 0 0 6 0v-2.8a2.9 2.9 0 0 1 5.8 0V24A8.8 8.8 0 0 1 11 24Z" fill="#18181a" transform="translate(-1.2 -1.95)"/>
+                 <circle cx="24.5" cy="10.4" r="3.1" fill="#18181a"/>
+              </svg>
+              LinoRoute
+            </div>
+            <h3 data-i="shop">AI 会员代充</h3>
+            <p data-i="shopInfo">开通或续费 ChatGPT、Claude、Gemini 会员。</p>
+            <span class="visit" data-i="shopCTA">查看会员套餐</span>
+          </div>
+          <svg class="pitch-art" aria-hidden="true" viewBox="210 -4 230 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+           <defs>
+            <pattern id="shop-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="5" r=".95" fill="#ffe388" opacity=".28"/></pattern>
+            <filter id="shop-shadow" x="-1" y="-3" width="3" height="7"><feGaussianBlur stdDeviation="8"/></filter>
+            <linearGradient id="shop-lr-opal" x2="100%" y2="100%"><stop offset="0%" stop-color="#fffcec"/><stop offset="14%" stop-color="#ffef8a"/><stop offset="28%" stop-color="#ffca19"/><stop offset="45%" stop-color="#fff5b5"/><stop offset="62%" stop-color="#ffd330"/><stop offset="82%" stop-color="#ffbd02"/><stop offset="100%" stop-color="#fff499"/></linearGradient><linearGradient id="shop-lr-edge" x2="100%" y2="100%"><stop offset="0%" stop-color="#fffde7"/><stop offset="28%" stop-color="#b4a57d"/><stop offset="58%" stop-color="#fffde7"/><stop offset="83%" stop-color="#e7be53"/><stop offset="100%" stop-color="#fff3c0"/></linearGradient><linearGradient id="shop-lr-body" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff7b5"/><stop offset="18%" stop-color="#5b5756"/><stop offset="43%" stop-color="#2c2d31"/><stop offset="66%" stop-color="#121215"/><stop offset="82%" stop-color="#414246"/><stop offset="100%" stop-color="#fff3b9"/></linearGradient><linearGradient id="shop-lr-chip" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff9db"/><stop offset="30%" stop-color="#edbe72"/><stop offset="56%" stop-color="#fff8d7"/><stop offset="100%" stop-color="#e6a657"/></linearGradient><linearGradient id="shop-lr-ridge" x2="100%" y2="100%"><stop offset="0%" stop-color="#b47b00"/><stop offset="27%" stop-color="#fff9c3"/><stop offset="48%" stop-color="#d49101"/><stop offset="70%" stop-color="#fff9ba"/><stop offset="100%" stop-color="#a06b00"/></linearGradient><clipPath id="shop-lr-crop"><rect width="122" height="79" rx="10"/></clipPath>
+           </defs>
+           <g class="net">
+            <rect x="208" width="240" height="192" fill="url(#shop-dots)"/>
+            <g stroke="#ffe388" stroke-width=".8" opacity=".36">
+             <path d="M162 222 468 69M187 225 465 86M203 64 394 -31M302 213 509 110"/>
+             <path d="M210 -19 458 105M233 95 440 198" opacity=".55"/>
+            </g>
+            <g fill="#ffe388" opacity=".8"><circle cx="231" cy="187.5" r="2.4"/><circle cx="221" cy="55" r="2.1"/><circle cx="416" cy="156" r="2.1"/></g>
+           </g>
+            <ellipse cx="335" cy="167" rx="68" ry="8" fill="#060504" opacity=".4" filter="url(#shop-shadow)"/>
+           <g class="product" data-depth="8">
+            <g transform="translate(227 8) scale(1.155)"><g transform="translate(39 14) rotate(12 65 36)">
+             <g class="onyx">
+           <rect y="3" width="120" height="78" rx="10" fill="#100e09" stroke="#ffd84a"/>
+           <rect width="120" height="78" rx="10" fill="url(#shop-lr-body)" stroke="url(#shop-lr-edge)" stroke-width="1.5"/>
+           <path d="M1 21H119" stroke="#888886" stroke-opacity=".3" stroke-width="12"/>
+             </g>
+           <path d="M8 5H95" stroke="#f4f4f7" stroke-opacity=".45"/></g>
+           <g transform="translate(14 53) rotate(-14 60 38)">
+             <g class="gold-card" data-depth="6">
+           <rect y="6" width="122" height="78" rx="10" fill="#0c0804" opacity=".55"/>
+           <rect y="3" width="122" height="79" rx="10" fill="url(#shop-lr-ridge)" stroke="#ffec97" stroke-width=".7"/>
+           <rect width="122" height="79" rx="10" fill="url(#shop-lr-opal)" stroke="#fff9cc" stroke-width="1.7"/>
+           <g clip-path="url(#shop-lr-crop)">
+           <path d="M-8 73 L89 -20H118L0 96Z" fill="#fff" opacity=".26"/>
+           <path d="M53 90 L143 5V103Z" fill="#e68c04" opacity=".2"/><path d="M78 98 Q60 27 144 -12" stroke="#fff" stroke-opacity=".35" stroke-width=".6"/><path d="M80 98 Q62 27 146 -12" stroke="#fff" stroke-opacity=".35" stroke-width=".6"/><path d="M82 98 Q64 27 148 -12" stroke="#fff" stroke-opacity=".35" stroke-width=".6"/><path d="M84 98 Q66 27 150 -12" stroke="#fff" stroke-opacity=".35" stroke-width=".6"/><path d="M86 98 Q68 27 152 -12" stroke="#fff" stroke-opacity=".35" stroke-width=".6"/><path d="M88 98 Q70 27 154 -12" stroke="#fff" stroke-opacity=".35" stroke-width=".6"/><path d="M90 98 Q72 27 156 -12" stroke="#fff" stroke-opacity=".35" stroke-width=".6"/><path d="M92 98 Q74 27 158 -12" stroke="#fff" stroke-opacity=".35" stroke-width=".6"/><path d="M94 98 Q76 27 160 -12" stroke="#fff" stroke-opacity=".35" stroke-width=".6"/><path d="M96 98 Q78 27 162 -12" stroke="#fff" stroke-opacity=".35" stroke-width=".6"/><path d="M98 98 Q80 27 164 -12" stroke="#fff" stroke-opacity=".35" stroke-width=".6"/><path d="M100 98 Q82 27 166 -12" stroke="#fff" stroke-opacity=".35" stroke-width=".6"/><path d="M102 98 Q84 27 168 -12" stroke="#fff" stroke-opacity=".35" stroke-width=".6"/>
+              <path class="reflection" d="m-63 86 106-98h25L-37 86Z" fill="white"/>
+           </g>
+           <rect x="12" y="23" width="22" height="16" rx="4" fill="url(#shop-lr-chip)" stroke="#fdecc9"/>
+           <path d="M12 28H19L22 23M27 23V34L31 39M12 34H19L22 39M19 28V34M27 28H34M27 33H34" stroke="#a46020" stroke-width=".7" opacity=".68"/>
+           <g fill="#222225"><path d="M92 14a3 3 0 0 1 6 0v12a3 3 0 0 0 6 0v-3a3 3 0 0 1 6 0v3a9 9 0 0 1-18 0z"/><circle cx="107" cy="14" r="3"/></g>
+           <path fill="#1e1b17" d="M12.91 65V56.79H14.46V63.55H18V65ZM18.63 57.99V56.62H20.18V57.99ZM18.63 65V58.84H20.18V65ZM25.63 65V62.09Q25.63 61.88 25.61 61.55Q25.59 61.23 25.47 60.9Q25.35 60.57 25.08 60.34Q24.81 60.12 24.31 60.12Q24.11 60.12 23.89 60.18Q23.66 60.25 23.46 60.43Q23.26 60.61 23.13 60.95Q23 61.3 23 61.88L22.11 61.45Q22.11 60.73 22.41 60.09Q22.71 59.45 23.3 59.05Q23.9 58.66 24.8 58.66Q25.53 58.66 25.98 58.91Q26.44 59.15 26.69 59.53Q26.95 59.9 27.05 60.31Q27.16 60.72 27.19 61.06Q27.21 61.39 27.21 61.55V65ZM21.43 65V58.84H22.81V60.88H23V65ZM31.01 65.17Q30.08 65.17 29.38 64.75Q28.68 64.34 28.29 63.61Q27.9 62.87 27.9 61.92Q27.9 60.96 28.3 60.23Q28.7 59.49 29.4 59.08Q30.1 58.67 31.01 58.67Q31.94 58.67 32.64 59.09Q33.35 59.51 33.74 60.24Q34.13 60.97 34.13 61.92Q34.13 62.88 33.74 63.61Q33.34 64.34 32.64 64.76Q31.93 65.17 31.01 65.17ZM31.01 63.72Q31.76 63.72 32.12 63.22Q32.49 62.71 32.49 61.92Q32.49 61.1 32.12 60.61Q31.75 60.12 31.01 60.12Q30.5 60.12 30.18 60.35Q29.85 60.58 29.7 60.98Q29.54 61.39 29.54 61.92Q29.54 62.75 29.91 63.24Q30.29 63.72 31.01 63.72ZM34.94 65V56.79H38.4Q38.52 56.79 38.73 56.8Q38.93 56.81 39.09 56.84Q39.82 56.95 40.29 57.32Q40.76 57.69 40.99 58.25Q41.21 58.82 41.21 59.51Q41.21 60.54 40.7 61.27Q40.18 62 39.09 62.17L38.4 62.22H36.49V65ZM39.57 65 37.95 61.66 39.54 61.35 41.32 65ZM36.49 60.77H38.34Q38.45 60.77 38.6 60.76Q38.74 60.75 38.86 60.71Q39.17 60.63 39.34 60.43Q39.52 60.22 39.58 59.98Q39.65 59.73 39.65 59.51Q39.65 59.28 39.58 59.03Q39.52 58.79 39.34 58.58Q39.17 58.38 38.86 58.3Q38.74 58.26 38.6 58.25Q38.45 58.24 38.34 58.24H36.49ZM44.9 65.17Q43.97 65.17 43.27 64.75Q42.56 64.34 42.17 63.61Q41.78 62.87 41.78 61.92Q41.78 60.96 42.18 60.23Q42.58 59.49 43.28 59.08Q43.98 58.67 44.9 58.67Q45.83 58.67 46.53 59.09Q47.23 59.51 47.63 60.24Q48.02 60.97 48.02 61.92Q48.02 62.88 47.62 63.61Q47.23 64.34 46.52 64.76Q45.82 65.17 44.9 65.17ZM44.9 63.72Q45.64 63.72 46.01 63.22Q46.38 62.71 46.38 61.92Q46.38 61.1 46 60.61Q45.63 60.12 44.9 60.12Q44.39 60.12 44.06 60.35Q43.74 60.58 43.58 60.98Q43.43 61.39 43.43 61.92Q43.43 62.75 43.8 63.24Q44.17 63.72 44.9 63.72ZM51.12 65.18Q50.39 65.18 49.94 64.94Q49.48 64.69 49.23 64.32Q48.97 63.94 48.86 63.53Q48.76 63.12 48.73 62.79Q48.71 62.45 48.71 62.3V58.84H50.28V61.75Q50.28 61.96 50.31 62.29Q50.33 62.62 50.45 62.95Q50.57 63.28 50.84 63.5Q51.11 63.72 51.61 63.72Q51.8 63.72 52.03 63.66Q52.26 63.6 52.46 63.42Q52.66 63.24 52.79 62.89Q52.92 62.54 52.92 61.97L53.81 62.39Q53.81 63.12 53.51 63.76Q53.21 64.4 52.62 64.79Q52.02 65.18 51.12 65.18ZM53.11 65V62.96H52.92V58.84H54.48V65ZM59.32 65Q58.68 65.12 58.07 65.11Q57.45 65.09 56.97 64.89Q56.49 64.69 56.24 64.24Q56.01 63.81 56 63.38Q55.99 62.94 55.99 62.39V57.13H57.54V62.3Q57.54 62.66 57.55 62.95Q57.56 63.23 57.66 63.4Q57.87 63.73 58.32 63.76Q58.77 63.79 59.32 63.71ZM54.94 60.04V58.84H59.32V60.04ZM63.1 65.17Q62.15 65.17 61.43 64.76Q60.71 64.36 60.3 63.64Q59.89 62.93 59.89 62Q59.89 60.99 60.29 60.25Q60.69 59.5 61.39 59.09Q62.09 58.67 63.01 58.67Q63.98 58.67 64.65 59.13Q65.33 59.59 65.66 60.41Q65.98 61.24 65.88 62.36H64.35V61.79Q64.35 60.84 64.05 60.43Q63.75 60.02 63.07 60.02Q62.28 60.02 61.91 60.5Q61.54 60.98 61.54 61.92Q61.54 62.78 61.91 63.25Q62.28 63.72 63.01 63.72Q63.46 63.72 63.79 63.52Q64.11 63.32 64.28 62.95L65.83 63.39Q65.49 64.24 64.74 64.7Q63.99 65.17 63.1 65.17ZM61.06 62.36V61.2H65.14V62.36Z"/>
+           <circle cx="98" cy="61" r="7" fill="#18161a" opacity=".8"/><circle cx="106" cy="61" r="7" fill="white" opacity=".85"/>
+             </g>
+             </g>
+             <g class="glints" data-depth="12">
+           <path transform="translate(21 31) scale(0.80)" fill="white" opacity="1" d="M0-10C1-2 2-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/><path transform="translate(150 108) scale(1.00)" fill="white" opacity="1" d="M0-10C1-2 2-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/><path transform="translate(162 97) scale(0.40)" fill="white" opacity="0.8" d="M0-10C1-2 2-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/><path transform="translate(49 136) scale(0.50)" fill="white" opacity="0.9" d="M0-10C1-2 2-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></g>
+             </g>
+           </g>
+          </svg>
         </a>
       </div>
     </aside>

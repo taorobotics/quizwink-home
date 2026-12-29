@@ -1,8 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 204">
- <defs>
-  <linearGradient id="cotton" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset=".63" stop-color="#f5fcff"/><stop offset="1" stop-color="#f5fcff" stop-opacity="0"/></linearGradient>
- </defs>
- <path fill="url(#cotton)" opacity=".62" d="M84 155Q82 95 172 88Q202 24 278 68Q314 36 348 91Q393 76 399 112Q429 104 454 136Q487 136 500 155Z"/>
- <path fill="url(#cotton)" d="M0 18C47 6 91 31 98 73Q161 52 185 106C233 67 302 94 307 142Q352 128 355 158Q421 140 435 192L0 204Z"/>
- <path fill="#fff" opacity=".7" d="M275 32q7-13 22-9q18-35 46-4q15-4 25 13Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 260" fill="none">
+  <defs>
+    <linearGradient id="haze" x2="0" y2="1">
+      <stop stop-color="white"/><stop offset=".5" stop-color="#f0faff" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#e6f7ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="white" x2=".06" y2="1">
+      <stop stop-color="white"/><stop offset=".37" stop-color="#fafcff"/>
+      <stop offset=".68" stop-color="#dff0ff"/><stop offset="1" stop-color="#d2eeff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".4" cy="0" r=".88">
+      <stop stop-color="white"/><stop offset=".64" stop-color="#eaf6ff" stop-opacity=".54"/><stop offset="1" stop-color="#def3ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M134 216c24-69 55-96 118-84 14-44 41-48 65-43 13-31 57-27 68 1 28-8 44 10 47 29 40-13 72 9 77 37 36-11 63 7 70 36 20-7 30 2 41 16z" fill="url(#haze)" opacity=".7"/>
+  <path d="M0 34C46 0 98 18 111 45c21-14 61-5 68 26 28-6 58 14 59 45 29-11 66 5 76 36 26-12 54 3 60 25 20-5 51 3 54 32 36-17 73-1 85 43H0Z" fill="url(#white)"/>
+  <path d="M18 70q50-50 91-17 48-26 61 24c33-5 61 15 65 45q30-14 51 10l-65 76L0 214Z" fill="url(#glow)"/>
+  <path d="M0 123c32-29 75-17 86 6 12-40 65-45 78-20 28-15 58 4 56 42 28-24 63-6 71 18 19-18 55-11 62 17 44-12 53 33 58 66H0Z" fill="url(#haze)"/>
+  <path d="M4 132c68-22 70-12 96 26 7-14 26-18 43-10 11-32 73-33 80 32 21-23 79-14 80 52H0Z" fill="url(#glow)"/>
+  <path d="M0 186q17-60 80-25 23-14 48 9c33-18 60-4 73 34q43-34 84 37H0Z" fill="url(#haze)"/>
+  <path d="M355 38q6-9 22-9 8-16 24-11c11-13 32-8 34 6q16-7 27 7 21 0 26 7Z" fill="url(#haze)" opacity=".94"/>
 </svg>

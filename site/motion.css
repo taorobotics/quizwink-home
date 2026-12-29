@@ -1,0 +1,163 @@
+/* The static scene is the resting pose. Pausing leaves every link usable. */
+.motion-switch,.github,.code,.button-face,.visit,select,footer a{
+  transition:background-color 160ms ease,color 160ms ease,transform 160ms var(--ease);
+}
+article::before,.ruler{transition:opacity 200ms ease}
+@media (hover:hover) and (pointer:fine){
+  .tools :is(a:hover,button:hover),.code:hover{color:#164ead;background:#fff}
+  .code:hover{background:#edf5ff}
+  select:hover,footer a:hover{color:var(--blue)}
+  article:has(.launch:hover)::before{opacity:1}
+  .launch:hover .button-face{background:color-mix(in srgb,var(--accent),black 6%)}
+  .offer:hover .visit{background:#1042b7}
+  .shop:hover .visit{background:#ffe69c}
+}
+
+/* Stop continuous illustration motion at its current frame instead of jumping back. */
+.animated:not(.moving) :is(.sky,.scene,.pitch-art,.headline,.brand) *,
+.animated .offscreen *{animation-play-state:paused}
+
+
+/* One entrance, starting at the title and finishing with the three scenes. */
+@media (prefers-reduced-motion:no-preference){
+  .moving.arrive h1 span{animation:letters 500ms var(--ease) both}
+  .moving.arrive .projects{animation:appear 500ms var(--ease) 150ms backwards}
+  .moving .enter .spread{animation:unfold 650ms var(--ease) 270ms backwards}
+  .moving .enter .nib{animation:press-in 650ms var(--ease) 330ms backwards}
+  .moving .enter .structure{animation:build 620ms var(--ease) 390ms backwards}
+  .moving .enter .furniture{animation:build 640ms var(--ease) 460ms backwards}
+  .moving .enter .plants,.moving .enter .table{animation:build 650ms var(--ease) 530ms backwards}
+  .moving.arrive .rays{animation:appear 500ms var(--ease) 350ms backwards}
+  .animated .balloon{animation:drift 7s ease-in-out infinite}
+  .animated .cloud{animation:clouds 18s ease-in-out infinite alternate}
+  .animated .distant{animation-duration:24s;animation-delay:-12s}
+  .animated .right{animation-delay:-9s}
+  .animated .birds{animation:coast 10s ease-in-out infinite alternate}
+  .animated .birds path{animation:wings 3.8s ease-in-out infinite}
+  .animated .birds path:nth-child(2){animation-delay:-1.8s}
+  .animated .birds path:nth-child(3){animation-delay:-2.6s}
+  .animated .twinkle{animation:shine 5s ease-in-out infinite}
+  .animated .wink{animation:blink 7s ease-in-out infinite}
+  .animated .school-clouds{animation:clouds 12s ease-in-out infinite alternate-reverse}
+  .animated .swallows{animation:flock 9s ease-in-out infinite alternate}
+  .animated .sunrise{animation:daybreak 9s ease-in-out infinite}
+  .animated .pen-light{animation:trace 8s linear .6s infinite}
+  .animated .flower{animation:bob 6s ease-in-out infinite}
+  .animated .starlets{animation:shine 5s ease-in-out -1.8s infinite}
+  .animated .ruler{animation:measure 9s ease-in-out 1.4s infinite}
+  .animated .glints{animation:shine 5s ease-in-out -3s infinite}
+  .animated .reflection{animation:flash 8s linear 1.8s infinite}
+  .animated .chip-2{animation:transmit 6s ease-in-out 1.5s infinite}
+  .moving :is(.launch,.offer):active :is(.button-face,.visit),
+  .moving :is(.github,.motion-switch,.code):active{transform:scale(.97)}
+  .moving article:has(.launch:active){transform:translateY(1px)}
+  .moving .offer:active{transform:scale(.985)}
+}
+@media (max-width:790px) and (prefers-reduced-motion:no-preference){
+  .moving .enter :is(.nib,.structure){animation-delay:60ms}
+  .moving .enter .furniture{animation-delay:130ms}
+  .moving .enter :is(.plants,.table){animation-delay:200ms}
+}
+.birds path,.twinkle,.wink,.nib,.flower,.starlets,.blue-star,.beads,.ribbon,
+.school,.spruce,.glints,.onyx,.gold-card,.ruler,.pen-hover,.petal-hover{
+  transform-box:fill-box;transform-origin:center;
+}
+.spruce,.school{transform-origin:center bottom}
+.ribbon{transform-origin:left top}
+.paper,.spread{transform-origin:180px 160px}
+.structure,.furniture,.plants,.table{transform-box:fill-box;transform-origin:50% 100%}
+article,.offer,.school,.spruce,.ribbon,.paper,.mountains,.book-float,.pen-hover,
+.petal-hover,.blue-star,.beads,.room-float,.dimensions,.chip-47,.chip-25,.product,.onyx,.gold-card{
+  transition:transform 250ms var(--ease);
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .moving [data-depth]{transition:translate 200ms ease-out,transform 250ms var(--ease)}
+  .moving article:has(.launch:hover):not(:active),.moving .offer:hover:not(:active){transform:translateY(-4px)}
+  .moving .edu:has(.launch:hover) .book-float{transform:translateY(-3px)}
+  .moving .edu:has(.launch:hover) .paper{transform:translateY(-4px) rotate(-3deg)}
+  .moving .edu:has(.launch:hover) .mountains{transform:translateY(-6px)}
+  .moving .edu:has(.launch:hover) .school{transform:scale(1.12)}
+  .moving .edu:has(.launch:hover) .spruce{transform:rotate(5deg)}
+  .moving .edu:has(.launch:hover) .ribbon{transform:rotate(15deg)}
+  .moving .svg:has(.launch:hover) .pen-hover{transform:translate(-7px,-6px) rotate(9deg)}
+  .moving .svg:has(.launch:hover) .petal-hover{transform:translate(14px,7px) rotate(14deg)}
+  .moving .svg:has(.launch:hover) .blue-star{transform:translate(-12px,-5px) scale(1.12) rotate(25deg)}
+  .moving .svg:has(.launch:hover) .beads{transform:translateY(-8px)}
+  .moving .cad:has(.launch:hover) .room-float{transform:translateY(-7px)}
+  .moving .cad:has(.launch:hover) .dimensions{transform:translateY(3px)}
+  .moving .cad:has(.launch:hover) .ruler{animation:none;opacity:1}
+  .moving .offer:hover .product{transform:translateY(-4px)}
+  .moving .offer:hover .chip-47{transform:translateY(9px)}
+  .moving .offer:hover .chip-25{transform:translateY(4px)}
+  .moving .offer:hover .onyx{transform:translate(2px,-3px) rotate(5deg)}
+  .moving .offer:hover .gold-card{transform:translate(-5px,5px) rotate(-5deg)}
+}
+
+@keyframes letters{
+  from{opacity:.1;transform:translateY(18%) rotate(-2deg) scale(.97)}
+  65%{opacity:1;transform:translateY(-3%)}
+  to{opacity:1;transform:none}
+}
+@keyframes appear{from{opacity:.15;transform:translateY(12px)}}
+@keyframes unfold{from{opacity:.2;transform:perspective(360px) rotateX(55deg)}}
+@keyframes press-in{from{opacity:.2;transform:translateY(-23px) rotate(14deg) scale(.93)}}
+@keyframes build{
+  from{opacity:0;transform:translateY(-32px)}
+  65%{opacity:1;transform:translateY(2px)}
+  to{opacity:1;transform:none}
+}
+@keyframes drift{
+  0%,100%{transform:translate(0,2px) rotate(2deg)}
+  46%{transform:translate(10px,-12px) rotate(-5deg)}
+}
+@keyframes clouds{from{transform:translateX(-4%)}to{transform:translateX(5%)}}
+@keyframes coast{from{transform:translate(-10px,5px)}to{transform:translate(24px,-9px)}}
+@keyframes wings{0%,30%,55%,100%{transform:none}18%,42%{transform:scaleY(.4) rotate(4deg)}}
+@keyframes blink{0%,52%,56%,100%{transform:none}54%{transform:scaleY(.18)}}
+@keyframes shine{
+  0%,36%,100%{transform:none;opacity:1}
+  14%{transform:scale(.9) rotate(-7deg);opacity:.55}
+  24%{transform:scale(1.09) rotate(6deg)}
+}
+@keyframes daybreak{0%,75%,100%{transform:none}40%{transform:translate(4px,-6px)}}
+@keyframes flock{from{transform:translate(-9px,1px)}to{transform:translate(21px,5px)}}
+@keyframes bob{50%{transform:translateY(-6px) rotate(-6deg)}}
+@keyframes measure{
+  0%,18%,65%,100%{opacity:0;transform:translateY(6px)}
+  32%,50%{opacity:1;transform:none}
+}
+@keyframes flash{
+  0%,6%{opacity:0;transform:translateX(-66px)}
+  10%,19%{opacity:.56}
+  24%,100%{opacity:0;transform:translateX(190px)}
+}
+@keyframes transmit{0%,55%,100%{transform:none}25%{transform:translateY(-7px)}}
+/* Two cubic segments of the pen illustration, sampled for a transform-only highlight. */
+@keyframes trace{
+  0%{opacity:0;transform:translate(19px,132px)}
+  2%{opacity:1;transform:translate(32px,132px)}
+  4%{transform:translate(44px,127px)}
+  6%{transform:translate(55px,118px)}
+  8%{transform:translate(64px,106px)}
+  10%{transform:translate(73px,93px)}
+  12%{transform:translate(83px,79px)}
+  14%{transform:translate(93px,65px)}
+  16%{transform:translate(104px,52px)}
+  18%{transform:translate(116px,42px)}
+  20%{transform:translate(131px,34px)}
+  22%{transform:translate(148px,31px)}
+  24%{transform:translate(168px,32px)}
+  26%{transform:translate(188px,38px)}
+  28%{transform:translate(207px,48px)}
+  30%{transform:translate(223px,59px)}
+  32%{transform:translate(237px,73px)}
+  34%{transform:translate(251px,86px)}
+  36%{transform:translate(263px,99px)}
+  38%{transform:translate(275px,111px)}
+  40%{transform:translate(287px,120px)}
+  42%{transform:translate(299px,126px)}
+  44%{transform:translate(311px,128px)}
+  46%{opacity:1;transform:translate(325px,124px)}
+  48%{opacity:0;transform:translate(340px,114px)}
+  100%{opacity:0;transform:translate(340px,114px)}
+}
