@@ -2,12 +2,12 @@
   <img src="site/mark.svg" width="60" alt="Quizwink">
   <h1>Quizwink 开源工具箱</h1>
   <p>读课本、找图标、画户型，打开浏览器就能用。</p>
-  <p><a href="https://taorobotics.github.io/quizwink-home/">简体中文</a> · <a href="https://taorobotics.github.io/quizwink-home/?lang=zh-Hant">繁體中文</a> · <a href="https://taorobotics.github.io/quizwink-home/?lang=en">English</a> · <a href="https://taorobotics.github.io/quizwink-home/?lang=ja">日本語</a></p>
+  <p><a href="https://quizwink.com/">简体中文</a> · <a href="https://quizwink.com/?lang=zh-Hant">繁體中文</a> · <a href="https://quizwink.com/?lang=en">English</a> · <a href="https://quizwink.com/?lang=ja">日本語</a></p>
 </div>
 
-| [九年义务教育·书架](https://taorobotics.github.io/AI_Education/) | [SVG Picker](https://taorobotics.github.io/svg-picker/) | [Lino CAD](https://taorobotics.github.io/lino-cad/) |
+| [九年义务教育·书架](https://edu.quizwink.com/) | [SVG Picker](https://svg.quizwink.com/) | [Lino CAD](https://cad.quizwink.com/) |
 | :---: | :---: | :---: |
-| [![翻开的课本与校园](site/books.svg)](https://taorobotics.github.io/AI_Education/) | [![钢笔与贝塞尔曲线](site/picker.svg)](https://taorobotics.github.io/svg-picker/) | [![三维户型](site/cad.svg)](https://taorobotics.github.io/lino-cad/) |
+| [![翻开的课本与校园](site/books.svg)](https://edu.quizwink.com/) | [![钢笔与贝塞尔曲线](site/picker.svg)](https://svg.quizwink.com/) | [![三维户型](site/cad.svg)](https://cad.quizwink.com/) |
 | [课本、互动插图与课堂 PK 源码](https://github.com/taorobotics/AI_Education) | [SVG 图标库源码](https://github.com/taorobotics/svg-picker) | [户型绘图与三维预览源码](https://github.com/taorobotics/lino-cad) |
 
 ## 本地预览
