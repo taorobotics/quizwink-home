@@ -6,6 +6,49 @@ from playwright.sync_api import sync_playwright
 URL = (Path(__file__).resolve().parents[1] / "site" / "index.html").as_uri()
 
 
+def check_motion(browser, mobile, errors):
+    viewport = {"width": 390, "height": 844} if mobile else {"width": 1280, "height": 900}
+    page = browser.new_page(viewport=viewport, has_touch=mobile, is_mobile=mobile, reduced_motion="no-preference")
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.goto(URL)
+    running = "document.getAnimations().some(a => a.animationName === 'drift' && a.playState === 'running')"
+    sky_paused = """() => {
+        const animations = document.querySelector('.sky').getAnimations({subtree: true});
+        return animations.length && animations.every(a => a.playState === 'paused');
+    }"""
+    page.wait_for_function(running)
+    page.evaluate("localStorage.setItem('quizwink.motion', 'paused')")
+    page.reload()
+    assert page.locator("header button, .motion-switch").count() == 0
+    page.wait_for_function(running)
+    assert page.evaluate("localStorage.getItem('quizwink.motion')") == "paused"
+
+    page.emulate_media(reduced_motion="reduce")
+    page.wait_for_function("!document.getAnimations().some(a => a instanceof CSSAnimation)")
+    page.emulate_media(reduced_motion="no-preference")
+    page.wait_for_function(running)
+
+    # Headless tabs can remain visible in the background. Simulate the browser event.
+    page.evaluate("""() => {
+        Object.defineProperty(document, 'hidden', {value: true, configurable: true});
+        document.dispatchEvent(new Event('visibilitychange'));
+    }""")
+    page.wait_for_function(sky_paused)
+    page.evaluate("""() => {
+        delete document.hidden;
+        document.dispatchEvent(new Event('visibilitychange'));
+    }""")
+    page.wait_for_function(running)
+    if mobile:
+        page.wait_for_selector(".cad .scene.offscreen")
+        page.locator(".shop").scroll_into_view_if_needed()
+        page.wait_for_selector(".sky.offscreen")
+        page.wait_for_function(sky_paused)
+        page.locator("header").scroll_into_view_if_needed()
+        page.wait_for_function(running)
+    page.close()
+
+
 def validate(browser):
     page = browser.new_page(viewport={"width": 1280, "height": 900}, reduced_motion="reduce")
     errors = []
@@ -17,7 +60,7 @@ def validate(browser):
                 page.select_option("select", locale)
         page.evaluate("document.fonts.ready")
         assert page.locator("html").get_attribute("lang") == locale
-        assert page.locator(".motion-switch").is_hidden()
+        assert page.locator("header button, .motion-switch").count() == 0
         assert page.evaluate("!document.getAnimations().some(a => a instanceof CSSAnimation)")
         links = page.locator(".offer").evaluate_all("items => items.map(a => a.href)")
         assert links == ["https://linoroute.com/", "https://shop.linoroute.com/"]
@@ -30,24 +73,8 @@ def validate(browser):
             ), (locale, width)
     page.close()
 
-    page = browser.new_page(viewport={"width": 390, "height": 844}, has_touch=True,
-                            is_mobile=True, reduced_motion="no-preference")
-    page.on("pageerror", lambda error: errors.append(str(error)))
-    page.goto(URL)
-    page.wait_for_selector(".cad .scene.offscreen")
-    page.locator(".shop").scroll_into_view_if_needed()
-    page.wait_for_selector(".sky.offscreen")
-    page.wait_for_function("""() => {
-        const animations = document.querySelector('.sky').getAnimations({subtree: true});
-        return animations.length && animations.every(a => a.playState === 'paused');
-    }""", timeout=3000)
-    switch = page.locator(".motion-switch")
-    switch.tap()
-    page.reload()
-    assert switch.get_attribute("aria-label") == "播放动效"
-    switch.tap()
-    page.wait_for_function("document.getAnimations().some(a => a.animationName === 'drift' && a.playState === 'running')")
-    page.close()
+    for mobile in (False, True):
+        check_motion(browser, mobile, errors)
     assert not errors, errors
 
 

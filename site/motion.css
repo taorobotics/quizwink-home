@@ -1,10 +1,9 @@
-/* The static scene is the resting pose. Pausing leaves every link usable. */
-.motion-switch,.github,.code,.button-face,.visit,select,footer a{
+.github,.code,.button-face,.visit,select,footer a{
   transition:background-color 160ms ease,color 160ms ease,transform 160ms var(--ease);
 }
 article::before,.ruler{transition:opacity 200ms ease}
 @media (hover:hover) and (pointer:fine){
-  .tools :is(a:hover,button:hover),.code:hover{color:#164ead;background:#fff}
+  .tools a:hover,.code:hover{color:#164ead;background:#fff}
   .code:hover{background:#edf5ff}
   select:hover,footer a:hover{color:var(--blue)}
   article:has(.launch:hover)::before{opacity:1}
@@ -44,7 +43,7 @@ article::before,.ruler{transition:opacity 200ms ease}
   .animated .reflection{animation:flash 8s linear 1.8s infinite}
   .animated .chip-2{animation:transmit 6s ease-in-out 1.5s infinite}
   .moving :is(.launch,.offer):active :is(.button-face,.visit),
-  .moving :is(.github,.motion-switch,.code):active{transform:scale(.97)}
+  .moving :is(.github,.code):active{transform:scale(.97)}
   .moving article:has(.launch:active){transform:translateY(1px)}
   .moving .offer:active{transform:scale(.985)}
 }

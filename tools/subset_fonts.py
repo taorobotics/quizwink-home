@@ -15,7 +15,7 @@ def build(font_dir):
     js = (SITE / "home.js").read_text(encoding="utf-8")
     shared = "·，。"
     translations = {
-        "SC": html + "播放动效",
+        "SC": html,
         "TC": "繁體中文" + js.split("'zh-Hant': {", 1)[1].split("\n    }", 1)[0],
         "JP": "日本語" + js.split("ja: {", 1)[1].split("\n    }", 1)[0],
     }

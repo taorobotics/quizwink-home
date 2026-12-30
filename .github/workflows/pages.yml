@@ -35,7 +35,7 @@ jobs:
           for f in [root/'index.html', root/'home.css']:
               for ref in re.findall(r'(?:src=|href=|url\()"([^"]+)"', f.read_text(encoding='utf-8')):
                   if not ref.startswith(('https://', '#')) and ref != './':
-                      assert (root/ref).is_file(), ref
+                      assert (root/ref.partition('?')[0]).is_file(), ref
           PY
       - uses: actions/upload-pages-artifact@v5.0.1
         with:

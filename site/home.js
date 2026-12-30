@@ -8,8 +8,7 @@
       eduCTA:'打開書架', svgCTA:'查找圖示', cadCTA:'開始繪圖', source:'原始碼',
       sponsor:'贊助商', api:'AI API 中轉站', shop:'AI 會員代儲',
       apiInfo:'透過單一介面呼叫 GPT、Claude、Gemini 等模型。', apiCTA:'查看串接方式',
-      shopInfo:'開通或續訂 ChatGPT、Claude、Gemini 會員。', shopCTA:'查看會員方案',
-      pause:'暫停動效', play:'播放動效'
+      shopInfo:'開通或續訂 ChatGPT、Claude、Gemini 會員。', shopCTA:'查看會員方案'
     },
     en: {
       title:'Open-source tools', lead:'Read textbooks, find icons and draw floor plans in your browser.',
@@ -19,8 +18,7 @@
       eduCTA:'Open shelf', svgCTA:'Find icons', cadCTA:'Open CAD', source:'Source',
       sponsor:'Sponsors', api:'AI API Gateway', shop:'AI Memberships',
       apiInfo:'Use GPT, Claude and Gemini through one API.', apiCTA:'Explore the API',
-      shopInfo:'Start or renew a ChatGPT, Claude or Gemini subscription.', shopCTA:'View plans',
-      pause:'Pause motion', play:'Play motion'
+      shopInfo:'Start or renew a ChatGPT, Claude or Gemini subscription.', shopCTA:'View plans'
     },
     ja: {
       title:'オープンソースの道具箱', lead:'教科書の閲覧、アイコン検索、間取り作成をブラウザで。',
@@ -30,8 +28,7 @@
       eduCTA:'本棚を開く', svgCTA:'アイコン検索', cadCTA:'図面を描く', source:'ソース',
       sponsor:'スポンサー', api:'AI API ゲートウェイ', shop:'AI サブスク代行',
       apiInfo:'ひとつの API から GPT、Claude、Gemini を利用できます。', apiCTA:'接続方法を見る',
-      shopInfo:'ChatGPT、Claude、Gemini の新規契約や更新をサポート。', shopCTA:'プランを見る',
-      pause:'アニメーションを停止', play:'アニメーションを再生'
+      shopInfo:'ChatGPT、Claude、Gemini の新規契約や更新をサポート。', shopCTA:'プランを見る'
     }
   };
   const select = document.querySelector('select');
@@ -59,21 +56,13 @@
     return unit;
   }));
 
-  const motion = document.querySelector('.motion-switch');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const labels = words[locale] || {play:'播放动效', pause:'暂停动效'};
-  let paused = false;
-  try { paused = localStorage.getItem('quizwink.motion') === 'paused'; } catch {}
+  const canAnimate = () => !reduced.matches && !document.hidden;
   function syncMotion() {
-    motion.hidden = reduced.matches;
-    document.documentElement.classList.toggle('moving', !reduced.matches && !paused);
-    if (reduced.matches || paused) resetDepth();
-    else document.documentElement.classList.add('animated');
-    motion.title = paused ? labels.play : labels.pause;
-    motion.setAttribute('aria-label', motion.title);
-  }
-  function resetDepth() {
-    document.querySelectorAll('[data-depth]').forEach(layer => layer.style.removeProperty('translate'));
+    const moving = canAnimate();
+    document.documentElement.classList.toggle('moving', moving);
+    if (moving) document.documentElement.classList.add('animated');
+    else document.querySelectorAll('[data-depth]').forEach(layer => layer.style.removeProperty('translate'));
   }
 
   // Offset the illustration layers only. Keep the hit area and type still.
@@ -86,11 +75,11 @@
       layers.forEach(layer => layer.style.removeProperty('translate'));
     }
     panel.addEventListener('pointermove', event => {
-      if (!finePointer.matches || event.pointerType !== 'mouse' || reduced.matches || paused) return;
+      if (!finePointer.matches || event.pointerType !== 'mouse' || !canAnimate()) return;
       if (event.target.closest('.code')) return clear();
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
-        if (paused || reduced.matches) return;
+        if (!canAnimate()) return;
         const box = panel.getBoundingClientRect();
         const x = (event.clientX - box.left) / box.width - .5;
         const y = (event.clientY - box.top) / box.height - .5;
@@ -104,7 +93,7 @@
     panel.addEventListener('pointercancel', clear);
   }
   syncMotion();
-  if (!paused && !reduced.matches) {
+  if (canAnimate()) {
     document.documentElement.classList.add('arrive');
     setTimeout(() => document.documentElement.classList.remove('arrive'), 1700);
   }
@@ -116,7 +105,7 @@
         target.classList.toggle('offscreen', !isIntersecting);
         if (isIntersecting && !seen.has(target) && target.matches('.scene')) {
           seen.add(target);
-          if (paused || reduced.matches) continue;
+          if (!canAnimate()) continue;
           target.classList.add('enter');
           setTimeout(() => target.classList.remove('enter'), 1500);
         }
@@ -125,11 +114,7 @@
     document.querySelectorAll('.scene, .pitch-art, .sky, .headline, .brand').forEach(el => observer.observe(el));
   }
   reduced.addEventListener('change', syncMotion);
-  motion.addEventListener('click', () => {
-    paused = !paused;
-    try { localStorage.setItem('quizwink.motion', paused ? 'paused' : 'play'); } catch {}
-    syncMotion();
-  });
+  document.addEventListener('visibilitychange', syncMotion);
 
   for (const link of document.querySelectorAll('[data-site]')) {
     const key = link.dataset.site;
