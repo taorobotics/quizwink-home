@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img">
+<title>Quizwink · __TITLE__</title>
+<defs>
+ <linearGradient id="sky" x1=".32" x2=".2" y2="1">
+  <stop stop-color="#8dcfff"/><stop offset=".52" stop-color="#c5ebff"/><stop offset="1" stop-color="#edf9ff"/>
+ </linearGradient>
+ <radialGradient id="light"><stop stop-color="#fff" stop-opacity=".67"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="hill" x2=".1" y2="1"><stop stop-color="#8fccef"/><stop offset="1" stop-color="#ddf5ff"/></linearGradient>
+ <linearGradient id="deep" x2=".25" y2="1"><stop stop-color="#0a348c"/><stop offset="1" stop-color="#2159ca"/></linearGradient>
+ <linearGradient id="front" x2=".24" y2="1"><stop stop-color="#469bff"/><stop offset=".5" stop-color="#177bf6"/><stop offset="1" stop-color="#1054d8"/></linearGradient>
+ <linearGradient id="rim" x2="0" y2="1"><stop stop-color="#61c4ff"/><stop offset=".2" stop-color="#4fafff"/><stop offset="1" stop-color="#2170e7"/></linearGradient>
+ <linearGradient id="gold" x2=".35" y2="1"><stop stop-color="#fff68c"/><stop offset=".56" stop-color="#ffbd20"/><stop offset="1" stop-color="#fe9218"/></linearGradient>
+ <linearGradient id="jade" x2=".8" y2="1"><stop stop-color="#a5ffed"/><stop offset=".52" stop-color="#39ddc2"/><stop offset="1" stop-color="#04a8aa"/></linearGradient>
+ <linearGradient id="orange" x2=".2" y2="1"><stop stop-color="#ffaf60"/><stop offset=".67" stop-color="#ff7144"/><stop offset="1" stop-color="#ef492c"/></linearGradient>
+ <radialGradient id="shade"><stop stop-color="#174eaa" stop-opacity=".38"/><stop offset="1" stop-color="#3d79cb" stop-opacity="0"/></radialGradient>
+ <clipPath id="frame"><rect width="1200" height="390" rx="34"/></clipPath>
+ <path id="spark" d="M0-19Q2-2 18 0Q2 2 0 19Q-2 2-18 0Q-2-2 0-19"/>
+ <path id="bird" d="M0 0Q11-5 19 5Q24-6 36-5" fill="none" stroke="white" stroke-linecap="round" stroke-width="3"/>
+ <g id="cloud">__CLOUD__</g>
+</defs>
+<style>
+ @media (prefers-reduced-motion:no-preference){
+  #float{animation:float 6s ease-in-out infinite}
+  #rise{animation:rise 11s ease-in-out infinite}
+  @keyframes float{50%{transform:translate(0,-6px)}}
+  @keyframes rise{50%{transform:translate(11px,-14px)}}
+ }
+</style>
+<g clip-path="url(#frame)">
+ <path fill="url(#sky)" d="M0 0h1200v390H0z"/>
+ <ellipse cx="310" cy="213" rx="572" ry="312" fill="url(#light)"/>
+ <g opacity=".64" fill="url(#hill)">
+  <path d="M0 370Q110 328 228 366Q340 387 394 362L523 326Q586 288 651 304L754 329L1047 265Q1114 253 1200 191V390H0Z"/>
+  <path d="M92 390Q282 358 399 376T653 342T873 330L1101 281L1200 252V390Z"/>
+ </g>
+ <use href="#cloud" transform="translate(1200 104) scale(-1.12 1.19)"/>
+ <use href="#cloud" transform="translate(-194 234) scale(1.22 .88)"/>
+ <use href="#cloud" transform="translate(1243 202) scale(-1.38 .94)"/>
+ <path d="M-5 364Q53 330 142 367C196 349 228 362 260 378C331 366 414 383 451 392H-5ZM597 393Q635 365 682 370Q735 330 800 365Q841 346 898 364L1200 350V395Z" fill="#fff" opacity=".76"/>
+ <path d="M580 223C665 206 693 130 632 137S654 257 761 155" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 10"/>
+ <g id="rise"><g transform="translate(596 46) rotate(-9 36 52) scale(.69)">__BALLOON__</g></g>
+ <g opacity=".96"><use href="#bird" transform="translate(1058 65) scale(.87)"/><use href="#bird" transform="translate(1119 43) scale(.56)"/><use href="#bird" transform="translate(1114 90) scale(.67)"/></g>
+ <g transform="translate(73 64) scale(1.09)" fill="none">__MARK__</g>
+ __LETTERING__
+ <ellipse cx="891" cy="351" rx="230" ry="24" fill="url(#shade)"/>
+ <g id="float">
+  <!-- An open tool caddy. The rim and the spine meet along the same vanishing lines. -->
+  <path d="M715 188L976 154L1065 196L786 236Z" fill="#184eaf" stroke="#72bdff" stroke-linejoin="round" stroke-width="8"/>
+  <path d="M781 199L781 152Q781 137 796 135L957 115Q971 114 971 130V182" fill="none" stroke="#1f62ce" stroke-width="20"/>
+  <path d="M781 197L781 149Q781 134 796 132L957 112Q971 111 971 127V180" fill="none" stroke="#68baff" stroke-width="13"/>
+  <!-- Clothbound atlas with two paper sections and a ribbon. -->
+  <g transform="translate(797 168) rotate(-18)">
+   <rect x="-57" y="-93" width="128" height="167" rx="12" fill="#c2462a"/>
+   <path d="M-42-88H65V72H-42Q-54 72-54 62V-79Q-54-88-42-88Z" fill="#fff6d5"/>
+   <path d="M-41-82H65M-41-77H65" stroke="#ffc472" stroke-width="1.7"/>
+   <path d="M37-83H55V-48L46-55L37-48Z" fill="#0e62c9"/>
+   <rect x="-58" y="-72" width="127" height="160" rx="8" fill="url(#orange)"/>
+   <path d="M-45-71V67" stroke="#dd462c" opacity=".5" stroke-width="4"/>
+   <path d="M-38-70V67" stroke="#ffb977" stroke-width="2"/>
+   <path d="M-15-40H44M-15-26H21" stroke="#fff8e9" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- Triangular drafting square. -->
+  <g transform="translate(989 139) rotate(17)">
+   <path d="M-69 83H53V-77ZM-25 62H32V-14Z" fill="#07989c" stroke="#07989c" fill-rule="evenodd" stroke-linejoin="round" stroke-width="11"/>
+   <path d="M-64 80H58V-80ZM-20 59H37V-17Z" fill="url(#jade)" stroke="#52ded2" fill-rule="evenodd" stroke-linejoin="round" stroke-width="10"/>
+   <path d="M58-79V80H-63" fill="none" stroke="#ddfffd" stroke-width="3"/>
+   <path d="M56-57H45M56-43H49M56-29H45M56-15H49M56-1H45M56 13H49M56 27H45M56 41H49" stroke="#0a818c" stroke-width="3"/>
+  </g>
+  <!-- A golden fountain pen. -->
+  <g transform="translate(902 113) rotate(12)">
+   <rect x="-24" y="26" width="48" height="132" rx="14" fill="#152e60"/>
+   <path d="M-11 40V140" stroke="#416299" stroke-width="6"/>
+   <path d="M-24 36L-39-15L0-91L39-15L24 36Z" fill="#e58d0b" stroke="#f59800" stroke-linejoin="round" stroke-width="4"/>
+   <path d="M-24 34L-39-18L0-95L39-18L24 34Z" fill="url(#gold)" stroke="#fff29d" stroke-linejoin="round" stroke-width="3"/>
+   <path d="M-37-18L0-93L-17-17L-11 34H-22Z" fill="#fff6ac"/>
+   <path d="M0-89V-17" stroke="#714512" stroke-width="4"/><circle cy="-15" r="8" fill="#583814"/>
+   <rect x="-29" y="29" width="58" height="14" rx="5" fill="url(#gold)"/>
+  </g>
+  <path d="M716 194L788 228L802 357L734 320Q726 317 725 308Z" fill="url(#deep)"/>
+  <path d="M786 226L1063 191L1051 304Q1050 325 1032 327L812 357Q792 360 791 341Z" fill="url(#front)"/>
+  <path d="M790 233L802 341Q804 352 816 350L1035 320Q1044 319 1048 313" fill="none" stroke="#68b6ff" stroke-width="3" opacity=".7"/>
+  <path d="M712 184Q704 184 705 194L707 212Q707 219 714 222L791 259L787 218Z" fill="#1356bd"/>
+  <path d="M781 221L1060 184Q1071 182 1070 192L1069 209Q1068 218 1059 220L799 258Q783 260 782 249Z" fill="url(#rim)"/>
+  <path d="M710 186L785 222L1067 184" fill="none" stroke="#a9e7ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M801 259L1053 222" fill="none" stroke="#1651bf" stroke-width="5"/>
+  <g transform="translate(922 281) skewY(-8)">
+   <rect x="-101" y="-57" width="27" height="41" rx="6" fill="#0746af"/>
+   <rect x="-102" y="-61" width="27" height="41" rx="6" fill="url(#gold)"/>
+   <path d="M-96-36H-81" stroke="#bf6208" stroke-width="4" stroke-linecap="round"/>
+   <rect x="80" y="-57" width="27" height="41" rx="6" fill="#0746af"/>
+   <rect x="79" y="-61" width="27" height="41" rx="6" fill="url(#gold)"/>
+   <path d="M85-36H100" stroke="#bf6208" stroke-width="4" stroke-linecap="round"/>
+   <ellipse cx="-24" cy="-4" rx="6" ry="9" fill="white"/>
+   <path d="M9-5Q18-16 27-5M-23 14Q0 35 25 13" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  </g>
+ </g>
+ <g fill="#ffbe23" stroke="#fff" stroke-width="3"><use href="#spark" transform="translate(1076 133) scale(1.2)"/><use href="#spark" transform="translate(660 273) scale(.85)"/></g>
+ <g fill="#fff"><use href="#spark" transform="translate(709 64) scale(.52)"/><use href="#spark" transform="translate(1102 215) scale(.55)"/></g>
+</g>
+</svg>
