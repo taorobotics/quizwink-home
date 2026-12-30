@@ -21,13 +21,13 @@
 
 <p align="center">
   <a href="https://cad.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/cad.svg" width="48%" alt="Lino CAD，用中文描述格局，預覽 3D 空間，匯出 DXF 圖面"></a>
-  <a href="https://class.quizwink.com/"><img src="../.github/readme/zh-Hant/class.svg" width="48%" alt="Lino Class · 開啟課堂白板，拖曳圖形講解畢氏定理，框選板書讓 AI 出題"></a>
+  <a href="https://class.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/class.svg" width="48%" alt="Lino Class · 開啟課堂白板，拖曳圖形講解畢氏定理，框選板書讓 AI 出題"></a>
   <br>
   <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/zh-Hant/cad-source.svg" width="24%" alt="Lino CAD · 原始碼"></a><a href="https://cad.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/cad-skills.svg" width="24%" alt="Lino CAD · 安裝 Skill"></a>
-  <a href="https://github.com/taorobotics/lino-class"><img src="../.github/readme/zh-Hant/class-source.svg" width="24%" alt="Lino Class · 原始碼"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.md"><img src="../.github/readme/zh-Hant/class-guide.svg" width="24%" alt="Lino Class · 教師指南"></a>
+  <a href="https://github.com/taorobotics/lino-class"><img src="../.github/readme/zh-Hant/class-source.svg" width="24%" alt="Lino Class · 原始碼"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.zh-Hant.md"><img src="../.github/readme/zh-Hant/class-guide.svg" width="24%" alt="Lino Class · 教師指南"></a>
 </p>
 
-<p align="center"><strong>Lino Class</strong> 目前僅提供簡體中文介面。拖曳三角形頂點就能示範畢氏定理，也可以框選板書，讓 AI 依選取的內容出題。</p>
+<p align="center"><strong>Lino Class</strong> 支援繁體中文、簡體中文、英文和日文。拖曳三角形頂點示範畢氏定理，或框選板書，讓 AI 依選取的內容出題。</p>
 
 <h3 align="center"><img src="../.github/readme/rule-left.svg" width="58" alt="">&ensp;贊助商&ensp;<img src="../.github/readme/rule-right.svg" width="58" alt=""></h3>
 

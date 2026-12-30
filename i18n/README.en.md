@@ -21,13 +21,13 @@
 
 <p align="center">
   <a href="https://cad.quizwink.com/?lang=en"><img src="../.github/readme/en/cad.svg" width="48%" alt="Lino CAD · Describe a floor plan in Chinese, preview it in 3D and export an editable DXF drawing"></a>
-  <a href="https://class.quizwink.com/"><img src="../.github/readme/en/class.svg" width="48%" alt="Lino Class · Open the classroom whiteboard to demonstrate the Pythagorean theorem or select notes to generate practice questions with AI"></a>
+  <a href="https://class.quizwink.com/?lang=en"><img src="../.github/readme/en/class.svg" width="48%" alt="Lino Class · Open the classroom whiteboard to demonstrate the Pythagorean theorem or select notes to generate practice questions with AI"></a>
   <br>
   <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/en/cad-source.svg" width="24%" alt="Lino CAD · Source"></a><a href="https://cad.quizwink.com/?lang=en#skill"><img src="../.github/readme/cad-skills.svg" width="24%" alt="Lino CAD · Get Skill"></a>
-  <a href="https://github.com/taorobotics/lino-class"><img src="../.github/readme/en/class-source.svg" width="24%" alt="Lino Class · Source"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.md"><img src="../.github/readme/en/class-guide.svg" width="24%" alt="Lino Class · Teacher’s guide"></a>
+  <a href="https://github.com/taorobotics/lino-class"><img src="../.github/readme/en/class-source.svg" width="24%" alt="Lino Class · Source"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.en.md"><img src="../.github/readme/en/class-guide.svg" width="24%" alt="Lino Class · Teacher’s guide"></a>
 </p>
 
-<p align="center"><strong>Lino Class</strong> is currently available only in Simplified Chinese. Drag a vertex of the triangle to demonstrate the Pythagorean theorem, or select notes on the whiteboard and ask AI to turn them into practice questions.</p>
+<p align="center"><strong>Lino Class</strong> supports English, Japanese, Simplified Chinese and Traditional Chinese. Drag a vertex to explore the Pythagorean theorem, or select notes on the whiteboard and ask AI to turn them into practice questions.</p>
 
 <h3 align="center"><img src="../.github/readme/rule-left.svg" width="58" alt="">&ensp;Sponsors&ensp;<img src="../.github/readme/rule-right.svg" width="58" alt=""></h3>
 

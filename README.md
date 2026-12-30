@@ -21,13 +21,13 @@
 
 <p align="center">
   <a href="https://cad.quizwink.com/"><img src=".github/readme/zh/cad.svg" width="48%" alt="Lino CAD，用中文描述户型，预览 3D 空间，导出 DXF 图纸"></a>
-  <a href="https://class.quizwink.com/"><img src=".github/readme/zh/class.svg" width="48%" alt="Lino Class · 打开课堂白板，拖动图形讲解勾股定理，框选板书让 AI 出题"></a>
+  <a href="https://class.quizwink.com/?lang=zh"><img src=".github/readme/zh/class.svg" width="48%" alt="Lino Class · 打开课堂白板，拖动图形讲解勾股定理，框选板书让 AI 出题"></a>
   <br>
   <a href="https://github.com/taorobotics/lino-cad"><img src=".github/readme/zh/cad-source.svg" width="24%" alt="Lino CAD · 源码"></a><a href="https://cad.quizwink.com/#skill"><img src=".github/readme/cad-skills.svg" width="24%" alt="Lino CAD · 安装 Skill"></a>
   <a href="https://github.com/taorobotics/lino-class"><img src=".github/readme/zh/class-source.svg" width="24%" alt="Lino Class · 源码"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.md"><img src=".github/readme/zh/class-guide.svg" width="24%" alt="Lino Class · 教师指南"></a>
 </p>
 
-<p align="center"><strong>Lino Class</strong> 目前仅提供简体中文界面。拖动三角形顶点就能演示勾股定理，也可以框选板书，让 AI 根据选区出题。</p>
+<p align="center"><strong>Lino Class</strong> 支持简体中文、繁体中文、英语和日语。拖动三角形顶点演示勾股定理，或框选板书，让 AI 根据选区出题。</p>
 
 <h3 align="center"><img src=".github/readme/rule-left.svg" width="58" alt="">&ensp;赞助商&ensp;<img src=".github/readme/rule-right.svg" width="58" alt=""></h3>
 

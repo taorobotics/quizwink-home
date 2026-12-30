@@ -21,13 +21,13 @@
 
 <p align="center">
   <a href="https://cad.quizwink.com/?lang=ja"><img src="../.github/readme/ja/cad.svg" width="48%" alt="Lino CAD。中国語で間取りを説明し、3D で確認して、DXF 図面を書き出せます。"></a>
-  <a href="https://class.quizwink.com/"><img src="../.github/readme/ja/class.svg" width="48%" alt="Lino Class · 授業用ホワイトボードを開く。図形を動かして三平方の定理を説明したり、板書を選んで AI で問題を作成したりできます。"></a>
+  <a href="https://class.quizwink.com/?lang=ja"><img src="../.github/readme/ja/class.svg" width="48%" alt="Lino Class · 授業用ホワイトボードを開く。図形を動かして三平方の定理を説明したり、板書を選んで AI で問題を作成したりできます。"></a>
   <br>
   <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/ja/cad-source.svg" width="24%" alt="Lino CAD · ソース"></a><a href="https://cad.quizwink.com/?lang=ja#skill"><img src="../.github/readme/cad-skills.svg" width="24%" alt="Lino CAD · スキル"></a>
-  <a href="https://github.com/taorobotics/lino-class"><img src="../.github/readme/ja/class-source.svg" width="24%" alt="Lino Class · ソース"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.md"><img src="../.github/readme/ja/class-guide.svg" width="24%" alt="Lino Class · 教師向けガイド"></a>
+  <a href="https://github.com/taorobotics/lino-class"><img src="../.github/readme/ja/class-source.svg" width="24%" alt="Lino Class · ソース"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.ja.md"><img src="../.github/readme/ja/class-guide.svg" width="24%" alt="Lino Class · 教師向けガイド"></a>
 </p>
 
-<p align="center"><strong>Lino Class</strong> の画面は現在、中国語（簡体字）のみです。三角形の頂点をドラッグして三平方の定理を説明したり、板書の一部を選んで AI に練習問題を作ってもらったりできます。</p>
+<p align="center"><strong>Lino Class</strong> は日本語、英語、中国語（簡体字・繁体字）に対応しています。三角形の頂点をドラッグして三平方の定理を説明したり、板書を選んで AI に練習問題を作ってもらったりできます。</p>
 
 <h3 align="center"><img src="../.github/readme/rule-left.svg" width="58" alt="">&ensp;スポンサー&ensp;<img src="../.github/readme/rule-right.svg" width="58" alt=""></h3>
 

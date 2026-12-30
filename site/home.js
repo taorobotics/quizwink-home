@@ -16,7 +16,7 @@
       book:'Textbook Shelf', edu:'Explore Chinese textbooks for grades 1–9, interactive diagrams and word games.',
       svg:'Search for logos and interface icons. Copy the SVG code or download a collection.',
       cad:'Describe a floor plan in Chinese, preview it in 3D and export an editable DXF file.',
-      classroom:'Explore the Pythagorean theorem. Turn board notes into AI exercises in Chinese.', classCTA:'Open board',
+      classroom:'Explore the Pythagorean theorem. Turn selected notes into practice questions with AI.', classCTA:'Open board',
       eduCTA:'Open shelf', svgCTA:'Find icons', cadCTA:'Open CAD', source:'Source',
       sponsor:'Sponsors', api:'AI API Gateway', shop:'AI Memberships',
       apiInfo:'Use GPT, Claude and Gemini through one API.', apiCTA:'Explore the API',
@@ -27,7 +27,7 @@
       book:'義務教育の本棚', edu:'中国の小学・中学の教科書を学年と教科で検索。動く図解や二人対戦の英単語クイズも楽しめます。',
       svg:'ブランドロゴや UI アイコンを検索し、SVG コードをコピーしたり、まとめてダウンロードしたりできます。',
       cad:'中国語で間取りを説明し、3D で確認して、編集可能な DXF 図面を書き出せます。',
-      classroom:'図形を動かして三平方の定理を解説。板書を囲むと AI が中国語の練習問題を作成します。', classCTA:'白板を開く',
+      classroom:'図形を動かして三平方の定理を解説。板書を囲むと AI が練習問題を作成します。', classCTA:'白板を開く',
       eduCTA:'本棚を開く', svgCTA:'アイコン検索', cadCTA:'図面を描く', source:'ソース',
       sponsor:'スポンサー', api:'AI API ゲートウェイ', shop:'AI サブスク代行',
       apiInfo:'ひとつの API から GPT、Claude、Gemini を利用できます。', apiCTA:'接続方法を見る',
@@ -132,7 +132,9 @@
     const key = link.dataset.site;
     const onDomain = ['quizwink.com', 'www.quizwink.com'].includes(location.hostname);
     const dest = new URL(onDomain ? 'https://' + key + '.quizwink.com/' : link.href);
-    if (key !== 'edu' && key !== 'class' && locale !== 'zh-CN') {
+    if (key === 'class') {
+      dest.searchParams.set('lang', locale === 'zh-CN' ? 'zh' : locale);
+    } else if (key !== 'edu' && locale !== 'zh-CN') {
       dest.searchParams.set('lang', key === 'svg' && locale === 'zh-Hant' ? 'zh-TW' : locale);
     }
     link.href = dest.href;

@@ -81,7 +81,9 @@ def check_links(page, locale):
         assert name in card.get_attribute("class").split(), (locale, name)
         launch = card.locator(f'.launch[data-site="{site}"]')
         expected = f"https://{site}.quizwink.com/"
-        if site in ("svg", "cad") and locale != "zh-CN":
+        if site == "class":
+            expected += "?lang=" + ("zh" if locale == "zh-CN" else locale)
+        elif site in ("svg", "cad") and locale != "zh-CN":
             lang = "zh-TW" if (site, locale) == ("svg", "zh-Hant") else locale
             expected += "?lang=" + lang
         assert launch.get_attribute("href") == expected, (locale, name, launch.get_attribute("href"))
