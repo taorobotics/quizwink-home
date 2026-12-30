@@ -13,7 +13,7 @@ article::before,.ruler{transition:opacity 200ms ease}
   .shop:hover .visit{background:#ffe69c}
 }
 
-/* One entrance, starting at the title and finishing with the four scenes. */
+/* One entrance, starting at the title and finishing with the project scenes. */
 @media (prefers-reduced-motion:no-preference){
   summary svg:last-child{transition:transform .22s var(--ease)}
   .language[open] nav{animation:unfold .24s var(--ease);transform-origin:70% top}
@@ -27,6 +27,7 @@ article::before,.ruler{transition:opacity 200ms ease}
   .moving .enter .plants,.moving .enter .table{animation:build 650ms var(--ease) 530ms backwards}
   .moving .enter .class-board{animation:build 650ms var(--ease) 550ms backwards}
   .moving .enter .class-set-square{animation:press-in 640ms var(--ease) 610ms backwards}
+  .moving .enter .slide-stack{animation:build 650ms var(--ease) 300ms backwards}
   .moving.arrive .rays{animation:appear 500ms var(--ease) 350ms backwards}
   .animated .balloon{animation:drift 7s ease-in-out infinite}
   .animated .cloud{animation:clouds 18s ease-in-out infinite alternate}

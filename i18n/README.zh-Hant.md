@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/cover.svg" width="1200" alt="Quizwink · 四個開源工具，讀課本、找圖示、畫平面圖、用白板上課"></a>
+  <a href="https://quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/cover.svg" width="1200" alt="Quizwink · 五個開源工具，讀課本、找圖示、畫平面圖、用白板上課、製作簡報"></a>
 </p>
 
 <p align="center">
@@ -9,22 +9,24 @@
   <a href="README.ja.md">日本語</a>
 </p>
 
-<p align="center">Quizwink 收錄四個開源工具，方便你查課本、找 SVG 圖示、畫平面圖、用白板上課。</p>
+<p align="center">Quizwink 收錄五個開源工具，方便你查課本、找 SVG 圖示、畫平面圖、用白板上課、製作簡報。</p>
 
 <p align="center">
-  <a href="https://edu.quizwink.com/"><img src="../.github/readme/zh-Hant/books.svg" width="48%" alt="九年義務教育·書架，依年級和學科查找課本，體驗互動插圖和雙人單字 PK"></a>
-  <a href="https://svg.quizwink.com/?lang=zh-TW"><img src="../.github/readme/zh-Hant/picker.svg" width="48%" alt="SVG Picker，搜尋品牌標誌和介面圖示，複製 SVG 或批次下載"></a>
+  <a href="https://edu.quizwink.com/"><img src="../.github/readme/zh-Hant/books.svg" width="32%" alt="九年義務教育·書架，依年級和學科查找課本，體驗互動插圖和雙人單字 PK"></a>
+  <a href="https://svg.quizwink.com/?lang=zh-TW"><img src="../.github/readme/zh-Hant/picker.svg" width="32%" alt="SVG Picker，搜尋品牌標誌和介面圖示，複製 SVG 或批次下載"></a>
+  <a href="https://cad.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/cad.svg" width="32%" alt="Lino CAD，用中文描述格局，預覽 3D 空間，匯出 DXF 圖面"></a>
   <br>
-  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/zh-Hant/books-source.svg" width="24%" alt="九年義務教育·書架 · 原始碼"></a><a href="https://edu.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/books-skills.svg" width="24%" alt="九年義務教育·書架 · 安裝 Skill"></a>
-  <a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/zh-Hant/picker-source.svg" width="24%" alt="SVG Picker · 原始碼"></a><a href="https://svg.quizwink.com/?lang=zh-TW#skill"><img src="../.github/readme/picker-skills.svg" width="24%" alt="SVG Picker · 安裝 Skill"></a>
+  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/zh-Hant/books-source.svg" width="16%" alt="九年義務教育·書架 · 原始碼"></a><a href="https://edu.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/books-skills.svg" width="16%" alt="九年義務教育·書架 · 安裝 Skill"></a>
+  <a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/zh-Hant/picker-source.svg" width="16%" alt="SVG Picker · 原始碼"></a><a href="https://svg.quizwink.com/?lang=zh-TW#skill"><img src="../.github/readme/picker-skills.svg" width="16%" alt="SVG Picker · 安裝 Skill"></a>
+  <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/zh-Hant/cad-source.svg" width="16%" alt="Lino CAD · 原始碼"></a><a href="https://cad.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/cad-skills.svg" width="16%" alt="Lino CAD · 安裝 Skill"></a>
 </p>
 
 <p align="center">
-  <a href="https://cad.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/cad.svg" width="48%" alt="Lino CAD，用中文描述格局，預覽 3D 空間，匯出 DXF 圖面"></a>
-  <a href="https://class.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/class.svg" width="48%" alt="Lino Class · 開啟課堂白板，拖曳圖形講解畢氏定理，框選板書讓 AI 出題"></a>
+  <a href="https://class.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/class.svg" width="32%" alt="Lino Class · 開啟課堂白板，拖曳圖形講解畢氏定理，框選板書讓 AI 出題"></a>
+  <a href="https://slides.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/slides.svg" width="32%" alt="Lino Slides，將大綱或 Markdown 製成可編輯的 PPTX 和互動網頁"></a>
   <br>
-  <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/zh-Hant/cad-source.svg" width="24%" alt="Lino CAD · 原始碼"></a><a href="https://cad.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/cad-skills.svg" width="24%" alt="Lino CAD · 安裝 Skill"></a>
-  <a href="https://github.com/taorobotics/lino-class"><img src="../.github/readme/zh-Hant/class-source.svg" width="24%" alt="Lino Class · 原始碼"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.zh-Hant.md"><img src="../.github/readme/zh-Hant/class-guide.svg" width="24%" alt="Lino Class · 教師指南"></a>
+  <a href="https://github.com/taorobotics/lino-class"><img src="../.github/readme/zh-Hant/class-source.svg" width="16%" alt="Lino Class · 原始碼"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.zh-Hant.md"><img src="../.github/readme/zh-Hant/class-guide.svg" width="16%" alt="Lino Class · 教師指南"></a>
+  <a href="https://github.com/taorobotics/lino-slides"><img src="../.github/readme/zh-Hant/slides-source.svg" width="16%" alt="Lino Slides · 原始碼"></a><a href="https://slides.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/slides-skills.svg" width="16%" alt="Lino Slides · 安裝 Skill"></a>
 </p>
 
 <p align="center"><strong>Lino Class</strong> 支援繁體中文、簡體中文、英文和日文。拖曳三角形頂點示範畢氏定理，或框選板書，讓 AI 依選取的內容出題。</p>
@@ -36,12 +38,12 @@
   <a href="https://shop.linoroute.com/"><img src="../.github/readme/zh-Hant/linoroute-shop.svg" width="49%" alt="LinoRoute · AI 會員代儲，查看會員方案"></a>
 </p>
 
-## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 三個 Skills 的安裝提示詞
+## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 四個 Skills 的安裝提示詞
 
-將下方提示詞傳給 AI 助理，即可一次安裝三個 Skills。也可以點選書架、SVG Picker 或 Lino CAD 下方的 **Skills**，查看各自的安裝提示詞與使用範例。
+將下方提示詞傳給 AI 助理，即可一次安裝四個 Skills。也可以點選書架、SVG Picker、Lino CAD 或 Lino Slides 下方的 **Skills**，查看各自的安裝提示詞與使用範例。
 
 ```text
-請幫我安裝以下三個 Skills，分別用來查課本、找 SVG 圖示和畫平面圖。
+請幫我安裝以下四個 Skills，分別用來查課本、找 SVG 圖示、畫平面圖和製作簡報。
 先辨識目前的執行環境，閱讀各自的 SKILL.md，選擇合適的安裝方式，保留現有的本機修改。
 安裝後逐一確認能否正常使用，並為每個 Skill 提供一句試用提示詞。
 如果有任何 Skill 無法安裝或執行，請說明具體原因。
@@ -49,6 +51,7 @@
 https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
 https://github.com/taorobotics/svg-picker/tree/main/skills/svg-picker
 https://github.com/taorobotics/lino-cad/tree/main/skills/lino-cad
+https://github.com/taorobotics/lino-slides/tree/main/skills/lino-slides
 ```
 
 ## <img src="../.github/readme/section-2.svg" alt="02" width="66" align="absmiddle"> 本機預覽與維護
@@ -59,7 +62,7 @@ https://github.com/taorobotics/lino-cad/tree/main/skills/lino-cad
 python -m http.server 8080 --bind 127.0.0.1 --directory site
 ```
 
-**更新插畫**　在 [index.html](../site/index.html) 編輯首頁插畫圖層，在 [motion.css](../site/motion.css) 調整動效。Lino Class 的首頁和 README 插畫共用 [class-motion.css](../site/class-motion.css)。使用 Python 3.10 或更新版本執行下列指令，重新產生四種語言的 README 插畫。
+**更新插畫**　在 [index.html](../site/index.html) 編輯首頁插畫圖層，在 [motion.css](../site/motion.css) 調整動效。首頁和 README 中的 Lino Class 插畫共用 [class-motion.css](../site/class-motion.css)，Lino Slides 插畫共用 [slides-motion.css](../site/slides-motion.css)。使用 Python 3.10 或更新版本執行下列指令，重新產生四種語言的 README 插畫。
 
 ```sh
 python -m pip install "fonttools[woff]"
@@ -73,7 +76,7 @@ python tools/subset_fonts.py /path/to/fonts
 python tools/readme_art.py
 ```
 
-> 推送至 `main` 後，[GitHub Actions](../.github/workflows/pages.yml) 只發布 `site/`。首頁動效自動播放，並遵循系統的「減少動態效果」設定。停用 JavaScript 後，仍可開啟四個工具並查看各自的原始碼。
+> 推送至 `main` 後，[GitHub Actions](../.github/workflows/pages.yml) 只發布 `site/`。首頁動效自動播放，並遵循系統的「減少動態效果」設定。停用 JavaScript 後，仍可開啟五個工具並查看各自的原始碼。
 
 ## <img src="../.github/readme/section-3.svg" alt="03" width="66" align="absmiddle"> 授權與素材來源
 

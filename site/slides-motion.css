@@ -1,0 +1,14 @@
+/* Reuse the chart motion on the homepage and inside each README illustration. */
+@media (prefers-reduced-motion:no-preference){
+  .animated .slide-chart{animation:slide-chart-hover 5s ease-in-out infinite}
+  .animated .slide-bar{
+    transform-box:fill-box;
+    transform-origin:center bottom;
+    animation:slide-chart-update 6s ease-in-out infinite;
+  }
+  .animated .slide-bar:nth-child(2){animation-delay:-.25s}
+  .animated .slide-bar:nth-child(3){animation-delay:-.5s}
+  .animated .slide-bar:nth-child(4){animation-delay:-.75s}
+  @keyframes slide-chart-hover{50%{transform:translateY(-6px)}}
+  @keyframes slide-chart-update{0%,16%,60%,100%{transform:none}38%{transform:scaleY(.62)}}
+}

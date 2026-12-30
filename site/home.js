@@ -1,33 +1,36 @@
 (() => {
   const words = {
     'zh-Hant': {
-      title:'開源工具箱', lead:'讀課本、找圖示、畫平面圖、上互動課，打開瀏覽器就能用。',
+      title:'開源工具箱', lead:'讀課本、找圖示、畫平面圖、上互動課、做簡報，打開瀏覽器就能用。',
       book:'九年義務教育·書架', edu:'依年級和學科找課本，\n體驗互動插圖和雙人單字 PK。',
       svg:'搜尋品牌標誌和介面圖示，\n複製 SVG 程式碼或批次下載。',
       cad:'用中文描述格局，預覽 3D 空間，\n匯出可編輯的 DXF 圖面。',
       classroom:'拖曳圖形講解畢氏定理，\n框選板書，讓 AI 出練習題。', classCTA:'打開白板',
+      slides:'將大綱或 Markdown 製成\n可編輯的 PPTX 和互動網頁。', slidesCTA:'製作簡報',
       eduCTA:'打開書架', svgCTA:'查找圖示', cadCTA:'開始繪圖', source:'原始碼',
       sponsor:'贊助商', api:'AI API 中轉站', shop:'AI 會員代儲',
       apiInfo:'透過單一介面呼叫 GPT、Claude、Gemini 等模型。', apiCTA:'查看串接方式',
       shopInfo:'開通或續訂 ChatGPT、Claude、Gemini 會員。', shopCTA:'查看會員方案'
     },
     en: {
-      title:'Open-source tools', lead:'Read textbooks, find icons, draw floor plans and teach in your browser.',
+      title:'Open-source tools', lead:'Read textbooks, find icons, draw floor plans, teach and make slides in your browser.',
       book:'Textbook Shelf', edu:'Explore Chinese textbooks for grades 1–9, interactive diagrams and word games.',
       svg:'Search for logos and interface icons. Copy the SVG code or download a collection.',
       cad:'Describe a floor plan in Chinese, preview it in 3D and export an editable DXF file.',
       classroom:'Explore the Pythagorean theorem. Turn selected notes into practice questions with AI.', classCTA:'Open board',
+      slides:'Turn outlines or Markdown into editable PowerPoint slides and interactive web presentations.', slidesCTA:'Make slides',
       eduCTA:'Open shelf', svgCTA:'Find icons', cadCTA:'Open CAD', source:'Source',
       sponsor:'Sponsors', api:'AI API Gateway', shop:'AI Memberships',
       apiInfo:'Use GPT, Claude and Gemini through one API.', apiCTA:'Explore the API',
       shopInfo:'Start or renew a ChatGPT, Claude or Gemini subscription.', shopCTA:'View plans'
     },
     ja: {
-      title:'オープンソースの道具箱', lead:'教科書の閲覧、アイコン検索、間取り作成、授業もブラウザで。',
+      title:'オープンソースの道具箱', lead:'教科書の閲覧、アイコン検索、間取り作成、授業、スライド作成もブラウザで。',
       book:'義務教育の本棚', edu:'中国の小学・中学の教科書を学年と教科で検索。動く図解や二人対戦の英単語クイズも楽しめます。',
       svg:'ブランドロゴや UI アイコンを検索し、SVG コードをコピーしたり、まとめてダウンロードしたりできます。',
       cad:'中国語で間取りを説明し、3D で確認して、編集可能な DXF 図面を書き出せます。',
       classroom:'図形を動かして三平方の定理を解説。板書を囲むと AI が練習問題を作成します。', classCTA:'白板を開く',
+      slides:'構成案や Markdown から、編集できる PPTX とインタラクティブなウェブ資料を作成。', slidesCTA:'スライド作成',
       eduCTA:'本棚を開く', svgCTA:'アイコン検索', cadCTA:'図面を描く', source:'ソース',
       sponsor:'スポンサー', api:'AI API ゲートウェイ', shop:'AI サブスク代行',
       apiInfo:'ひとつの API から GPT、Claude、Gemini を利用できます。', apiCTA:'接続方法を見る',
