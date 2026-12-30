@@ -10,33 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://edu.quizwink.com/"><img src=".github/readme/zh/books.svg" width="960" alt="九年义务教育·书架，按年级和学科找课本，体验互动插图和双人单词 PK"></a>
-</p>
-
-<p align="center">
-  <a href="https://edu.quizwink.com/"><img src=".github/readme/web.svg" width="15" alt=""> <strong>打开书架</strong></a> 
-  <a href="https://github.com/taorobotics/AI_Education"><img src=".github/readme/code.svg" width="15" alt=""> 源码</a> 
-  <a href="https://edu.quizwink.com/#skill"><img src=".github/readme/skill.svg" width="15" alt=""> 安装 Skill</a>
-</p>
-
-<p align="center">
-  <a href="https://svg.quizwink.com/"><img src=".github/readme/zh/picker.svg" width="960" alt="SVG Picker，搜索品牌标志和界面图标，复制 SVG 或批量下载"></a>
-</p>
-
-<p align="center">
-  <a href="https://svg.quizwink.com/"><img src=".github/readme/web.svg" width="15" alt=""> <strong>查找图标</strong></a> 
-  <a href="https://github.com/taorobotics/svg-picker"><img src=".github/readme/code.svg" width="15" alt=""> 源码</a> 
-  <a href="https://svg.quizwink.com/#skill"><img src=".github/readme/skill.svg" width="15" alt=""> 安装 Skill</a>
-</p>
-
-<p align="center">
-  <a href="https://cad.quizwink.com/"><img src=".github/readme/zh/cad.svg" width="960" alt="Lino CAD，用中文描述户型，预览 3D 空间，导出 DXF 图纸"></a>
-</p>
-
-<p align="center">
-  <a href="https://cad.quizwink.com/"><img src=".github/readme/web.svg" width="15" alt=""> <strong>开始绘图</strong></a> 
-  <a href="https://github.com/taorobotics/lino-cad"><img src=".github/readme/code.svg" width="15" alt=""> 源码</a> 
-  <a href="https://cad.quizwink.com/#skill"><img src=".github/readme/skill.svg" width="15" alt=""> 安装 Skill</a>
+  <a href="https://edu.quizwink.com/"><img src=".github/readme/zh/books.svg" width="32%" alt="九年义务教育·书架，按年级和学科找课本，体验互动插图和双人单词 PK"></a>
+  <a href="https://svg.quizwink.com/"><img src=".github/readme/zh/picker.svg" width="32%" alt="SVG Picker，搜索品牌标志和界面图标，复制 SVG 或批量下载"></a>
+  <a href="https://cad.quizwink.com/"><img src=".github/readme/zh/cad.svg" width="32%" alt="Lino CAD，用中文描述户型，预览 3D 空间，导出 DXF 图纸"></a>
+  <br>
+  <a href="https://github.com/taorobotics/AI_Education"><img src=".github/readme/zh/source.svg" width="16%" alt="九年义务教育·书架 · 源码"></a><a href="https://edu.quizwink.com/#skill"><img src=".github/readme/install.svg" width="16%" alt="九年义务教育·书架 · 安装 Skill"></a>
+  <a href="https://github.com/taorobotics/svg-picker"><img src=".github/readme/zh/source.svg" width="16%" alt="SVG Picker · 源码"></a><a href="https://svg.quizwink.com/#skill"><img src=".github/readme/install.svg" width="16%" alt="SVG Picker · 安装 Skill"></a>
+  <a href="https://github.com/taorobotics/lino-cad"><img src=".github/readme/zh/source.svg" width="16%" alt="Lino CAD · 源码"></a><a href="https://cad.quizwink.com/#skill"><img src=".github/readme/install.svg" width="16%" alt="Lino CAD · 安装 Skill"></a>
 </p>
 
 <h3 align="center">赞助商</h3>

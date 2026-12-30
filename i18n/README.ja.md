@@ -10,33 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://edu.quizwink.com/"><img src="../.github/readme/ja/books.svg" width="960" alt="義務教育の本棚。中国の小中学校の教科書を検索し、動く図解や二人対戦の英単語クイズを楽しめます。"></a>
-</p>
-
-<p align="center">
-  <a href="https://edu.quizwink.com/"><img src="../.github/readme/web.svg" width="15" alt=""> <strong>本棚を開く</strong></a> 
-  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/code.svg" width="15" alt=""> ソース</a> 
-  <a href="https://edu.quizwink.com/?lang=ja#skill"><img src="../.github/readme/skill.svg" width="15" alt=""> スキル</a>
-</p>
-
-<p align="center">
-  <a href="https://svg.quizwink.com/?lang=ja"><img src="../.github/readme/ja/picker.svg" width="960" alt="SVG Picker。ロゴやアイコンを検索し、SVG コードをコピーしたり、まとめてダウンロードしたりできます。"></a>
-</p>
-
-<p align="center">
-  <a href="https://svg.quizwink.com/?lang=ja"><img src="../.github/readme/web.svg" width="15" alt=""> <strong>SVG 検索</strong></a> 
-  <a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/code.svg" width="15" alt=""> ソース</a> 
-  <a href="https://svg.quizwink.com/?lang=ja#skill"><img src="../.github/readme/skill.svg" width="15" alt=""> スキル</a>
-</p>
-
-<p align="center">
-  <a href="https://cad.quizwink.com/?lang=ja"><img src="../.github/readme/ja/cad.svg" width="960" alt="Lino CAD。中国語で間取りを説明し、3D で確認して、DXF 図面を書き出せます。"></a>
-</p>
-
-<p align="center">
-  <a href="https://cad.quizwink.com/?lang=ja"><img src="../.github/readme/web.svg" width="15" alt=""> <strong>図面を描く</strong></a> 
-  <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/code.svg" width="15" alt=""> ソース</a> 
-  <a href="https://cad.quizwink.com/?lang=ja#skill"><img src="../.github/readme/skill.svg" width="15" alt=""> スキル</a>
+  <a href="https://edu.quizwink.com/"><img src="../.github/readme/ja/books.svg" width="32%" alt="義務教育の本棚。中国の小中学校の教科書を検索し、動く図解や二人対戦の英単語クイズを楽しめます。"></a>
+  <a href="https://svg.quizwink.com/?lang=ja"><img src="../.github/readme/ja/picker.svg" width="32%" alt="SVG Picker。ロゴやアイコンを検索し、SVG コードをコピーしたり、まとめてダウンロードしたりできます。"></a>
+  <a href="https://cad.quizwink.com/?lang=ja"><img src="../.github/readme/ja/cad.svg" width="32%" alt="Lino CAD。中国語で間取りを説明し、3D で確認して、DXF 図面を書き出せます。"></a>
+  <br>
+  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/ja/source.svg" width="16%" alt="義務教育の本棚 · ソース"></a><a href="https://edu.quizwink.com/?lang=ja#skill"><img src="../.github/readme/install.svg" width="16%" alt="義務教育の本棚 · スキル"></a>
+  <a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/ja/source.svg" width="16%" alt="SVG Picker · ソース"></a><a href="https://svg.quizwink.com/?lang=ja#skill"><img src="../.github/readme/install.svg" width="16%" alt="SVG Picker · スキル"></a>
+  <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/ja/source.svg" width="16%" alt="Lino CAD · ソース"></a><a href="https://cad.quizwink.com/?lang=ja#skill"><img src="../.github/readme/install.svg" width="16%" alt="Lino CAD · スキル"></a>
 </p>
 
 <h3 align="center">スポンサー</h3>

@@ -10,33 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://edu.quizwink.com/"><img src="../.github/readme/en/books.svg" width="960" alt="Textbook Shelf · Browse Chinese textbooks for grades 1–9, explore interactive diagrams and play vocabulary duels"></a>
-</p>
-
-<p align="center">
-  <a href="https://edu.quizwink.com/"><img src="../.github/readme/web.svg" width="15" alt=""> <strong>Read</strong></a> 
-  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/code.svg" width="15" alt=""> Source</a> 
-  <a href="https://edu.quizwink.com/?lang=en#skill"><img src="../.github/readme/skill.svg" width="15" alt=""> Get Skill</a>
-</p>
-
-<p align="center">
-  <a href="https://svg.quizwink.com/?lang=en"><img src="../.github/readme/en/picker.svg" width="960" alt="SVG Picker · Find logos and interface icons, copy SVG code or download a collection"></a>
-</p>
-
-<p align="center">
-  <a href="https://svg.quizwink.com/?lang=en"><img src="../.github/readme/web.svg" width="15" alt=""> <strong>Find icons</strong></a> 
-  <a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/code.svg" width="15" alt=""> Source</a> 
-  <a href="https://svg.quizwink.com/?lang=en#skill"><img src="../.github/readme/skill.svg" width="15" alt=""> Get Skill</a>
-</p>
-
-<p align="center">
-  <a href="https://cad.quizwink.com/?lang=en"><img src="../.github/readme/en/cad.svg" width="960" alt="Lino CAD · Describe a floor plan in Chinese, preview it in 3D and export an editable DXF drawing"></a>
-</p>
-
-<p align="center">
-  <a href="https://cad.quizwink.com/?lang=en"><img src="../.github/readme/web.svg" width="15" alt=""> <strong>Draw</strong></a> 
-  <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/code.svg" width="15" alt=""> Source</a> 
-  <a href="https://cad.quizwink.com/?lang=en#skill"><img src="../.github/readme/skill.svg" width="15" alt=""> Get Skill</a>
+  <a href="https://edu.quizwink.com/"><img src="../.github/readme/en/books.svg" width="32%" alt="Textbook Shelf · Browse Chinese textbooks for grades 1–9, explore interactive diagrams and play vocabulary duels"></a>
+  <a href="https://svg.quizwink.com/?lang=en"><img src="../.github/readme/en/picker.svg" width="32%" alt="SVG Picker · Find logos and interface icons, copy SVG code or download a collection"></a>
+  <a href="https://cad.quizwink.com/?lang=en"><img src="../.github/readme/en/cad.svg" width="32%" alt="Lino CAD · Describe a floor plan in Chinese, preview it in 3D and export an editable DXF drawing"></a>
+  <br>
+  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/en/source.svg" width="16%" alt="Textbook Shelf · Source"></a><a href="https://edu.quizwink.com/?lang=en#skill"><img src="../.github/readme/install.svg" width="16%" alt="Textbook Shelf · Get Skill"></a>
+  <a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/en/source.svg" width="16%" alt="SVG Picker · Source"></a><a href="https://svg.quizwink.com/?lang=en#skill"><img src="../.github/readme/install.svg" width="16%" alt="SVG Picker · Get Skill"></a>
+  <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/en/source.svg" width="16%" alt="Lino CAD · Source"></a><a href="https://cad.quizwink.com/?lang=en#skill"><img src="../.github/readme/install.svg" width="16%" alt="Lino CAD · Get Skill"></a>
 </p>
 
 <h3 align="center">Sponsors</h3>

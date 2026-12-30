@@ -10,33 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://edu.quizwink.com/"><img src="../.github/readme/zh-Hant/books.svg" width="960" alt="九年義務教育·書架，依年級和學科查找課本，體驗互動插圖和雙人單字 PK"></a>
-</p>
-
-<p align="center">
-  <a href="https://edu.quizwink.com/"><img src="../.github/readme/web.svg" width="15" alt=""> <strong>打開書架</strong></a> 
-  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/code.svg" width="15" alt=""> 原始碼</a> 
-  <a href="https://edu.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/skill.svg" width="15" alt=""> 安裝 Skill</a>
-</p>
-
-<p align="center">
-  <a href="https://svg.quizwink.com/?lang=zh-TW"><img src="../.github/readme/zh-Hant/picker.svg" width="960" alt="SVG Picker，搜尋品牌標誌和介面圖示，複製 SVG 或批次下載"></a>
-</p>
-
-<p align="center">
-  <a href="https://svg.quizwink.com/?lang=zh-TW"><img src="../.github/readme/web.svg" width="15" alt=""> <strong>查找圖示</strong></a> 
-  <a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/code.svg" width="15" alt=""> 原始碼</a> 
-  <a href="https://svg.quizwink.com/?lang=zh-TW#skill"><img src="../.github/readme/skill.svg" width="15" alt=""> 安裝 Skill</a>
-</p>
-
-<p align="center">
-  <a href="https://cad.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/cad.svg" width="960" alt="Lino CAD，用中文描述格局，預覽 3D 空間，匯出 DXF 圖面"></a>
-</p>
-
-<p align="center">
-  <a href="https://cad.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/web.svg" width="15" alt=""> <strong>開始繪圖</strong></a> 
-  <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/code.svg" width="15" alt=""> 原始碼</a> 
-  <a href="https://cad.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/skill.svg" width="15" alt=""> 安裝 Skill</a>
+  <a href="https://edu.quizwink.com/"><img src="../.github/readme/zh-Hant/books.svg" width="32%" alt="九年義務教育·書架，依年級和學科查找課本，體驗互動插圖和雙人單字 PK"></a>
+  <a href="https://svg.quizwink.com/?lang=zh-TW"><img src="../.github/readme/zh-Hant/picker.svg" width="32%" alt="SVG Picker，搜尋品牌標誌和介面圖示，複製 SVG 或批次下載"></a>
+  <a href="https://cad.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/cad.svg" width="32%" alt="Lino CAD，用中文描述格局，預覽 3D 空間，匯出 DXF 圖面"></a>
+  <br>
+  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/zh-Hant/source.svg" width="16%" alt="九年義務教育·書架 · 原始碼"></a><a href="https://edu.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/install.svg" width="16%" alt="九年義務教育·書架 · 安裝 Skill"></a>
+  <a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/zh-Hant/source.svg" width="16%" alt="SVG Picker · 原始碼"></a><a href="https://svg.quizwink.com/?lang=zh-TW#skill"><img src="../.github/readme/install.svg" width="16%" alt="SVG Picker · 安裝 Skill"></a>
+  <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/zh-Hant/source.svg" width="16%" alt="Lino CAD · 原始碼"></a><a href="https://cad.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/install.svg" width="16%" alt="Lino CAD · 安裝 Skill"></a>
 </p>
 
 <h3 align="center">贊助商</h3>
