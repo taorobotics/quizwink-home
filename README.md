@@ -29,7 +29,7 @@
   <a href="https://github.com/taorobotics/lino-slides"><img src=".github/readme/zh/slides-source.svg" width="16%" alt="Lino Slides · 源码"></a><a href="https://slides.quizwink.com/#skill"><img src=".github/readme/slides-skills.svg" width="16%" alt="Lino Slides · 安装 Skill"></a>
 </p>
 
-<p align="center"><strong>Lino Class</strong> 支持简体中文、繁体中文、英语和日语。拖动三角形顶点演示勾股定理，或框选板书，让 AI 根据选区出题。</p>
+<p align="center"><strong>Lino Class</strong> 可用简体中文、繁体中文、英语或日语出题。拖动图形演示勾股定理，核对答案后即可授课，或打印学生练习单。 <a href="https://github.com/taorobotics/lino-class/blob/main/docs/demo.gif">看操作演示</a></p>
 
 <h3 align="center"><img src=".github/readme/rule-left.svg" width="58" alt="">&ensp;赞助商&ensp;<img src=".github/readme/rule-right.svg" width="58" alt=""></h3>
 

@@ -29,7 +29,7 @@
   <a href="https://github.com/taorobotics/lino-slides"><img src="../.github/readme/en/slides-source.svg" width="16%" alt="Lino Slides · Source"></a><a href="https://slides.quizwink.com/?lang=en#skill"><img src="../.github/readme/slides-skills.svg" width="16%" alt="Lino Slides · Get Skill"></a>
 </p>
 
-<p align="center"><strong>Lino Class</strong> supports English, Japanese, Simplified Chinese and Traditional Chinese. Drag a vertex to explore the Pythagorean theorem, or select notes on the whiteboard and ask AI to turn them into practice questions.</p>
+<p align="center"><strong>Lino Class</strong> works in English, Japanese, Simplified Chinese and Traditional Chinese. Drag a vertex to explore the Pythagorean theorem. Review the questions, then present them or print a worksheet. <a href="https://github.com/taorobotics/lino-class/blob/main/docs/demo.en.gif">Watch the demo</a></p>
 
 <h3 align="center"><img src="../.github/readme/rule-left.svg" width="58" alt="">&ensp;Sponsors&ensp;<img src="../.github/readme/rule-right.svg" width="58" alt=""></h3>
 

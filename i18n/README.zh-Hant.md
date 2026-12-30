@@ -29,7 +29,7 @@
   <a href="https://github.com/taorobotics/lino-slides"><img src="../.github/readme/zh-Hant/slides-source.svg" width="16%" alt="Lino Slides · 原始碼"></a><a href="https://slides.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/slides-skills.svg" width="16%" alt="Lino Slides · 安裝 Skill"></a>
 </p>
 
-<p align="center"><strong>Lino Class</strong> 支援繁體中文、簡體中文、英文和日文。拖曳三角形頂點示範畢氏定理，或框選板書，讓 AI 依選取的內容出題。</p>
+<p align="center"><strong>Lino Class</strong> 可用繁體中文、簡體中文、英文或日文出題。拖曳圖形示範畢氏定理，核對答案後即可授課，或列印學生練習單。 <a href="https://github.com/taorobotics/lino-class/blob/main/docs/demo.zh-Hant.gif">看操作示範</a></p>
 
 <h3 align="center"><img src="../.github/readme/rule-left.svg" width="58" alt="">&ensp;贊助商&ensp;<img src="../.github/readme/rule-right.svg" width="58" alt=""></h3>
 

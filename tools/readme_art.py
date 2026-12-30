@@ -19,7 +19,7 @@ ACCENTS = {
     'books': ('#ebf4ff', '#b9d7ff', '#1357b6'),
     'picker': ('#fff7df', '#f5d991', '#805000'),
     'cad': ('#e2f9f5', '#99dfd4', '#006b62'),
-    'class': ('#f2edff', '#cfc1ff', '#5d39b9'),
+    'class': ('#eef4ff', '#b9cefc', '#2048ac'),
     'slides': ('#fff1ed', '#f5c9cb', '#5b41bd'),
 }
 SPONSORS = {
@@ -48,7 +48,7 @@ LABELS = {
         ('九年义务教育·书架', '按年级和学科查课本，', '体验互动插图和双人单词 PK。', '打开书架'),
         ('SVG Picker', '搜索品牌标志和界面图标，', '复制 SVG 代码或批量下载。', '查找图标'),
         ('Lino CAD', '用中文描述户型，预览 3D 空间，', '导出可编辑的 DXF 图纸。', '开始绘图'),
-        ('Lino Class', '拖动图形讲解勾股定理，', '框选板书，让 AI 出练习题。', '打开白板'),
+        ('Lino Class', '拖动图形讲解勾股定理，', '框选板书，AI 支持四语出题。', '打开白板'),
         ('Lino Slides', '把大纲或 Markdown 做成', '可编辑的 PPTX 和互动网页。', '制作演示'),
     ],
     'zh-Hant': [
@@ -56,7 +56,7 @@ LABELS = {
         ('九年義務教育·書架', '依年級和學科找課本，', '體驗互動插圖和雙人單字 PK。', '打開書架'),
         ('SVG Picker', '搜尋品牌標誌和介面圖示，', '複製 SVG 程式碼或批次下載。', '查找圖示'),
         ('Lino CAD', '用中文描述格局，預覽 3D 空間，', '匯出可編輯的 DXF 圖面。', '開始繪圖'),
-        ('Lino Class', '拖曳圖形講解畢氏定理，', '框選板書，讓 AI 出練習題。', '打開白板'),
+        ('Lino Class', '拖曳圖形講解畢氏定理，', '框選板書，AI 支援四語出題。', '打開白板'),
         ('Lino Slides', '將大綱或 Markdown 製成', '可編輯的 PPTX 和互動網頁。', '製作簡報'),
     ],
     'en': [
@@ -64,7 +64,7 @@ LABELS = {
         ('Textbook Shelf', 'Find textbooks for grades 1–9.', 'Explore diagrams and word duels.', 'Open shelf'),
         ('SVG Picker', 'Find logos and interface icons.', 'Copy SVG or download in bulk.', 'Find icons'),
         ('Lino CAD', 'Describe your layout in Chinese.', 'Preview in 3D and export DXF.', 'Open CAD'),
-        ('Lino Class', 'Explore the Pythagorean theorem.', 'Turn board notes into AI exercises.', 'Open board'),
+        ('Lino Class', 'Explore the Pythagorean theorem.', 'Create AI questions in four languages.', 'Open board'),
         ('Lino Slides', 'Turn outlines into editable PPTX', 'and interactive web slides.', 'Make slides'),
     ],
     'ja': [
@@ -72,7 +72,7 @@ LABELS = {
         ('義務教育の本棚', '中国の小学・中学の教科書を検索。', '動く図解や英単語クイズも。', '本棚を開く'),
         ('SVG Picker', 'ロゴや UI アイコンを検索。', 'SVG をコピーして利用。', 'アイコン検索'),
         ('Lino CAD', '中国語で間取りを説明。', '3D で確認して DXF を書き出す。', '図面を描く'),
-        ('Lino Class', '図形を動かして三平方の定理を解説。', '板書を囲むと AI が練習問題を作成。', '白板を開く'),
+        ('Lino Class', '図形を動かして三平方の定理を解説。', 'AI が 4 言語で練習問題を作成。', '白板を開く'),
         ('Lino Slides', '構成案や Markdown から', 'PPTX とウェブ資料を作成。', 'スライド作成'),
     ],
 }
@@ -143,7 +143,7 @@ def card(key, lang, title, line1, line2, action):
         'books': ('#1766e1', '#0e50bd', 'white'),
         'picker': ('#ffca2b', '#e7ae14', '#342506'),
         'cad': ('#07867e', '#056962', 'white'),
-        'class': ('#6946d9', '#4f2cb6', 'white'),
+        'class': ('#2858dd', '#1745b6', 'white'),
         'slides': ('#5945da', '#4633b3', 'white'),
     }[key]
     icon = {

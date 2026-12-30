@@ -29,7 +29,7 @@
   <a href="https://github.com/taorobotics/lino-slides"><img src="../.github/readme/ja/slides-source.svg" width="16%" alt="Lino Slides · ソース"></a><a href="https://slides.quizwink.com/?lang=ja#skill"><img src="../.github/readme/slides-skills.svg" width="16%" alt="Lino Slides · スキル"></a>
 </p>
 
-<p align="center"><strong>Lino Class</strong> は日本語、英語、中国語（簡体字・繁体字）に対応しています。三角形の頂点をドラッグして三平方の定理を説明したり、板書を選んで AI に練習問題を作ってもらったりできます。</p>
+<p align="center"><strong>Lino Class</strong> は日本語、英語、中国語（簡体字・繁体字）で出題できます。図形を動かして三平方の定理を説明し、解答を確認したら、授業で投影したりプリントにしたりできます。 <a href="https://github.com/taorobotics/lino-class/blob/main/docs/demo.ja.gif">操作デモを見る</a></p>
 
 <h3 align="center"><img src="../.github/readme/rule-left.svg" width="58" alt="">&ensp;スポンサー&ensp;<img src="../.github/readme/rule-right.svg" width="58" alt=""></h3>
 
