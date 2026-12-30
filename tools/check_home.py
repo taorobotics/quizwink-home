@@ -86,6 +86,12 @@ def check_links(page, locale):
             expected += "?lang=" + lang
         assert launch.get_attribute("href") == expected, (locale, name, launch.get_attribute("href"))
         assert card.locator(".code").get_attribute("href") == "https://github.com/taorobotics/" + repo
+        source = card.locator(".code")
+        assert source.locator('img[src="github.svg"][alt=""]').evaluate(
+            "i => i.complete && i.naturalWidth > 0 && i.getBoundingClientRect().width > 0"
+        ), (locale, name)
+        expected_label = {"zh-CN": "源码", "zh-Hant": "原始碼", "en": "Source", "ja": "ソース"}[locale]
+        assert source.inner_text().strip() == expected_label, (locale, name)
         assert card.locator(".scene svg").first.is_visible(), (locale, name)
     assert page.locator(CLASS_SCENE + " svg .class-proof").count() > 0
     assert page.locator("article.classroom h2").inner_text().strip() == "Lino Class"
