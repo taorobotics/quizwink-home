@@ -31,11 +31,9 @@
       shopInfo:'ChatGPT、Claude、Gemini の新規契約や更新をサポート。', shopCTA:'プランを見る'
     }
   };
-  const select = document.querySelector('select');
   const url = new URL(location.href);
   const initial = url.searchParams.get('lang');
   const locale = Object.hasOwn(words, initial) ? initial : 'zh-CN';
-  select.value = locale;
   document.documentElement.lang = locale;
   if (locale !== 'zh-CN') {
     document.querySelectorAll('[data-i]').forEach(el => {
@@ -125,10 +123,39 @@
     }
     link.href = dest.href;
   }
-  select.addEventListener('change', () => {
-    if (select.value === 'zh-CN') url.searchParams.delete('lang');
-    else url.searchParams.set('lang', select.value);
-    location.assign(url.href);
+  const language = document.querySelector('.language');
+  const trigger = language.querySelector('summary');
+  const choices = Array.from(language.querySelectorAll('a'));
+  for (const link of choices) {
+    const dest = new URL(url);
+    if (link.lang === 'zh-CN') dest.searchParams.delete('lang');
+    else dest.searchParams.set('lang', link.lang);
+    link.href = dest.href;
+    if (link.lang === locale) {
+      link.setAttribute('aria-current', 'page');
+      trigger.querySelector('span').textContent = link.textContent;
+    }
+  }
+  language.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && language.open) {
+      language.open = false;
+      trigger.focus();
+      return;
+    }
+    if (!['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(event.key)) return;
+    event.preventDefault();
+    language.open = true;
+    const i = choices.indexOf(document.activeElement);
+    const end = choices.length - 1;
+    if (event.key === 'Home') choices[0].focus();
+    else if (event.key === 'End') choices[end].focus();
+    else if (event.key === 'ArrowUp') choices[i <= 0 ? end : i - 1].focus();
+    else choices[i === end ? 0 : i + 1].focus();
   });
-  window.addEventListener('pageshow', () => { select.value = locale; });
+  function closeOutside(event) {
+    if (language.open && !language.contains(event.target)) language.open = false;
+  }
+  document.addEventListener('pointerdown', closeOutside);
+  document.addEventListener('focusin', closeOutside);
+  window.addEventListener('pageshow', () => { language.open = false; });
 })();

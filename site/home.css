@@ -42,9 +42,9 @@
 *{box-sizing:border-box}
 body,h1,h2,h3,p{margin:0}
 body{min-height:100svh;position:relative;isolation:isolate}
-a,select{color:inherit;font:inherit;cursor:pointer;touch-action:manipulation}
+a,summary{color:inherit;font:inherit;cursor:pointer;touch-action:manipulation}
 a{text-decoration:none}
-a:focus-visible,select:focus-visible{outline:3px solid #105fca;outline-offset:5px}
+a:focus-visible,summary:focus-visible{outline:3px solid #105fca;outline-offset:4px}
 img,svg{display:block;flex:none}
 .symbols{position:absolute;top:0}
 header,main{width:var(--width);margin-inline:auto}
@@ -67,16 +67,42 @@ header,main{width:var(--width);margin-inline:auto}
 .balloon img{width:100%;height:auto}
 .birds{top:clamp(94px,7.6vw,119px);right:calc(50% - min(34vw,468px));width:min(11vw,164px);filter:drop-shadow(0 2px 1px #4490c356)}
 /* Navigation */
-header,.brand,.tools,.github,.language,.actions,.button-face,.code,.lockup,.visit{display:flex;align-items:center}
+header,.brand,.tools,.github,summary,.actions,.button-face,.code,.lockup,.visit{display:flex;align-items:center}
 header{justify-content:space-between;padding:20px 0 16px}
 .brand{gap:9px;font-size:27px;font-weight:800;letter-spacing:-1.35px}
-.tools{gap:15px;font-size:15px;font-weight:760}
-.github,.language{border-radius:28px;justify-content:center;height:40px}
-.github{background:#ffffffb3;box-shadow:0 1px 3px #2145780e,inset 0 0 0 1px #ffffff60;gap:8px;padding:0 16px 0 14px;letter-spacing:-.015em}
+.tools{gap:10px;font-size:15px;font-weight:760}
+.github,summary,.language nav{
+  -webkit-backdrop-filter:blur(16px) saturate(150%);
+  backdrop-filter:blur(16px) saturate(150%);
+  border:1px solid #ffffffad;
+  background:linear-gradient(145deg,#ffffff70,#ffffff17),#ffffff66;
+  box-shadow:inset 0 1px #ffffff91,0 2px 6px #2156780d,0 0 0 1px #27628a09;
+}
+.github,summary{border-radius:28px;justify-content:center;height:40px}
+.github{gap:8px;padding:0 16px 0 14px;letter-spacing:-.015em}
 .github img{opacity:.88}
-.language{position:relative}
-select{appearance:none;position:relative;border:0;background:transparent;padding:9px 3px 9px 28px;font-size:14px;font-weight:600;border-radius:10px}
-.language svg{position:absolute;left:1px;pointer-events:none}
+.language{position:relative;z-index:5;font-size:14px;font-weight:600}
+summary{list-style:none;gap:8px;padding-inline:13px 10px;white-space:nowrap}
+summary::-webkit-details-marker{display:none}
+.language[open] summary{color:#0b51ae;background-color:#ffffffc9}
+.language[open] summary svg:last-child{transform:rotate(180deg)}
+.language nav{
+  position:absolute;top:calc(100% + 10px);right:0;
+  width:166px;padding:6px;border-radius:20px;
+  background-color:#ffffffb5;
+  box-shadow:inset 0 1px #fff,0 18px 44px #10396121,0 3px 10px #143d690b,0 0 0 1px #19467314;
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .language nav{background-color:#fff}
+}
+.language a{display:flex;align-items:center;justify-content:space-between;padding:0 14px;min-height:40px;border-radius:14px}
+.language a:focus-visible{outline-offset:-2px;outline-width:2px}
+.language a[aria-current]{background:#1779ff20;color:#0b51ae;font-weight:750}
+.language a[aria-current]::after{
+  content:"";width:10px;height:5px;transform:translateY(-1px) rotate(-45deg);
+  border:solid currentColor;border-width:0 0 2px 2px;
+}
+@media (pointer:coarse){.language a{min-height:44px}}
 .intro{text-align:center;margin:clamp(10px,1.35vw,22px) auto clamp(29px,2.6vw,42px)}
 .headline{position:relative;display:inline-flex;align-items:center;justify-content:center}
 h1{
@@ -205,11 +231,12 @@ footer{padding:30px 0 25px;text-align:center;font-size:13px;color:#5d748c;font-w
   .brand{gap:6px;font-size:22px;letter-spacing:-.045em}
   .brand svg{width:33px;height:33px}
   .tools{gap:12px}
-  .github,.language{height:36px}
+  .github,summary{height:36px}
   .github{width:36px;padding:0}
   .github span{display:none}
-  select{font-size:13px;padding:7px 0 7px 23px}
-  .language svg{width:16px}
+  .language{font-size:13px}
+  summary{padding:0 9px;gap:5px}
+  summary svg:first-child{width:16px}
   .intro{margin:24px auto 28px}
   h1{font-size:clamp(36px,10.8vw,54px)}
   .intro p{max-width:100%;font-size:clamp(13px,3.6vw,16px);margin-top:14px;letter-spacing:0}
@@ -246,8 +273,9 @@ footer{padding:30px 0 25px;text-align:center;font-size:13px;color:#5d748c;font-w
   .tools{gap:6px}
   .brand{font-size:20px;gap:4px}
   .brand svg{width:29px}
-  .github{width:31px;height:31px}
-  select{font-size:12px;padding-left:20px}
+  .github,summary{height:34px}
+  .github{width:34px}
+  summary{font-size:12px;padding-inline:7px;gap:4px}
   .github img{width:18px;height:18px}
   .pitch{width:61%;padding-left:15px}
   .pitch-art{width:42%}

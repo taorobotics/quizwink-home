@@ -56,10 +56,18 @@ def validate(browser):
     page.goto(URL)
     for locale in ("zh-CN", "zh-Hant", "en", "ja"):
         if locale != "zh-CN":
+            page.locator(".language summary").click()
             with page.expect_navigation():
-                page.select_option("select", locale)
+                page.locator(f'.language a[lang="{locale}"]').click()
         page.evaluate("document.fonts.ready")
         assert page.locator("html").get_attribute("lang") == locale
+        assert page.locator(".language a[aria-current]").get_attribute("lang") == locale
+        trigger = page.locator(".language summary")
+        trigger.press("ArrowUp")
+        assert page.locator(".language a:last-child").evaluate("el => document.activeElement === el")
+        page.keyboard.press("Escape")
+        assert not page.locator(".language nav").is_visible()
+        assert trigger.evaluate("el => document.activeElement === el")
         assert page.locator("header button, .motion-switch").count() == 0
         assert page.evaluate("!document.getAnimations().some(a => a instanceof CSSAnimation)")
         links = page.locator(".offer").evaluate_all("items => items.map(a => a.href)")
@@ -67,6 +75,11 @@ def validate(browser):
         assert page.locator(".launch").count() == page.locator(".code").count() == 3
         for width in [320, 390, 791, 980, 1440]:
             page.set_viewport_size({"width": width, "height": 860})
+            trigger.click()
+            popup = page.locator(".language nav").bounding_box()
+            assert 0 <= popup["x"] <= width - popup["width"], (locale, width)
+            page.mouse.click(2, 2)
+            assert not page.locator(".language nav").is_visible()
             assert page.evaluate("document.documentElement.scrollWidth") == width, (locale, width)
             assert page.locator(".details, .pitch").evaluate_all(
                 "items => items.every(el => el.scrollWidth <= el.clientWidth + 1)"

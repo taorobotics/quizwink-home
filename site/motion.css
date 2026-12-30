@@ -1,11 +1,12 @@
-.github,.code,.button-face,.visit,select,footer a{
+.github,.code,.button-face,.visit,summary,.language a,footer a{
   transition:background-color 160ms ease,color 160ms ease,transform 160ms var(--ease);
 }
 article::before,.ruler{transition:opacity 200ms ease}
 @media (hover:hover) and (pointer:fine){
-  .tools a:hover,.code:hover{color:#164ead;background:#fff}
+  .github:hover,.code:hover,summary:hover{color:#164ead;background-color:#fff}
+  .language a:not([aria-current]):hover{background:#175faa0f}
   .code:hover{background:#edf5ff}
-  select:hover,footer a:hover{color:var(--blue)}
+  footer a:hover{color:var(--blue)}
   article:has(.launch:hover)::before{opacity:1}
   .launch:hover .button-face{background:color-mix(in srgb,var(--accent),black 6%)}
   .offer:hover .visit{background:#1042b7}
@@ -14,6 +15,9 @@ article::before,.ruler{transition:opacity 200ms ease}
 
 /* One entrance, starting at the title and finishing with the three scenes. */
 @media (prefers-reduced-motion:no-preference){
+  summary svg:last-child{transition:transform .22s var(--ease)}
+  .language[open] nav{animation:unfold .24s var(--ease);transform-origin:70% top}
+  @keyframes unfold{from{opacity:0;transform:translateY(-9px) scale(.95,.91)}}
   .moving.arrive h1 span{animation:letters 500ms var(--ease) both}
   .moving.arrive .projects{animation:appear 500ms var(--ease) 150ms backwards}
   .moving .enter .spread{animation:unfold 650ms var(--ease) 270ms backwards}
