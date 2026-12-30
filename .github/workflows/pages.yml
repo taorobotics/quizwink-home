@@ -29,7 +29,13 @@ jobs:
           root = Path('site')
           files = [p for p in root.rglob('*') if p.is_file()]
           assert not any(p.is_symlink() for p in root.rglob('*'))
-          assert all(p.suffix in {'.html', '.css', '.js', '.svg', '.woff2', '.txt'} for p in files)
+          downloads = {
+              root/'hongbao/README.md',
+              root/'hongbao/hongbao-studio.zip',
+              root/'hongbao/hongbao-studio-skill.zip',
+          }
+          assert downloads.issubset(files)
+          assert all(p.suffix in {'.html', '.css', '.js', '.svg', '.woff2', '.txt'} or p in downloads for p in files)
           for f in root.glob('*.svg'):
               xml.parse(f)
           for f in [root/'index.html', root/'home.css']:

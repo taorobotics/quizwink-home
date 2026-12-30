@@ -21,6 +21,7 @@ ACCENTS = {
     'cad': ('#e2f9f5', '#99dfd4', '#006b62'),
     'class': ('#eef4ff', '#b9cefc', '#2048ac'),
     'slides': ('#fff1ed', '#f5c9cb', '#5b41bd'),
+    'hongbao': ('#fff2e7', '#ffc093', '#b42324'),
 }
 SPONSORS = {
     'zh': {
@@ -44,36 +45,40 @@ SPONSORS = {
 # lettering in the illustrations on platforms without a local CJK font.
 LABELS = {
     'zh': [
-        ('开源工具箱', '读课本、找图标、画户型、上互动课、做演示'),
+        ('开源工具箱', '课本、图标、户型、互动课、演示和红包封面'),
         ('九年义务教育·书架', '按年级和学科查课本，', '体验互动插图和双人单词 PK。', '打开书架'),
         ('SVG Picker', '搜索品牌标志和界面图标，', '复制 SVG 代码或批量下载。', '查找图标'),
         ('Lino CAD', '用中文描述户型，预览 3D 空间，', '导出可编辑的 DXF 图纸。', '开始绘图'),
         ('Lino Class', '拖动图形讲解勾股定理，', '框选板书，AI 支持四语出题。', '打开白板'),
         ('Lino Slides', '把大纲或 Markdown 做成', '可编辑的 PPTX 和互动网页。', '制作演示'),
+        ('岁笺 · 红包封面', '用 AI 设计羊年红包封面，', '下载静态图或原版动画。', '做封面'),
     ],
     'zh-Hant': [
-        ('開源工具箱', '讀課本、找圖示、畫平面圖、上互動課、做簡報'),
+        ('開源工具箱', '課本、圖示、平面圖、互動課、簡報和紅包封面'),
         ('九年義務教育·書架', '依年級和學科找課本，', '體驗互動插圖和雙人單字 PK。', '打開書架'),
         ('SVG Picker', '搜尋品牌標誌和介面圖示，', '複製 SVG 程式碼或批次下載。', '查找圖示'),
         ('Lino CAD', '用中文描述格局，預覽 3D 空間，', '匯出可編輯的 DXF 圖面。', '開始繪圖'),
         ('Lino Class', '拖曳圖形講解畢氏定理，', '框選板書，AI 支援四語出題。', '打開白板'),
         ('Lino Slides', '將大綱或 Markdown 製成', '可編輯的 PPTX 和互動網頁。', '製作簡報'),
+        ('歲箋 · 紅包封面', '用 AI 設計羊年紅包封面，', '下載靜態圖或原版動畫。', '做封面'),
     ],
     'en': [
-        ('Open-source tools', 'Textbooks, icons, floor plans, lessons and slides'),
+        ('Open-source tools', 'Books, icons, plans, lessons, slides and red packets'),
         ('Textbook Shelf', 'Find textbooks for grades 1–9.', 'Explore diagrams and word duels.', 'Open shelf'),
         ('SVG Picker', 'Find logos and interface icons.', 'Copy SVG or download in bulk.', 'Find icons'),
         ('Lino CAD', 'Describe your layout in Chinese.', 'Preview in 3D and export DXF.', 'Open CAD'),
         ('Lino Class', 'Explore the Pythagorean theorem.', 'Create AI questions in four languages.', 'Open board'),
         ('Lino Slides', 'Turn outlines into editable PPTX', 'and interactive web slides.', 'Make slides'),
+        ('Suijian', 'Create red packet art with AI.', 'Save a still or an original animation.', 'Design'),
     ],
     'ja': [
-        ('オープンソースの道具箱', '教科書・アイコン・間取り図・授業・スライド'),
+        ('オープンソースの道具箱', '教科書・アイコン・間取り・授業・スライド・紅包'),
         ('義務教育の本棚', '中国の小学・中学の教科書を検索。', '動く図解や英単語クイズも。', '本棚を開く'),
         ('SVG Picker', 'ロゴや UI アイコンを検索。', 'SVG をコピーして利用。', 'アイコン検索'),
         ('Lino CAD', '中国語で間取りを説明。', '3D で確認して DXF を書き出す。', '図面を描く'),
         ('Lino Class', '図形を動かして三平方の定理を解説。', 'AI が 4 言語で練習問題を作成。', '白板を開く'),
         ('Lino Slides', '構成案や Markdown から', 'PPTX とウェブ資料を作成。', 'スライド作成'),
+        ('歳箋・紅包カバー', 'AI で未年の紅包カバーを作成。', '静止画や付属の動画を保存。', '作成する'),
     ],
 }
 
@@ -111,7 +116,7 @@ def lettering(text, lang, x, y, size, weight, color, limit, tracking=0, *, cente
 
 
 def art(name):
-    if name in ('class', 'slides'):
+    if name in ('class', 'slides', 'hongbao'):
         selector = 'classroom' if name == 'class' else name
         # Use one drawing and one motion sequence for the site and all four README cards.
         html = (SITE / 'index.html').read_text('utf-8')
@@ -145,6 +150,7 @@ def card(key, lang, title, line1, line2, action):
         'cad': ('#07867e', '#056962', 'white'),
         'class': ('#2858dd', '#1745b6', 'white'),
         'slides': ('#5945da', '#4633b3', 'white'),
+        'hongbao': ('#c82e32', '#9c1d21', 'white'),
     }[key]
     icon = {
         'books': '<path d="M12 6C9 4 5 4 2 5v14q5-1.8 10 1 5-2.8 10-1V5q-5-1.8-10 1Zm0 0v14"/>',
@@ -152,6 +158,7 @@ def card(key, lang, title, line1, line2, action):
         'cad': '<path d="M3 20V5h18v15ZM10 5v10h4m4 0h3M3 13h3"/>',
         'class': '<rect x="2.5" y="3" width="19" height="13.5" rx="2"/><path d="m9 16.5-3 5m9-5 3 5M7 12l4-4 3 3 3-3"/>',
         'slides': '<rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M6 8h5M6 11h2m4 5v-2m3 2v-5m3 5V8"/>',
+        'hongbao': '<rect x="4" y="2" width="16" height="20" rx="3"/><path d="M4 7Q12 15 20 7"/><circle cx="12" cy="12" r="2.4" fill="#c82e32"/>',
     }[key]
     track = -.035 if title.isascii() else -.015
     heading = lettering(title, lang, 28, 246, 29, 820, '#102748', 304, track)
@@ -335,7 +342,7 @@ def save(path, data):
 
 
 def main():
-    for key in ('books', 'picker', 'cad', 'slides'):
+    for key in ('books', 'picker', 'cad', 'slides', 'hongbao'):
         save(DEST / f'{key}-skills.svg', action_link(key, 'en', skill=True))
     for index, key in enumerate(('books', 'picker', 'cad'), 1):
         save(DEST / f'section-{index}.svg', section(index, key))

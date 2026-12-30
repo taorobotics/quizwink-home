@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://quizwink.com/"><img src=".github/readme/zh/cover.svg" width="1200" alt="Quizwink · 五个开源工具，读课本、找图标、画户型、用白板授课、制作演示文稿"></a>
+  <a href="https://quizwink.com/"><img src=".github/readme/zh/cover.svg" width="1200" alt="Quizwink · 六个开源工具，读课本、找图标、画户型、用白板授课、制作演示文稿和红包封面"></a>
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
   <a href="i18n/README.ja.md">日本語</a>
 </p>
 
-<p align="center">Quizwink 收录五个开源工具，方便你查课本、找 SVG 图标、画户型图、用白板授课、制作演示文稿。</p>
+<p align="center">Quizwink 收录六个开源工具，方便你查课本、找 SVG 图标、画户型图、用白板授课、制作演示文稿和红包封面。</p>
 
 <p align="center">
   <a href="https://edu.quizwink.com/"><img src=".github/readme/zh/books.svg" width="32%" alt="九年义务教育·书架，按年级和学科找课本，体验互动插图和双人单词 PK"></a>
@@ -24,9 +24,11 @@
 <p align="center">
   <a href="https://class.quizwink.com/?lang=zh"><img src=".github/readme/zh/class.svg" width="32%" alt="Lino Class · 打开课堂白板，拖动图形讲解勾股定理，框选板书让 AI 出题"></a>
   <a href="https://slides.quizwink.com/"><img src=".github/readme/zh/slides.svg" width="32%" alt="Lino Slides，把大纲或 Markdown 做成可编辑的 PPTX 和互动网页"></a>
+  <a href="https://quizwink.com/hongbao/"><img src=".github/readme/zh/hongbao.svg" width="32%" alt="岁笺 · 红包封面 · 用自己的画设计羊年红包封面和新春贺卡"></a>
   <br>
   <a href="https://github.com/taorobotics/lino-class"><img src=".github/readme/zh/class-source.svg" width="16%" alt="Lino Class · 源码"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.md"><img src=".github/readme/zh/class-guide.svg" width="16%" alt="Lino Class · 教师指南"></a>
   <a href="https://github.com/taorobotics/lino-slides"><img src=".github/readme/zh/slides-source.svg" width="16%" alt="Lino Slides · 源码"></a><a href="https://slides.quizwink.com/#skill"><img src=".github/readme/slides-skills.svg" width="16%" alt="Lino Slides · 安装 Skill"></a>
+  <a href="https://github.com/taorobotics/hongbao-studio"><img src=".github/readme/zh/hongbao-source.svg" width="16%" alt="岁笺 · 红包封面 · 源码"></a><a href="https://quizwink.com/hongbao/#skill"><img src=".github/readme/hongbao-skills.svg" width="16%" alt="岁笺 · 红包封面 · 安装 Skill"></a>
 </p>
 
 <p align="center"><strong>Lino Class</strong> 可用简体中文、繁体中文、英语或日语出题。拖动图形演示勾股定理，核对答案后即可授课，或打印学生练习单。 <a href="https://github.com/taorobotics/lino-class/blob/main/docs/demo.gif">看操作演示</a></p>
@@ -38,20 +40,24 @@
   <a href="https://shop.linoroute.com/"><img src=".github/readme/zh/linoroute-shop.svg" width="49%" alt="LinoRoute · AI 会员代充，查看会员套餐"></a>
 </p>
 
-## <img src=".github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 四个 Skills 的安装提示词
+## <img src=".github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 五个 Skills 的安装提示词
 
-把下方提示词发给 AI 助手，可一次安装四个 Skills。也可以点击书架、SVG Picker、Lino CAD 或 Lino Slides 下方的 **Skills**，查看各自的安装提示词和使用示例。
+把下方提示词发给 AI 助手，即可一起安装五个 Skills。只想安装一项时，点对应卡片下的 **Skills**，例如[岁笺安装指令](https://quizwink.com/hongbao/#skill)。
+
+岁笺支持离线编辑和导出。联网生成画稿时可使用自己的 API Key，切勿将密钥发给助手。
 
 ```text
-请帮我安装以下四个 Skills，分别用于查课本、找 SVG 图标、画户型图和做演示文稿。
+请从以下五个仓库安装 Skills，分别用于查课本、找 SVG 图标、画户型图、做演示文稿和设计红包封面。
 先识别当前运行环境，阅读各自的 SKILL.md，选择适合的安装方式，保留已有的本地修改。
 安装后逐一验证能否正常使用，并为每个 Skill 提供一句试用提示词。
+验证岁笺时，进入其安装目录运行 python -X utf8 scripts/studio.py --list，报告三款模板的名称。无需 API Key。
 如果有任何 Skill 无法安装或运行，请说明具体原因。
 
 https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
 https://github.com/taorobotics/svg-picker/tree/main/skills/svg-picker
 https://github.com/taorobotics/lino-cad/tree/main/skills/lino-cad
 https://github.com/taorobotics/lino-slides/tree/main/skills/lino-slides
+https://github.com/taorobotics/hongbao-studio/tree/main/skills/hongbao-studio
 ```
 
 ## <img src=".github/readme/section-2.svg" alt="02" width="66" align="absmiddle"> 本地预览与维护
@@ -62,7 +68,7 @@ https://github.com/taorobotics/lino-slides/tree/main/skills/lino-slides
 python -m http.server 8080 --bind 127.0.0.1 --directory site
 ```
 
-**更新插画**　在 [index.html](site/index.html) 编辑首页插画图层，在 [motion.css](site/motion.css) 调整动效。首页和 README 中的 Lino Class 插画共用 [class-motion.css](site/class-motion.css)，Lino Slides 插画共用 [slides-motion.css](site/slides-motion.css)。使用 Python 3.10 或更高版本运行以下命令，重新生成四种语言的 README 插画。
+**更新插画**　在 [index.html](site/index.html) 编辑首页插画图层，在 [motion.css](site/motion.css) 调整动效。首页和 README 中的 Lino Class 插画共用 [class-motion.css](site/class-motion.css)，Lino Slides 共用 [slides-motion.css](site/slides-motion.css)，岁笺共用 [hongbao-motion.css](site/hongbao-motion.css)。使用 Python 3.10 或更高版本运行以下命令，重新生成四种语言的 README 插画。
 
 ```sh
 python -m pip install "fonttools[woff]"
@@ -76,7 +82,7 @@ python tools/subset_fonts.py /path/to/fonts
 python tools/readme_art.py
 ```
 
-> 推送到 `main` 后，[GitHub Actions](.github/workflows/pages.yml) 只发布 `site/`。首页动效自动播放，并遵循系统的“减少动态效果”设置。关闭 JavaScript 后，仍可通过首页链接打开五个工具并查看各自的源码。
+> 推送到 `main` 后，[GitHub Actions](.github/workflows/pages.yml) 只发布 `site/`。首页动效自动播放，并遵循系统的“减少动态效果”设置。关闭 JavaScript 后，首页仍显示六个工具和源码入口。使用岁笺编辑器时需要开启 JavaScript。
 
 ## <img src=".github/readme/section-3.svg" alt="03" width="66" align="absmiddle"> 许可与素材来源
 

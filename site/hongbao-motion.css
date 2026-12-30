@@ -1,0 +1,7 @@
+/* The homepage and the four illustrated README cards share this motion. */
+@media (prefers-reduced-motion:no-preference){
+  .animated .hb-lamb{animation:hb-peek 5s ease-in-out infinite}
+  .animated .hb-sparks{animation:hb-glow 3.6s ease-in-out infinite}
+  @keyframes hb-peek{0%,12%,55%,100%{transform:none}27%{transform:translateY(-5px)}41%{transform:translateY(-2px)}}
+  @keyframes hb-glow{50%{opacity:.42}}
+}

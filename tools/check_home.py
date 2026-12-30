@@ -13,6 +13,7 @@ PROJECTS = {
     "cad": ("cad", "lino-cad"),
     "classroom": ("class", "lino-class"),
     "slides": ("slides", "lino-slides"),
+    "hongbao": ("hongbao", "hongbao-studio"),
 }
 SPONSORS = ["https://linoroute.com/", "https://shop.linoroute.com/"]
 CLASS_SCENE = "article.classroom .scene"
@@ -49,9 +50,13 @@ def check_motion(browser, mobile, errors, url):
     wait_motion(page, CLASS_SCENE, "running")
     page.locator("article.slides").scroll_into_view_if_needed()
     wait_motion(page, ".slides .scene", "running")
+    page.locator("article.hongbao").scroll_into_view_if_needed()
+    wait_motion(page, ".hongbao .scene", "running")
     page.emulate_media(reduced_motion="reduce")
     page.wait_for_function(NO_MOTION)
     page.emulate_media(reduced_motion="no-preference")
+    wait_motion(page, ".hongbao .scene", "running")
+    page.locator("article.slides").scroll_into_view_if_needed()
     wait_motion(page, ".slides .scene", "running")
     page.locator(CLASS_SCENE).scroll_into_view_if_needed()
     wait_motion(page, CLASS_SCENE, "running")
@@ -86,7 +91,15 @@ def check_links(page, locale):
         assert name in card.get_attribute("class").split(), (locale, name)
         launch = card.locator(f'.launch[data-site="{site}"]')
         expected = f"https://{site}.quizwink.com/"
-        if site == "class":
+        if site == "hongbao":
+            expected = "hongbao/index.html" + ("" if locale == "zh-CN" else "?lang=" + locale)
+            assert "AI" in card.locator(".details p").inner_text()
+            assert card.locator(".scene .hb-lamb").is_visible()
+            assert card.locator("h2").inner_text() == {
+                "zh-CN": "岁笺 · 红包封面", "zh-Hant": "歲箋 · 紅包封面",
+                "en": "Suijian", "ja": "歳箋・紅包カバー",
+            }[locale]
+        elif site == "class":
             expected += "?lang=" + ("zh" if locale == "zh-CN" else locale)
         elif site in ("svg", "cad", "slides") and locale != "zh-CN":
             lang = "zh-TW" if (site, locale) == ("svg", "zh-Hant") else locale
@@ -94,6 +107,7 @@ def check_links(page, locale):
         assert launch.get_attribute("href") == expected, (locale, name, launch.get_attribute("href"))
         assert card.locator(".code").get_attribute("href") == "https://github.com/taorobotics/" + repo
         source = card.locator(".code")
+        assert source.get_attribute("download") is None, (locale, name)
         assert source.locator('img[src="github.svg"][alt=""]').evaluate(
             "i => i.complete && i.naturalWidth > 0 && i.getBoundingClientRect().width > 0"
         ), (locale, name)
@@ -118,7 +132,7 @@ def check_layout(page, width, locale):
     boxes = page.locator(".projects > article").evaluate_all(
         "items => items.map(el => el.getBoundingClientRect().toJSON())"
     )
-    columns = 1 if width <= 664 else 2 if width < 980 else 3 if width < 1280 else 5
+    columns = 1 if width <= 664 else 2 if width < 980 else 3 if width < 1440 else 6
     for i, box in enumerate(boxes):
         assert box["width"] > 0 and 0 <= box["left"] < box["right"] <= width, (locale, width, i)
         if i % columns:
@@ -132,6 +146,7 @@ def check_layout(page, width, locale):
             assert abs(box["left"] + end["right"] - width) < 2, (locale, width, i)
     if width in (390, 768, 1440):
         # Trial clicks check actual pointer hit targets, including the stretched launch overlay.
+        check_links(page, locale)
         for link in page.locator(".launch, .code, .offer").all():
             link.click(trial=True, timeout=3000)
 
@@ -165,7 +180,7 @@ def check_languages(browser, errors, url, scripts):
         descriptions.add(page.locator("article.classroom .details p").inner_text().strip())
         if not scripts and requested != "zh-CN":
             continue
-        for width in (320, 390, 664, 665, 768, 791, 979, 980, 1279, 1280, 1440, 1500):
+        for width in (320, 390, 664, 665, 768, 791, 979, 980, 1280, 1439, 1440, 1500, 1600, 1660, 1760, 1920):
             page.set_viewport_size({"width": width, "height": 860})
             trigger.click()
             popup = page.locator(".language nav").bounding_box()
@@ -203,4 +218,4 @@ if __name__ == "__main__":
             validate(browser, args.url)
         finally:
             browser.close()
-    print("Five projects, sponsors, locales, static fallback, responsive layouts and motion passed.")
+    print("Six projects, sponsors, locales, static fallback, responsive layouts and motion passed.")

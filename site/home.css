@@ -6,19 +6,19 @@
 }
 @font-face{
   font-family:"Noto Sans SC";
-  src:url("fonts/noto-sans-sc.woff2?v=5") format("woff2");
+  src:url("fonts/noto-sans-sc.woff2?v=6") format("woff2");
   font-weight:100 900;
   font-display:swap;
 }
 @font-face{
   font-family:"Noto Sans TC";
-  src:url("fonts/noto-sans-tc.woff2?v=5") format("woff2");
+  src:url("fonts/noto-sans-tc.woff2?v=6") format("woff2");
   font-weight:100 900;
   font-display:swap;
 }
 @font-face{
   font-family:"Noto Sans JP";
-  src:url("fonts/noto-sans-jp.woff2?v=5") format("woff2");
+  src:url("fonts/noto-sans-jp.woff2?v=6") format("woff2");
   font-weight:100 900;
   font-display:swap;
 }
@@ -27,7 +27,7 @@
   --ink:#102747;
   --muted:#435c76;
   --blue:#105fdb;
-  --width:min(1450px,94%);
+  --width:min(1710px,94%);
   --gutter:clamp(14px,1.22vw,20px);
   --ease:cubic-bezier(.23,1,.32,1);
   --glide:cubic-bezier(.77,0,.175,1);
@@ -122,7 +122,7 @@ h1 span{display:inline-block;paint-order:stroke fill}
 .rays{left:calc(100% + .25em);top:-9%;width:clamp(32px,3.1vw,48px);filter:drop-shadow(0 2px 0 white)}
 .intro p{margin:17px auto 0;max-width:94%;color:#2c5277;font-size:clamp(15px,1.25vw,18px);font-weight:530;letter-spacing:.025em;text-wrap:balance}
 /* Illustrated project links */
-.projects,.partners{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--gutter)}
+.projects,.partners{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--gutter)}
 article{
   --accent:#1767dc; --on:#fff; --glow:#1963d83d;
   position:relative;isolation:isolate;display:flex;flex-direction:column;
@@ -139,6 +139,8 @@ article::before{
 .slides .scene{background:linear-gradient(130deg,#fff0dd,#ffbabb)}
 .classroom{--accent:#2858dd;--glow:#2858dd40}
 .classroom .scene{background:linear-gradient(145deg,#e3f5ff,#9fbaff)}
+.hongbao{--accent:#c82e32;--glow:#df282a47}
+.hongbao .scene{background:linear-gradient(140deg,#fff0e0,#ffc0a0)}
 .scene{position:relative;overflow:hidden;border-radius:20px 20px 12px 12px;aspect-ratio:1.88;isolation:isolate;pointer-events:none}
 .poster{width:100%;height:100%;overflow:visible}
 .edu .scene{background:linear-gradient(#a4ddff,#ddf4ff 75%,#ecf7ff)}
@@ -190,34 +192,36 @@ aside h2::after{scale:-1 1}
 .pitch-art{position:absolute;right:0;width:45%;height:93%;overflow:visible;pointer-events:none}
 footer{padding:30px 0 25px;text-align:center;font-size:13px;color:#5d748c;font-weight:560}
 
-@media (min-width:1280px){
-  .button-face{padding-inline:14px;gap:5px}
+@media (min-width:1440px){
+  .details{padding-inline:clamp(10px,calc(3vw - 33px),16px)}
+  .details h2,:lang(zh) .edu h2{font-size:clamp(20px,1.39vw,25px)}
+  .details p{font-size:clamp(13.5px,.9vw,15px)}
+  .button-face{padding-inline:10px;gap:5px}
   .code{padding-inline:6px;gap:4px}
   .code:lang(zh){padding-inline:10px;gap:6px}
   .actions{gap:4px}
 }
-@media (min-width:1280px) and (max-width:1499px){
+@media (min-width:1440px) and (max-width:1759px){
   :root{--width:94%;--gutter:16px}
-  .details{padding-inline:12px}
-  .details p{font-size:14px}
-  .button-face{padding-inline:10px}
   .code,.launch{font-size:13px}
 }
-@media (min-width:1280px) and (max-width:1340px){
-  .code{padding-inline:2px}
+@media (min-width:1440px) and (max-width:1659px){
+  .code,.code:lang(zh){padding-inline:3px}
+  .button-face{padding-inline:8px}
+  :is(:lang(en),:lang(ja)) .button-face svg{display:none}
 }
-/* Keep the last row centred when the five cards wrap. */
-@media (min-width:980px) and (max-width:1279px){
+@media (min-width:1440px) and (max-width:1800px){
+  :lang(zh) .cad p{white-space:normal}
+  :lang(zh) .cad p br{display:none}
+}
+/* Six tools fit into full rows at every breakpoint. */
+@media (min-width:980px) and (max-width:1439px){
   :root{--width:min(1120px,94%)}
-  .projects{grid-template-columns:repeat(6,minmax(0,1fr))}
-  .projects article{grid-column:span 2}
-  .projects article:nth-child(4){grid-column:2 / span 2}
+  .projects{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media (min-width:665px) and (max-width:979px){
   :root{--width:min(878px,92%);--gutter:20px}
-  .projects{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .projects article{grid-column:span 2}
-  .projects article:last-child{grid-column:2 / span 2}
+  .projects{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:979px){
   :root{--width:min(878px,94%);--gutter:16px}

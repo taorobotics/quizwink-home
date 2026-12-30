@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/cover.svg" width="1200" alt="Quizwink · 五個開源工具，讀課本、找圖示、畫平面圖、用白板上課、製作簡報"></a>
+  <a href="https://quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/cover.svg" width="1200" alt="Quizwink · 六個開源工具，讀課本、找圖示、畫平面圖、用白板上課、製作簡報和紅包封面"></a>
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
   <a href="README.ja.md">日本語</a>
 </p>
 
-<p align="center">Quizwink 收錄五個開源工具，方便你查課本、找 SVG 圖示、畫平面圖、用白板上課、製作簡報。</p>
+<p align="center">Quizwink 收錄六個開源工具，方便你查課本、找 SVG 圖示、畫平面圖、用白板上課、製作簡報和紅包封面。</p>
 
 <p align="center">
   <a href="https://edu.quizwink.com/"><img src="../.github/readme/zh-Hant/books.svg" width="32%" alt="九年義務教育·書架，依年級和學科查找課本，體驗互動插圖和雙人單字 PK"></a>
@@ -24,9 +24,11 @@
 <p align="center">
   <a href="https://class.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/class.svg" width="32%" alt="Lino Class · 開啟課堂白板，拖曳圖形講解畢氏定理，框選板書讓 AI 出題"></a>
   <a href="https://slides.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/slides.svg" width="32%" alt="Lino Slides，將大綱或 Markdown 製成可編輯的 PPTX 和互動網頁"></a>
+  <a href="https://quizwink.com/hongbao/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/hongbao.svg" width="32%" alt="歲箋 · 紅包封面 · 用自己的畫設計羊年紅包封面和新春賀卡"></a>
   <br>
   <a href="https://github.com/taorobotics/lino-class"><img src="../.github/readme/zh-Hant/class-source.svg" width="16%" alt="Lino Class · 原始碼"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.zh-Hant.md"><img src="../.github/readme/zh-Hant/class-guide.svg" width="16%" alt="Lino Class · 教師指南"></a>
   <a href="https://github.com/taorobotics/lino-slides"><img src="../.github/readme/zh-Hant/slides-source.svg" width="16%" alt="Lino Slides · 原始碼"></a><a href="https://slides.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/slides-skills.svg" width="16%" alt="Lino Slides · 安裝 Skill"></a>
+  <a href="https://github.com/taorobotics/hongbao-studio"><img src="../.github/readme/zh-Hant/hongbao-source.svg" width="16%" alt="歲箋 · 紅包封面 · 原始碼"></a><a href="https://quizwink.com/hongbao/?lang=zh-Hant#skill"><img src="../.github/readme/hongbao-skills.svg" width="16%" alt="歲箋 · 紅包封面 · 安裝 Skill"></a>
 </p>
 
 <p align="center"><strong>Lino Class</strong> 可用繁體中文、簡體中文、英文或日文出題。拖曳圖形示範畢氏定理，核對答案後即可授課，或列印學生練習單。 <a href="https://github.com/taorobotics/lino-class/blob/main/docs/demo.zh-Hant.gif">看操作示範</a></p>
@@ -38,20 +40,24 @@
   <a href="https://shop.linoroute.com/"><img src="../.github/readme/zh-Hant/linoroute-shop.svg" width="49%" alt="LinoRoute · AI 會員代儲，查看會員方案"></a>
 </p>
 
-## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 四個 Skills 的安裝提示詞
+## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 五個 Skills 的安裝提示詞
 
-將下方提示詞傳給 AI 助理，即可一次安裝四個 Skills。也可以點選書架、SVG Picker、Lino CAD 或 Lino Slides 下方的 **Skills**，查看各自的安裝提示詞與使用範例。
+將下方提示詞傳給 AI 助理，即可一次安裝五個 Skills。若只需要其中一個，請點選對應卡片下方的 **Skills**，或直接查看[歲箋的安裝指令](https://quizwink.com/hongbao/?lang=zh-Hant#skill)。
+
+歲箋支援離線編輯與匯出。連線生成畫稿時可使用自己的 API 金鑰，切勿將金鑰傳給助理。
 
 ```text
-請幫我安裝以下四個 Skills，分別用來查課本、找 SVG 圖示、畫平面圖和製作簡報。
+請從下方五個專案安裝 Skills，分別用來查課本、找 SVG 圖示、畫平面圖、製作簡報和設計紅包封面。
 先辨識目前的執行環境，閱讀各自的 SKILL.md，選擇合適的安裝方式，保留現有的本機修改。
 安裝後逐一確認能否正常使用，並為每個 Skill 提供一句試用提示詞。
+驗證歲箋時，請在安裝目錄執行 python -X utf8 scripts/studio.py --list，列出三款範本的名稱。無須 API 金鑰。
 如果有任何 Skill 無法安裝或執行，請說明具體原因。
 
 https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
 https://github.com/taorobotics/svg-picker/tree/main/skills/svg-picker
 https://github.com/taorobotics/lino-cad/tree/main/skills/lino-cad
 https://github.com/taorobotics/lino-slides/tree/main/skills/lino-slides
+https://github.com/taorobotics/hongbao-studio/tree/main/skills/hongbao-studio
 ```
 
 ## <img src="../.github/readme/section-2.svg" alt="02" width="66" align="absmiddle"> 本機預覽與維護
@@ -62,7 +68,7 @@ https://github.com/taorobotics/lino-slides/tree/main/skills/lino-slides
 python -m http.server 8080 --bind 127.0.0.1 --directory site
 ```
 
-**更新插畫**　在 [index.html](../site/index.html) 編輯首頁插畫圖層，在 [motion.css](../site/motion.css) 調整動效。首頁和 README 中的 Lino Class 插畫共用 [class-motion.css](../site/class-motion.css)，Lino Slides 插畫共用 [slides-motion.css](../site/slides-motion.css)。使用 Python 3.10 或更新版本執行下列指令，重新產生四種語言的 README 插畫。
+**更新插畫**　在 [index.html](../site/index.html) 編輯首頁插畫圖層，在 [motion.css](../site/motion.css) 調整動效。首頁和 README 中的 Lino Class 插畫共用 [class-motion.css](../site/class-motion.css)，Lino Slides 共用 [slides-motion.css](../site/slides-motion.css)，歲箋共用 [hongbao-motion.css](../site/hongbao-motion.css)。使用 Python 3.10 或更新版本執行下列指令，重新產生四種語言的 README 插畫。
 
 ```sh
 python -m pip install "fonttools[woff]"
@@ -76,7 +82,7 @@ python tools/subset_fonts.py /path/to/fonts
 python tools/readme_art.py
 ```
 
-> 推送至 `main` 後，[GitHub Actions](../.github/workflows/pages.yml) 只發布 `site/`。首頁動效自動播放，並遵循系統的「減少動態效果」設定。停用 JavaScript 後，仍可開啟五個工具並查看各自的原始碼。
+> 推送至 `main` 後，[GitHub Actions](../.github/workflows/pages.yml) 只發布 `site/`。首頁動效自動播放，並遵循系統的「減少動態效果」設定。停用 JavaScript 後，首頁仍會顯示六個工具和原始碼連結。使用歲箋編輯器時需啟用 JavaScript。
 
 ## <img src="../.github/readme/section-3.svg" alt="03" width="66" align="absmiddle"> 授權與素材來源
 
