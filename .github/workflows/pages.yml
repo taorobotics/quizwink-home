@@ -43,6 +43,20 @@ jobs:
                   if not ref.startswith(('https://', '#')) and ref != './':
                       assert (root/ref.partition('?')[0]).is_file(), ref
           PY
+      - name: Version Suijian downloads for cached Pages deployments
+        run: |
+          python3 - <<'PY'
+          from hashlib import sha256
+          from pathlib import Path
+          page = Path('site/hongbao/index.html')
+          html = page.read_text(encoding='utf-8')
+          for name in ('hongbao-studio.zip', 'hongbao-studio-skill.zip'):
+              version = sha256(page.with_name(name).read_bytes()).hexdigest()[:12]
+              link = f'href="{name}"'
+              assert html.count(link) == 1, name
+              html = html.replace(link, f'href="{name}?v={version}"')
+          page.write_text(html, encoding='utf-8')
+          PY
       - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: site
