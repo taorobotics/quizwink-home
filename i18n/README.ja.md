@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://quizwink.com/?lang=ja"><img src="../.github/readme/ja/cover.svg" width="1200" alt="Quizwink · オープンソースの道具箱。教科書の閲覧、アイコン検索、間取り作成"></a>
+  <a href="https://quizwink.com/?lang=ja"><img src="../.github/readme/ja/cover.svg" width="1200" alt="Quizwink · 教科書の閲覧、SVG アイコン検索、間取り作成、授業用ホワイトボードの 4 つのオープンソースツール"></a>
 </p>
 
 <p align="center">
@@ -9,15 +9,25 @@
   <strong>日本語</strong>
 </p>
 
+<p align="center">Quizwink では、教科書を読む、SVG アイコンを探す、間取りを描く、ホワイトボードで授業をするための 4 つのオープンソースツールを紹介しています。</p>
+
 <p align="center">
-  <a href="https://edu.quizwink.com/"><img src="../.github/readme/ja/books.svg" width="32%" alt="義務教育の本棚。中国の小中学校の教科書を検索し、動く図解や二人対戦の英単語クイズを楽しめます。"></a>
-  <a href="https://svg.quizwink.com/?lang=ja"><img src="../.github/readme/ja/picker.svg" width="32%" alt="SVG Picker。ロゴやアイコンを検索し、SVG コードをコピーしたり、まとめてダウンロードしたりできます。"></a>
-  <a href="https://cad.quizwink.com/?lang=ja"><img src="../.github/readme/ja/cad.svg" width="32%" alt="Lino CAD。中国語で間取りを説明し、3D で確認して、DXF 図面を書き出せます。"></a>
+  <a href="https://edu.quizwink.com/"><img src="../.github/readme/ja/books.svg" width="48%" alt="義務教育の本棚。中国の小中学校の教科書を検索し、動く図解や二人対戦の英単語クイズを楽しめます。"></a>
+  <a href="https://svg.quizwink.com/?lang=ja"><img src="../.github/readme/ja/picker.svg" width="48%" alt="SVG Picker。ロゴやアイコンを検索し、SVG コードをコピーしたり、まとめてダウンロードしたりできます。"></a>
   <br>
-  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/ja/books-source.svg" width="16%" alt="義務教育の本棚 · ソース"></a><a href="https://edu.quizwink.com/?lang=ja#skill"><img src="../.github/readme/books-skills.svg" width="16%" alt="義務教育の本棚 · スキル"></a>
-  <a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/ja/picker-source.svg" width="16%" alt="SVG Picker · ソース"></a><a href="https://svg.quizwink.com/?lang=ja#skill"><img src="../.github/readme/picker-skills.svg" width="16%" alt="SVG Picker · スキル"></a>
-  <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/ja/cad-source.svg" width="16%" alt="Lino CAD · ソース"></a><a href="https://cad.quizwink.com/?lang=ja#skill"><img src="../.github/readme/cad-skills.svg" width="16%" alt="Lino CAD · スキル"></a>
+  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/ja/books-source.svg" width="24%" alt="義務教育の本棚 · ソース"></a><a href="https://edu.quizwink.com/?lang=ja#skill"><img src="../.github/readme/books-skills.svg" width="24%" alt="義務教育の本棚 · スキル"></a>
+  <a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/ja/picker-source.svg" width="24%" alt="SVG Picker · ソース"></a><a href="https://svg.quizwink.com/?lang=ja#skill"><img src="../.github/readme/picker-skills.svg" width="24%" alt="SVG Picker · スキル"></a>
 </p>
+
+<p align="center">
+  <a href="https://cad.quizwink.com/?lang=ja"><img src="../.github/readme/ja/cad.svg" width="48%" alt="Lino CAD。中国語で間取りを説明し、3D で確認して、DXF 図面を書き出せます。"></a>
+  <a href="https://class.quizwink.com/"><img src="../.github/readme/ja/class.svg" width="48%" alt="Lino Class · 授業用ホワイトボードを開く。図形を動かして三平方の定理を説明したり、板書を選んで AI で問題を作成したりできます。"></a>
+  <br>
+  <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/ja/cad-source.svg" width="24%" alt="Lino CAD · ソース"></a><a href="https://cad.quizwink.com/?lang=ja#skill"><img src="../.github/readme/cad-skills.svg" width="24%" alt="Lino CAD · スキル"></a>
+  <a href="https://github.com/taorobotics/lino-class"><img src="../.github/readme/ja/class-source.svg" width="24%" alt="Lino Class · ソース"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.md"><img src="../.github/readme/ja/class-guide.svg" width="24%" alt="Lino Class · 教師向けガイド"></a>
+</p>
+
+<p align="center"><strong>Lino Class</strong> の画面は現在、中国語（簡体字）のみです。三角形の頂点をドラッグして三平方の定理を説明したり、板書の一部を選んで AI に練習問題を作ってもらったりできます。</p>
 
 <h3 align="center"><img src="../.github/readme/rule-left.svg" width="58" alt="">&ensp;スポンサー&ensp;<img src="../.github/readme/rule-right.svg" width="58" alt=""></h3>
 
@@ -28,7 +38,7 @@
 
 ## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 3 つのスキルをまとめて導入するプロンプト
 
-以下のプロンプトを全文コピーして AI アシスタントに送ってください。各プロジェクトのカード下にある **Skills** を選ぶと、個別の導入プロンプトと使用例を確認できます。
+以下のプロンプトを全文コピーして AI アシスタントに送ると、3 つのスキルをまとめて導入できます。「義務教育の本棚」、SVG Picker、Lino CAD の各カード下にある **Skills** から、個別の導入プロンプトと使用例を確認できます。
 
 ```text
 教科書の検索、SVG アイコンの検索、間取りの作成に使う次の 3 つのスキルをインストールしてください。
@@ -49,7 +59,7 @@ https://github.com/taorobotics/lino-cad/tree/main/skills/lino-cad
 python -m http.server 8080 --bind 127.0.0.1 --directory site
 ```
 
-**イラストの更新**　トップページのイラストのレイヤーは [index.html](../site/index.html)、動きは [motion.css](../site/motion.css) で調整します。Python 3.10 以降で次のコマンドを実行すると、4 言語の README 用イラストを再生成できます。
+**イラストの更新**　トップページのイラストのレイヤーは [index.html](../site/index.html)、動きは [motion.css](../site/motion.css) で調整します。Lino Class のアニメーションはトップページと README で [class-motion.css](../site/class-motion.css) を共有しています。Python 3.10 以降で次のコマンドを実行すると、4 言語の README 用イラストを再生成できます。
 
 ```sh
 python -m pip install "fonttools[woff]"
@@ -63,7 +73,7 @@ python tools/subset_fonts.py /path/to/fonts
 python tools/readme_art.py
 ```
 
-> `main` にプッシュすると、[GitHub Actions](../.github/workflows/pages.yml) が `site/` のみを公開します。アニメーションは自動で始まり、OS の視差効果を減らす設定に従います。JavaScript を無効にしても、各ツールとソースコードにアクセスできます。
+> `main` にプッシュすると、[GitHub Actions](../.github/workflows/pages.yml) が `site/` のみを公開します。アニメーションは自動で始まり、OS の視差効果を減らす設定に従います。JavaScript を無効にしても、4 つのツールとそれぞれのソースコードにアクセスできます。
 
 ## <img src="../.github/readme/section-3.svg" alt="03" width="66" align="absmiddle"> 利用条件と出典
 

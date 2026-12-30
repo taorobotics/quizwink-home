@@ -6,19 +6,19 @@
 }
 @font-face{
   font-family:"Noto Sans SC";
-  src:url("fonts/noto-sans-sc.woff2") format("woff2");
+  src:url("fonts/noto-sans-sc.woff2?v=4") format("woff2");
   font-weight:100 900;
   font-display:swap;
 }
 @font-face{
   font-family:"Noto Sans TC";
-  src:url("fonts/noto-sans-tc.woff2") format("woff2");
+  src:url("fonts/noto-sans-tc.woff2?v=4") format("woff2");
   font-weight:100 900;
   font-display:swap;
 }
 @font-face{
   font-family:"Noto Sans JP";
-  src:url("fonts/noto-sans-jp.woff2") format("woff2");
+  src:url("fonts/noto-sans-jp.woff2?v=4") format("woff2");
   font-weight:100 900;
   font-display:swap;
 }
@@ -27,8 +27,8 @@
   --ink:#102747;
   --muted:#435c76;
   --blue:#105fdb;
-  --width:min(1140px,90%);
-  --gutter:clamp(16px,1.8vw,24px);
+  --width:min(1280px,92%);
+  --gutter:clamp(16px,1.5vw,24px);
   --ease:cubic-bezier(.23,1,.32,1);
   --glide:cubic-bezier(.77,0,.175,1);
   color:var(--ink);
@@ -123,7 +123,7 @@ h1 span{display:inline-block;paint-order:stroke fill}
 .rays{left:calc(100% + .25em);top:-9%;width:clamp(32px,3.1vw,48px);filter:drop-shadow(0 2px 0 white)}
 .intro p{margin:17px auto 0;max-width:94%;color:#2c5277;font-size:clamp(15px,1.25vw,18px);font-weight:530;letter-spacing:.025em;text-wrap:balance}
 /* Illustrated project links */
-.projects,.partners{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gutter)}
+.projects,.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gutter)}
 article{
   --accent:#1767dc; --on:#fff; --glow:#1963d83d;
   position:relative;isolation:isolate;display:flex;flex-direction:column;
@@ -136,15 +136,17 @@ article::before{
 }
 .svg{--accent:#ffca31;--on:#332506;--glow:#cc8b0040}
 .cad{--accent:#07857c;--glow:#087b733d}
+.classroom{--accent:#6946d9;--glow:#7957d744}
+.classroom .scene{background:linear-gradient(145deg,#f8e9ff,#b9afff)}
 .scene{position:relative;overflow:hidden;border-radius:20px 20px 12px 12px;aspect-ratio:1.88;isolation:isolate;pointer-events:none}
 .poster{width:100%;height:100%;overflow:visible}
 .edu .scene{background:linear-gradient(#a4ddff,#ddf4ff 75%,#ecf7ff)}
 .svg .scene{background:radial-gradient(#b78b2840 .9px,transparent 1.2px) 1px 2px / 15px 15px,linear-gradient(125deg,#fff5c7,#ffdd78)}
 .cad .scene{background:repeating-linear-gradient(26.565deg,#fff6 0 1px,transparent 1px 18px),repeating-linear-gradient(-26.565deg,#fff6 0 1px,transparent 1px 18px),linear-gradient(140deg,#d8fff4,#9ce6de)}
 .ruler,.reflection{opacity:0}
-.details{padding:18px clamp(15px,1.48vw,22px) 17px;display:flex;flex:1;flex-direction:column}
+.details{padding:18px clamp(14px,1.2vw,20px) 17px;display:flex;flex:1;flex-direction:column}
 .details h2{font-size:clamp(21px,1.86vw,26px);font-weight:790;letter-spacing:-.035em;line-height:1.31}
-:lang(zh) .edu h2{font-size:clamp(20px,1.8vw,25px);letter-spacing:-.025em}
+:lang(zh) .edu h2{font-size:clamp(20px,1.78vw,25px);letter-spacing:-.025em}
 .dot{color:#0a1424;font-weight:800;margin-inline:.075em;font-size:1.24em;line-height:0}
 .details p{color:var(--muted);font-size:15px;line-height:1.72;font-weight:460;margin:9px 0 18px;text-wrap:balance}
 .actions{margin-top:auto;justify-content:space-between;gap:9px}
@@ -187,8 +189,21 @@ aside h2::after{scale:-1 1}
 .pitch-art{position:absolute;right:0;width:45%;height:93%;overflow:visible;pointer-events:none}
 footer{padding:30px 0 25px;text-align:center;font-size:13px;color:#5d748c;font-weight:560}
 
+@media (min-width:1120px) and (max-width:1279px){
+  :root{--width:94%;--gutter:16px}
+  .details{padding-inline:12px}
+  .details p{font-size:14px}
+  .button-face{padding-inline:12px}
+  .code{padding-inline:5px}
+  .actions{gap:4px}
+  .code,.launch{font-size:13px}
+}
+@media (min-width:665px) and (max-width:1119px){
+  :root{--width:min(878px,92%);--gutter:20px}
+  .projects{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 @media (max-width:1040px){
-  :root{--width:94%;--gutter:14px}
+  :root{--width:min(878px,94%);--gutter:16px}
   .details{padding-inline:12px}
   .details p{font-size:14px}
   .code{padding-inline:4px}
@@ -252,7 +267,7 @@ footer{padding:30px 0 25px;text-align:center;font-size:13px;color:#5d748c;font-w
   :lang(ja) h1{font-size:clamp(21px,6.2vw,34px)}
   :is(:lang(ja),:lang(en)) .balloon{top:17%;width:24px;left:1%}
   :is(:lang(ja),:lang(en)) .birds{top:16%;width:45px;right:1%}
-  .projects,.partners{grid-template-columns:1fr}
+  .partners{grid-template-columns:1fr}
   .details{padding:17px 16px 15px}
   .details h2,:lang(zh) .edu h2{font-size:23px}
   .details p{font-size:15px;margin:8px 0 16px;line-height:1.7}
@@ -268,6 +283,18 @@ footer{padding:30px 0 25px;text-align:center;font-size:13px;color:#5d748c;font-w
   :lang(ja) .offer h3{font-size:clamp(16px,4.45vw,21px)}
   .offer p{font-size:13px;margin-top:6px}
   .visit{font-size:13px;min-height:34px;margin-top:11px;padding:6px 14px}
+}
+@media (min-width:665px) and (max-width:790px){
+  :root{--width:94%;--gutter:16px}
+  .details h2,:lang(zh) .edu h2{font-size:22px}
+  .partners{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pitch{width:62%}
+  .offer h3,:lang(ja) .offer h3{font-size:18px}
+  .pitch-art{width:40%}
+}
+@media (max-width:664px){
+  .projects{grid-template-columns:1fr}
+  .intro p span{display:block}
 }
 @media (max-width:380px){
   .tools{gap:6px}

@@ -13,7 +13,7 @@ article::before,.ruler{transition:opacity 200ms ease}
   .shop:hover .visit{background:#ffe69c}
 }
 
-/* One entrance, starting at the title and finishing with the three scenes. */
+/* One entrance, starting at the title and finishing with the four scenes. */
 @media (prefers-reduced-motion:no-preference){
   summary svg:last-child{transition:transform .22s var(--ease)}
   .language[open] nav{animation:unfold .24s var(--ease);transform-origin:70% top}
@@ -25,6 +25,8 @@ article::before,.ruler{transition:opacity 200ms ease}
   .moving .enter .structure{animation:build 620ms var(--ease) 390ms backwards}
   .moving .enter .furniture{animation:build 640ms var(--ease) 460ms backwards}
   .moving .enter .plants,.moving .enter .table{animation:build 650ms var(--ease) 530ms backwards}
+  .moving .enter .class-board{animation:build 650ms var(--ease) 550ms backwards}
+  .moving .enter .class-set-square{animation:press-in 640ms var(--ease) 610ms backwards}
   .moving.arrive .rays{animation:appear 500ms var(--ease) 350ms backwards}
   .animated .balloon{animation:drift 7s ease-in-out infinite}
   .animated .cloud{animation:clouds 18s ease-in-out infinite alternate}
@@ -55,6 +57,8 @@ article::before,.ruler{transition:opacity 200ms ease}
   .moving .enter :is(.nib,.structure){animation-delay:60ms}
   .moving .enter .furniture{animation-delay:130ms}
   .moving .enter :is(.plants,.table){animation-delay:200ms}
+  .moving .enter .class-board{animation-delay:60ms}
+  .moving .enter .class-set-square{animation-delay:130ms}
 }
 .birds path,.twinkle,.wink,.nib,.flower,.starlets,.blue-star,.beads,.ribbon,
 .school,.spruce,.glints,.onyx,.gold-card,.ruler,.pen-hover,.petal-hover{
@@ -63,9 +67,9 @@ article::before,.ruler{transition:opacity 200ms ease}
 .spruce,.school{transform-origin:center bottom}
 .ribbon{transform-origin:left top}
 .paper,.spread{transform-origin:180px 160px}
-.structure,.furniture,.plants,.table{transform-box:fill-box;transform-origin:50% 100%}
+.structure,.furniture,.plants,.table,.class-board,.class-set-square{transform-box:fill-box;transform-origin:50% 100%}
 article,.offer,.school,.spruce,.ribbon,.paper,.mountains,.book-float,.pen-hover,
-.petal-hover,.blue-star,.beads,.room-float,.dimensions,.chip-47,.chip-25,.product,.onyx,.gold-card{
+.petal-hover,.blue-star,.beads,.room-float,.dimensions,.class-board,.class-set-square,.chip-47,.chip-25,.product,.onyx,.gold-card{
   transition:transform 250ms var(--ease);
 }
 @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
@@ -84,6 +88,8 @@ article,.offer,.school,.spruce,.ribbon,.paper,.mountains,.book-float,.pen-hover,
   .moving .cad:has(.launch:hover) .room-float{transform:translateY(-7px)}
   .moving .cad:has(.launch:hover) .dimensions{transform:translateY(3px)}
   .moving .cad:has(.launch:hover) .ruler{animation:none;opacity:1}
+  .moving .classroom:has(.launch:hover) .class-board{transform:translateY(-4px) rotate(3deg)}
+  .moving .classroom:has(.launch:hover) .class-set-square{transform:translate(-5px,3px) rotate(-9deg)}
   .moving .offer:hover .product{transform:translateY(-4px)}
   .moving .offer:hover .chip-47{transform:translateY(9px)}
   .moving .offer:hover .chip-25{transform:translateY(4px)}

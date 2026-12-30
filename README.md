@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://quizwink.com/"><img src=".github/readme/zh/cover.svg" width="1200" alt="Quizwink · 开源工具箱，读课本、找图标、画户型"></a>
+  <a href="https://quizwink.com/"><img src=".github/readme/zh/cover.svg" width="1200" alt="Quizwink · 四个开源工具，读课本、找图标、画户型、用白板授课"></a>
 </p>
 
 <p align="center">
@@ -9,15 +9,25 @@
   <a href="i18n/README.ja.md">日本語</a>
 </p>
 
+<p align="center">Quizwink 收录四个开源工具，方便你查课本、找 SVG 图标、画户型图、用白板授课。</p>
+
 <p align="center">
-  <a href="https://edu.quizwink.com/"><img src=".github/readme/zh/books.svg" width="32%" alt="九年义务教育·书架，按年级和学科找课本，体验互动插图和双人单词 PK"></a>
-  <a href="https://svg.quizwink.com/"><img src=".github/readme/zh/picker.svg" width="32%" alt="SVG Picker，搜索品牌标志和界面图标，复制 SVG 或批量下载"></a>
-  <a href="https://cad.quizwink.com/"><img src=".github/readme/zh/cad.svg" width="32%" alt="Lino CAD，用中文描述户型，预览 3D 空间，导出 DXF 图纸"></a>
+  <a href="https://edu.quizwink.com/"><img src=".github/readme/zh/books.svg" width="48%" alt="九年义务教育·书架，按年级和学科找课本，体验互动插图和双人单词 PK"></a>
+  <a href="https://svg.quizwink.com/"><img src=".github/readme/zh/picker.svg" width="48%" alt="SVG Picker，搜索品牌标志和界面图标，复制 SVG 或批量下载"></a>
   <br>
-  <a href="https://github.com/taorobotics/AI_Education"><img src=".github/readme/zh/books-source.svg" width="16%" alt="九年义务教育·书架 · 源码"></a><a href="https://edu.quizwink.com/#skill"><img src=".github/readme/books-skills.svg" width="16%" alt="九年义务教育·书架 · 安装 Skill"></a>
-  <a href="https://github.com/taorobotics/svg-picker"><img src=".github/readme/zh/picker-source.svg" width="16%" alt="SVG Picker · 源码"></a><a href="https://svg.quizwink.com/#skill"><img src=".github/readme/picker-skills.svg" width="16%" alt="SVG Picker · 安装 Skill"></a>
-  <a href="https://github.com/taorobotics/lino-cad"><img src=".github/readme/zh/cad-source.svg" width="16%" alt="Lino CAD · 源码"></a><a href="https://cad.quizwink.com/#skill"><img src=".github/readme/cad-skills.svg" width="16%" alt="Lino CAD · 安装 Skill"></a>
+  <a href="https://github.com/taorobotics/AI_Education"><img src=".github/readme/zh/books-source.svg" width="24%" alt="九年义务教育·书架 · 源码"></a><a href="https://edu.quizwink.com/#skill"><img src=".github/readme/books-skills.svg" width="24%" alt="九年义务教育·书架 · 安装 Skill"></a>
+  <a href="https://github.com/taorobotics/svg-picker"><img src=".github/readme/zh/picker-source.svg" width="24%" alt="SVG Picker · 源码"></a><a href="https://svg.quizwink.com/#skill"><img src=".github/readme/picker-skills.svg" width="24%" alt="SVG Picker · 安装 Skill"></a>
 </p>
+
+<p align="center">
+  <a href="https://cad.quizwink.com/"><img src=".github/readme/zh/cad.svg" width="48%" alt="Lino CAD，用中文描述户型，预览 3D 空间，导出 DXF 图纸"></a>
+  <a href="https://class.quizwink.com/"><img src=".github/readme/zh/class.svg" width="48%" alt="Lino Class · 打开课堂白板，拖动图形讲解勾股定理，框选板书让 AI 出题"></a>
+  <br>
+  <a href="https://github.com/taorobotics/lino-cad"><img src=".github/readme/zh/cad-source.svg" width="24%" alt="Lino CAD · 源码"></a><a href="https://cad.quizwink.com/#skill"><img src=".github/readme/cad-skills.svg" width="24%" alt="Lino CAD · 安装 Skill"></a>
+  <a href="https://github.com/taorobotics/lino-class"><img src=".github/readme/zh/class-source.svg" width="24%" alt="Lino Class · 源码"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.md"><img src=".github/readme/zh/class-guide.svg" width="24%" alt="Lino Class · 教师指南"></a>
+</p>
+
+<p align="center"><strong>Lino Class</strong> 目前仅提供简体中文界面。拖动三角形顶点就能演示勾股定理，也可以框选板书，让 AI 根据选区出题。</p>
 
 <h3 align="center"><img src=".github/readme/rule-left.svg" width="58" alt="">&ensp;赞助商&ensp;<img src=".github/readme/rule-right.svg" width="58" alt=""></h3>
 
@@ -28,7 +38,7 @@
 
 ## <img src=".github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 三个 Skills 的安装提示词
 
-把整段提示词发给 AI 助手，请它一次安装三个 Skills。点击任一项目卡片下方的 **Skills**，可查看该项目的安装提示词和使用示例。
+把下方提示词发给 AI 助手，可一次安装三个 Skills。也可以点击书架、SVG Picker 或 Lino CAD 下方的 **Skills**，查看各自的安装提示词和使用示例。
 
 ```text
 请帮我安装以下三个 Skills，分别用于查课本、找 SVG 图标和画户型图。
@@ -49,7 +59,7 @@ https://github.com/taorobotics/lino-cad/tree/main/skills/lino-cad
 python -m http.server 8080 --bind 127.0.0.1 --directory site
 ```
 
-**更新插画**　在 [index.html](site/index.html) 编辑首页插画图层，在 [motion.css](site/motion.css) 调整动效。使用 Python 3.10 或更高版本运行以下命令，重新生成四种语言的 README 插画。
+**更新插画**　在 [index.html](site/index.html) 编辑首页插画图层，在 [motion.css](site/motion.css) 调整动效。Lino Class 的首页和 README 插画共用 [class-motion.css](site/class-motion.css)。使用 Python 3.10 或更高版本运行以下命令，重新生成四种语言的 README 插画。
 
 ```sh
 python -m pip install "fonttools[woff]"
@@ -63,7 +73,7 @@ python tools/subset_fonts.py /path/to/fonts
 python tools/readme_art.py
 ```
 
-> 推送到 `main` 后，[GitHub Actions](.github/workflows/pages.yml) 只发布 `site/`。首页动效自动播放，并遵循系统的“减少动态效果”设置。关闭 JavaScript 后仍可访问三个工具及其源码。
+> 推送到 `main` 后，[GitHub Actions](.github/workflows/pages.yml) 只发布 `site/`。首页动效自动播放，并遵循系统的“减少动态效果”设置。关闭 JavaScript 后，仍可通过首页链接打开四个工具并查看各自的源码。
 
 ## <img src=".github/readme/section-3.svg" alt="03" width="66" align="absmiddle"> 许可与素材来源
 

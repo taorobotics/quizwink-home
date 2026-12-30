@@ -14,11 +14,12 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'site'
 DEST = ROOT / '.github/readme'
 LANGS = {'zh': 'sc', 'zh-Hant': 'tc', 'en': 'en', 'ja': 'jp'}
-# Surface, rule and ink for the controls under the three project cards.
+# Surface, rule and ink for the controls under the project cards.
 ACCENTS = {
     'books': ('#ebf4ff', '#b9d7ff', '#1357b6'),
     'picker': ('#fff7df', '#f5d991', '#805000'),
     'cad': ('#e2f9f5', '#99dfd4', '#006b62'),
+    'class': ('#f2edff', '#cfc1ff', '#5d39b9'),
 }
 SPONSORS = {
     'zh': {
@@ -42,28 +43,32 @@ SPONSORS = {
 # lettering in the illustrations on platforms without a local CJK font.
 LABELS = {
     'zh': [
-        ('开源工具箱', '读课本、找图标、画户型'),
+        ('开源工具箱', '读课本、找图标、画户型、上互动课'),
         ('九年义务教育·书架', '按年级和学科查课本，', '体验互动插图和双人单词 PK。', '打开书架'),
         ('SVG Picker', '搜索品牌标志和界面图标，', '复制 SVG 代码或批量下载。', '查找图标'),
         ('Lino CAD', '用中文描述户型，预览 3D 空间，', '导出可编辑的 DXF 图纸。', '开始绘图'),
+        ('Lino Class', '拖动图形讲解勾股定理，', '框选板书，让 AI 出练习题。', '打开白板'),
     ],
     'zh-Hant': [
-        ('開源工具箱', '讀課本、找圖示、畫平面圖'),
+        ('開源工具箱', '讀課本、找圖示、畫平面圖、上互動課'),
         ('九年義務教育·書架', '依年級和學科找課本，', '體驗互動插圖和雙人單字 PK。', '打開書架'),
         ('SVG Picker', '搜尋品牌標誌和介面圖示，', '複製 SVG 程式碼或批次下載。', '查找圖示'),
         ('Lino CAD', '用中文描述格局，預覽 3D 空間，', '匯出可編輯的 DXF 圖面。', '開始繪圖'),
+        ('Lino Class', '拖曳圖形講解畢氏定理，', '框選板書，讓 AI 出練習題。', '打開白板'),
     ],
     'en': [
-        ('Open-source tools', 'Textbooks, icons and floor plans'),
+        ('Open-source tools', 'Textbooks, icons, floor plans and lessons'),
         ('Textbook Shelf', 'Find textbooks for grades 1–9.', 'Explore diagrams and word duels.', 'Open shelf'),
         ('SVG Picker', 'Find logos and interface icons.', 'Copy SVG or download in bulk.', 'Find icons'),
         ('Lino CAD', 'Describe your layout in Chinese.', 'Preview in 3D and export DXF.', 'Open CAD'),
+        ('Lino Class', 'Explore the Pythagorean theorem.', 'Turn board notes into AI exercises.', 'Open board'),
     ],
     'ja': [
-        ('オープンソースの道具箱', '教科書・アイコン・間取り図'),
+        ('オープンソースの道具箱', '教科書・アイコン・間取り図・授業'),
         ('義務教育の本棚', '中国の小学・中学の教科書を検索。', '動く図解や英単語クイズも。', '本棚を開く'),
         ('SVG Picker', 'ロゴや UI アイコンを検索。', 'SVG をコピーして利用。', 'アイコン検索'),
         ('Lino CAD', '中国語で間取りを説明。', '3D で確認して DXF を書き出す。', '図面を描く'),
+        ('Lino Class', '図形を動かして三平方の定理を解説。', '板書を囲むと AI が練習問題を作成。', '白板を開く'),
     ],
 }
 
@@ -101,6 +106,13 @@ def lettering(text, lang, x, y, size, weight, color, limit, tracking=0, *, cente
 
 
 def art(name):
+    if name == 'class':
+        # Use one drawing and one motion sequence for the site and all four README cards.
+        html = (SITE / 'index.html').read_text('utf-8')
+        article = html.split('<article class="classroom">', 1)[1].split('</article>', 1)[0]
+        drawing = re.search(r'<svg\b[^>]*>(.*?)</svg>', article, re.S)[1]
+        motion = (SITE / 'class-motion.css').read_text('utf-8')
+        return f'<style>{motion}</style><g class="animated" fill="none">{drawing}</g>'
     return (SITE / f'{name}.svg').read_text('utf-8').split('>', 1)[1].split('</svg>')[0].strip()
 
 
@@ -125,11 +137,13 @@ def card(key, lang, title, line1, line2, action):
         'books': ('#1766e1', '#0e50bd', 'white'),
         'picker': ('#ffca2b', '#e7ae14', '#342506'),
         'cad': ('#07867e', '#056962', 'white'),
+        'class': ('#6946d9', '#4f2cb6', 'white'),
     }[key]
     icon = {
         'books': '<path d="M12 6C9 4 5 4 2 5v14q5-1.8 10 1 5-2.8 10-1V5q-5-1.8-10 1Zm0 0v14"/>',
         'picker': '<rect x="3" y="3" width="7" height="7" rx="1.7"/><circle cx="17.5" cy="6.5" r="3.5"/><rect x="14" y="14" width="7" height="7" rx="1.7"/><path d="m6.5 13 4 8h-8z"/>',
         'cad': '<path d="M3 20V5h18v15ZM10 5v10h4m4 0h3M3 13h3"/>',
+        'class': '<rect x="2.5" y="3" width="19" height="13.5" rx="2"/><path d="m9 16.5-3 5m9-5 3 5M7 12l4-4 3 3 3-3"/>',
     }[key]
     track = -.035 if title.isascii() else -.015
     heading = lettering(title, lang, 28, 246, 29, 820, '#102748', 304, track)
@@ -171,18 +185,23 @@ def card(key, lang, title, line1, line2, action):
 '''
 
 
-def action_link(key, lang, *, skill=False):
+def action_link(key, lang, *, skill=False, guide=False):
     # Each half of a segmented control is a real, independent GitHub link.
     # Leave the inner edges square and use a fixed height even on phones.
     paper, line, ink = ACCENTS[key]
     text = 'Skills' if skill else {'zh': '源码', 'zh-Hant': '原始碼', 'en': 'Source', 'ja': 'ソース'}[lang]
+    if guide:
+        text = {'zh': '教师指南', 'zh-Hant': '教師指南', 'en': 'Guide', 'ja': 'ガイド'}[lang]
+    right = skill or guide
     label = lettering(text, lang, 12, 5.4, 14, 730, ink, 52, center=True)
-    if skill:
+    if guide:
+        icon = '<path d="M0-6Q-4-9-9-7V6Q-4 4 0 7Q4 4 9 6V-7Q4-9 0-6V7" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linejoin="round"/>'
+    elif skill:
         icon = '<path d="M0-8Q1-1 8 0Q1 1 0 8Q-1 1-8 0Q-1-1 0-8M7-10Q7-7 10-7Q7-7 7-4Q7-7 4-7Q7-7 7-10"/>'
     else:
         mark = art('github').replace('fill="#1b1f23"', 'fill="currentColor"')
         icon = f'<g transform="translate(-8.5 -8.5) scale(.0166)">{mark}</g>'
-    symbol_x = -24 if not skill and lang == 'zh' else -28
+    symbol_x = -24 if not right and lang == 'zh' else -28
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="44" role="img">
 <title>{text}</title>
 <style>
@@ -190,10 +209,10 @@ def action_link(key, lang, *, skill=False):
  @media(max-width:56px){{.label{{transform:scale(.88) translate(-12px,0)}}}}
  @media(max-width:46px){{.label{{transform:scale({'.68' if lang == 'en' and not skill else '.8'}) translate(-12px,0)}}}}
 </style>
-<svg x="{'0' if skill else '3.25%'}" width="96.75%" height="44" overflow="hidden">
- <rect x="{'-40%' if skill else '.5'}" y="1" width="{'139.5%' if skill else '140%'}" height="40"
+<svg x="{'0' if right else '3.25%'}" width="96.75%" height="44" overflow="hidden">
+ <rect x="{'-40%' if right else '.5'}" y="1" width="{'139.5%' if right else '140%'}" height="40"
        rx="12" fill="{paper}" stroke="{line}"/>
- {f'<path d="M.5 12v18" stroke="{line}" stroke-linecap="round"/>' if skill else ''}
+ {f'<path d="M.5 12v18" stroke="{line}" stroke-linecap="round"/>' if right else ''}
  <svg x="50%" y="21" overflow="visible">
   <g class="symbol" transform="translate({symbol_x} 0)" color="{ink}" fill="{ink}">{icon}</g>
   <g class="label">{label}</g>
@@ -308,7 +327,7 @@ def save(path, data):
 
 
 def main():
-    for index, key in enumerate(ACCENTS, 1):
+    for index, key in enumerate(('books', 'picker', 'cad'), 1):
         save(DEST / f'{key}-skills.svg', action_link(key, 'en', skill=True))
         save(DEST / f'section-{index}.svg', section(index, key))
     for lang, labels in LABELS.items():
@@ -318,6 +337,7 @@ def main():
         for key, label in zip(ACCENTS, labels[1:], strict=True):
             save(folder / f'{key}.svg', card(key, lang, *label))
             save(folder / f'{key}-source.svg', action_link(key, lang))
+        save(folder / 'class-guide.svg', action_link('class', lang, guide=True))
         for key, copy in SPONSORS[lang].items():
             save(folder / f'linoroute-{key}.svg', sponsor(lang, key, *copy))
 

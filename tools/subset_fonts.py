@@ -19,6 +19,10 @@ def build(font_dir):
         "TC": "繁體中文" + js.split("'zh-Hant': {", 1)[1].split("\n    }", 1)[0],
         "JP": "日本語" + js.split("ja: {", 1)[1].split("\n    }", 1)[0],
     }
+    # Extra lettering in the GitHub cover and teacher guide links.
+    translations["SC"] += "教师指南上互动课"
+    translations["TC"] += "教師指南上互動課"
+    translations["JP"] += "ガイド授業ホワイトボード"
     options = subset.Options()
     options.hinting = False
     options.name_IDs = ["*"]

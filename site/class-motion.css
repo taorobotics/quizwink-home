@@ -1,0 +1,44 @@
+/* Shared by the homepage and the self-contained classroom illustrations on GitHub. */
+@media (prefers-reduced-motion:no-preference){
+  .animated .class-underline{transform-box:fill-box}
+  .animated .class-three,.animated .class-four,.animated .class-five,
+  .animated .class-result,.animated .class-glint{
+    transform-box:fill-box;transform-origin:center;
+  }
+  .animated .class-three{animation:lc-tile 8s var(--glide,cubic-bezier(.77,0,.175,1)) infinite}
+  .animated .class-four{animation:lc-tile 8s var(--glide,cubic-bezier(.77,0,.175,1)) .32s infinite both}
+  .animated .class-five{animation:lc-tile 8s var(--glide,cubic-bezier(.77,0,.175,1)) .64s infinite both}
+  .animated .class-result{animation:lc-solve 8s var(--glide,cubic-bezier(.77,0,.175,1)) infinite}
+  .animated .class-underline{animation:lc-line 8s linear infinite}
+  .animated .class-pencil{animation:lc-write 8s var(--glide,cubic-bezier(.77,0,.175,1)) infinite}
+  .animated .class-glint{animation:lc-sparkle 8s var(--glide,cubic-bezier(.77,0,.175,1)) infinite}
+  @keyframes lc-tile{
+    0%,8%,100%{opacity:.3;transform:scale(.94)}
+    13%{opacity:1;transform:scale(1.035)}
+    16%,89%{opacity:1;transform:none}
+    95%{opacity:.3;transform:scale(.94)}
+  }
+  @keyframes lc-solve{
+    0%,27%,98%,100%{opacity:0;transform:translateY(4px) scale(.95)}
+    33%,90%{opacity:1;transform:none}
+  }
+  @keyframes lc-write{
+    0%,17%,100%{transform:translate(7px,-6px) rotate(4deg)}
+    29%{transform:translate(-10px,14px) rotate(40deg) scale(.88)}
+    36%{transform:translate(-54px,2px) rotate(63deg) scale(.84);animation-timing-function:linear}
+    40%{transform:translate(-27px,-1px) rotate(62deg) scale(.84);animation-timing-function:linear}
+    44%{transform:rotate(59deg) scale(.84)}
+    48%{transform:translate(4px,-2px) rotate(39deg) scale(.87)}
+    57%,85%{transform:translate(11px,-8px) rotate(6deg)}
+  }
+  @keyframes lc-line{
+    0%,36%,100%{clip-path:inset(0 100% 0 0) fill-box;opacity:0}
+    36.1%{clip-path:inset(0 100% 0 0) fill-box;opacity:1}
+    44%,90%{clip-path:inset(-3px) fill-box;opacity:1}
+    96%{clip-path:inset(-3px) fill-box;opacity:0}
+  }
+  @keyframes lc-sparkle{
+    0%,42%,60%,100%{opacity:.7;transform:none}
+    48%{opacity:1;transform:scale(1.045)}
+  }
+}
