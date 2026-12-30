@@ -40,24 +40,70 @@
   <a href="https://shop.linoroute.com/"><img src="../.github/readme/ja/linoroute-shop.svg" width="49%" alt="LinoRoute · AI サブスク代行のプラン"></a>
 </p>
 
-## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 5 つのスキルをまとめて導入するプロンプト
+## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> ツール別のスキル導入プロンプト
 
-次のプロンプトを AI アシスタントに送ると、5 つのスキルをまとめて導入できます。個別に導入する場合は、各カードの下の **Skills** を選んでください。[歳箋の導入用プロンプト](https://quizwink.com/hongbao/?lang=ja#skill)も直接開けます。
+使いたいツールのプロンプトを全文コピーし、スキルを導入できる AI アシスタントに送ってください。各プロンプトで導入するスキルは 1 つです。
 
-編集と書き出しはオフラインで行えます。オンラインで原画を生成する場合は、ご自身の API キーを使えます。キーはアシスタントに送らないでください。
+### 義務教育の本棚
 
 ```text
-以下の 5 つのリポジトリからスキルをインストールしてください。教科書や SVG アイコンの検索、間取り、スライド、紅包カバーの作成に使います。
-現在の実行環境を確認し、各 SKILL.md を読んで適切な導入方法を選び、ローカルの変更は残してください。
-導入後は各スキルの動作を確認し、すぐに試せるプロンプトを 1 つずつ教えてください。
-歳箋はインストール先で python -X utf8 scripts/studio.py --list を実行し、3 種類のテンプレート名を教えてください。API キーは不要です。
-インストールや実行ができないスキルがあれば、具体的な理由を教えてください。
-
+この AI アシスタントに textbook-shelf スキルをインストールしてください。
 https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
+SKILL.md を読み、現在の環境に合った方法でフォルダーごと導入してください。
+ローカルで編集した内容は残してください。
+人教版の八年級物理・上巻で「光的折射」を検索し、
+対話型授業のリンクと確認済みの PDF ページ番号を教えてください。
+成功したら試せるプロンプトを 1 つ、失敗したら理由を教えてください。
+```
+
+### SVG Picker · アイコン検索
+
+```text
+この AI アシスタントに svg-picker スキルをインストールしてください。
 https://github.com/taorobotics/svg-picker/tree/main/skills/svg-picker
+SKILL.md を読み、現在の環境に合った方法でフォルダーごと導入してください。
+ローカルで編集した内容は残してください。
+簡単な円形の SVG アイコンを作ってオフライン用のプレビューを生成し、
+保存先を教えてください。
+成功したら試せるプロンプトを 1 つ、失敗したら理由を教えてください。
+```
+
+### Lino CAD · 間取り図
+
+```text
+この AI アシスタントに lino-cad スキルをインストールしてください。
 https://github.com/taorobotics/lino-cad/tree/main/skills/lino-cad
+SKILL.md を読み、現在の環境に合った方法でフォルダーごと導入してください。
+ローカルで編集した内容は残してください。
+間口 12 m、奥行き 9 m、寝室 3 室、浴室 2 室の間取りを描き、
+書き出した DXF と SVG を確認してください。
+成功したら試せるプロンプトを 1 つ、失敗したら理由を教えてください。
+```
+
+### Lino Slides · スライド作成
+
+```text
+この AI アシスタントに lino-slides スキルをインストールしてください。
 https://github.com/taorobotics/lino-slides/tree/main/skills/lino-slides
+SKILL.md を読み、現在の環境に合った方法でフォルダーごと導入してください。
+ローカルで編集した内容は残してください。
+付属の examples/light.md から PPTX とオフライン用の対話型 HTML を作り、
+どちらも 6 枚のスライドがあることを確認してください。
+成功したら試せるプロンプトを 1 つ、失敗したら理由を教えてください。
+```
+
+### 歳箋 · 紅包カバー
+
+歳箋の編集と書き出しはオフラインで行えます。導入と動作確認に API キーは不要です。オンラインで原画を生成するときは、ご自身のキーをエディターに入力し、アシスタントには送らないでください。
+
+```text
+この AI アシスタントに hongbao-studio スキルをインストールしてください。
 https://github.com/taorobotics/hongbao-studio/tree/main/skills/hongbao-studio
+SKILL.md を読み、現在の環境に合った方法でフォルダーごと導入してください。
+ローカルで編集した内容は残してください。
+導入先のフォルダーで python -X utf8 scripts/studio.py --list を実行し、
+3 種類のテンプレート名を教えてください。
+成功したら試せるプロンプトを 1 つ、失敗したら理由を教えてください。
 ```
 
 ## <img src="../.github/readme/section-2.svg" alt="02" width="66" align="absmiddle"> 開発ガイド

@@ -40,24 +40,60 @@
   <a href="https://shop.linoroute.com/"><img src="../.github/readme/zh-Hant/linoroute-shop.svg" width="49%" alt="LinoRoute · AI 會員代儲，查看會員方案"></a>
 </p>
 
-## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 五個 Skills 的安裝提示詞
+## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 依專案安裝 Skill
 
-將下方提示詞傳給 AI 助理，即可一次安裝五個 Skills。若只需要其中一個，請點選對應卡片下方的 **Skills**，或直接查看[歲箋的安裝指令](https://quizwink.com/hongbao/?lang=zh-Hant#skill)。
+選好工具，複製對應的整段提示詞，傳給支援安裝 Skill 的 AI 助理。每段只安裝一個 Skill。
 
-歲箋支援離線編輯與匯出。連線生成畫稿時可使用自己的 API 金鑰，切勿將金鑰傳給助理。
+### 九年義務教育·書架
 
 ```text
-請從下方五個專案安裝 Skills，分別用來查課本、找 SVG 圖示、畫平面圖、製作簡報和設計紅包封面。
-先辨識目前的執行環境，閱讀各自的 SKILL.md，選擇合適的安裝方式，保留現有的本機修改。
-安裝後逐一確認能否正常使用，並為每個 Skill 提供一句試用提示詞。
-驗證歲箋時，請在安裝目錄執行 python -X utf8 scripts/studio.py --list，列出三款範本的名稱。無須 API 金鑰。
-如果有任何 Skill 無法安裝或執行，請說明具體原因。
-
+請為目前的 AI 助理安裝 textbook-shelf Skill。
 https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
+先讀 SKILL.md，依目前環境安裝完整目錄，保留既有的本機修改。
+安裝後查詢人教版八年級物理上冊的「光的折射」，提供互動課程連結和已核對的 PDF 頁碼。
+驗證通過後給我一句試用提示詞。若無法完成，請說明原因。
+```
+
+### SVG Picker · 圖示庫
+
+```text
+請為目前的 AI 助理安裝 svg-picker Skill。
 https://github.com/taorobotics/svg-picker/tree/main/skills/svg-picker
+先讀 SKILL.md，依目前環境安裝完整目錄，保留既有的本機修改。
+安裝後用一個簡單的 SVG 圓形圖示產生離線預覽頁，告訴我檔案路徑。
+驗證通過後給我一句試用提示詞。若無法完成，請說明原因。
+```
+
+### Lino CAD · 格局繪圖
+
+```text
+請為目前的 AI 助理安裝 lino-cad Skill。
 https://github.com/taorobotics/lino-cad/tree/main/skills/lino-cad
+先讀 SKILL.md，依目前環境安裝完整目錄，保留既有的本機修改。
+安裝後繪製面寬 12 公尺、進深 9 公尺的三房兩衛格局，檢查匯出的 DXF 和 SVG。
+驗證通過後給我一句試用提示詞。若無法完成，請說明原因。
+```
+
+### Lino Slides · 簡報製作
+
+```text
+請為目前的 AI 助理安裝 lino-slides Skill。
 https://github.com/taorobotics/lino-slides/tree/main/skills/lino-slides
+先讀 SKILL.md，依目前環境安裝完整目錄，保留既有的本機修改。
+安裝後用內附的 examples/light.md 製作 PPTX 和離線互動網頁，確認兩者都是 6 頁。
+驗證通過後給我一句試用提示詞。若無法完成，請說明原因。
+```
+
+### 歲箋 · 紅包封面
+
+歲箋可以離線編輯與匯出。安裝和驗證無須 API 金鑰，連線產生畫稿時請在編輯器中填入自己的金鑰，切勿傳給助理。
+
+```text
+請為目前的 AI 助理安裝 hongbao-studio Skill。
 https://github.com/taorobotics/hongbao-studio/tree/main/skills/hongbao-studio
+先讀 SKILL.md，依目前環境安裝完整目錄，保留既有的本機修改。
+安裝後在 Skill 目錄執行 python -X utf8 scripts/studio.py --list，列出三款範本名稱。
+驗證通過後給我一句試用提示詞。若無法完成，請說明原因。
 ```
 
 ## <img src="../.github/readme/section-2.svg" alt="02" width="66" align="absmiddle"> 本機預覽與維護

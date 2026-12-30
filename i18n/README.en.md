@@ -40,24 +40,70 @@
   <a href="https://shop.linoroute.com/"><img src="../.github/readme/en/linoroute-shop.svg" width="49%" alt="LinoRoute · AI Memberships · View plans"></a>
 </p>
 
-## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> One prompt to install all five Skills
+## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> Install a Skill
 
-Send the prompt below to your AI assistant to install all five Skills. For just one, select **Skills** under its card or go directly to the [Suijian installation prompt](https://quizwink.com/hongbao/?lang=en#skill).
+Choose a tool and copy its entire prompt into an AI assistant that supports Skills. Each prompt installs just one Skill.
 
-Edit and export offline. To generate new artwork online, use your own API key. Never send it to your assistant.
+### Textbook Shelf
 
 ```text
-Install the Skills from the five repositories below. They help me look up Chinese textbooks, find SVG icons, draw floor plans, make slides and design red packet covers.
-Check the current environment and read each SKILL.md to choose an installation method.
-Preserve existing local edits. Test each Skill and give me one example prompt for each.
-In the installed hongbao-studio directory, run python -X utf8 scripts/studio.py --list and report the three template names. No API key is needed.
-If any Skill cannot be installed or run, explain the specific reason.
-
+Install the textbook-shelf Skill for this AI assistant.
 https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
+Read SKILL.md first. Install the full directory using the method supported
+by this environment. Preserve existing local edits.
+Find “光的折射” in the first volume of the PEP grade 8 physics textbook.
+Give me the interactive lesson link and the verified PDF page number.
+Give me one prompt to try if the test passes. If anything fails, explain why.
+```
+
+### SVG Picker · Icon library
+
+```text
+Install the svg-picker Skill for this AI assistant.
 https://github.com/taorobotics/svg-picker/tree/main/skills/svg-picker
+Read SKILL.md first. Install the full directory using the method supported
+by this environment. Preserve existing local edits.
+Create a simple SVG circle and generate an offline preview page for it.
+Tell me where to find the file.
+Give me one prompt to try if the test passes. If anything fails, explain why.
+```
+
+### Lino CAD · Floor plans
+
+```text
+Install the lino-cad Skill for this AI assistant.
 https://github.com/taorobotics/lino-cad/tree/main/skills/lino-cad
+Read SKILL.md first. Install the full directory using the method supported
+by this environment. Preserve existing local edits.
+Draw a 12 m wide, 9 m deep home with three bedrooms and two bathrooms.
+Check the exported DXF and SVG files.
+Give me one prompt to try if the test passes. If anything fails, explain why.
+```
+
+### Lino Slides · Presentations
+
+```text
+Install the lino-slides Skill for this AI assistant.
 https://github.com/taorobotics/lino-slides/tree/main/skills/lino-slides
+Read SKILL.md first. Install the full directory using the method supported
+by this environment. Preserve existing local edits.
+Use the bundled examples/light.md to generate a PPTX and an interactive
+offline HTML presentation. Check that both have six slides.
+Give me one prompt to try if the test passes. If anything fails, explain why.
+```
+
+### Suijian · Red packet covers
+
+Suijian supports offline editing and export. Installation and testing need no API key. For online artwork generation, enter your own key in the editor. Never send it to your assistant.
+
+```text
+Install the hongbao-studio Skill for this AI assistant.
 https://github.com/taorobotics/hongbao-studio/tree/main/skills/hongbao-studio
+Read SKILL.md first. Install the full directory using the method supported
+by this environment. Preserve existing local edits.
+In the installed Skill directory, run python -X utf8 scripts/studio.py --list
+and report the names of the three templates.
+Give me one prompt to try if the test passes. If anything fails, explain why.
 ```
 
 ## <img src="../.github/readme/section-2.svg" alt="02" width="66" align="absmiddle"> Development

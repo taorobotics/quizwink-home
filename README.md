@@ -40,24 +40,60 @@
   <a href="https://shop.linoroute.com/"><img src=".github/readme/zh/linoroute-shop.svg" width="49%" alt="LinoRoute · AI 会员代充，查看会员套餐"></a>
 </p>
 
-## <img src=".github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 五个 Skills 的安装提示词
+## <img src=".github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 按项目安装 Skill
 
-把下方提示词发给 AI 助手，即可一起安装五个 Skills。只想安装一项时，点对应卡片下的 **Skills**，例如[岁笺安装指令](https://quizwink.com/hongbao/#skill)。
+选好工具，复制对应的整段提示词，发给支持安装 Skill 的 AI 助手。每段只安装一个 Skill。
 
-岁笺支持离线编辑和导出。联网生成画稿时可使用自己的 API Key，切勿将密钥发给助手。
+### 九年义务教育·书架
 
 ```text
-请从以下五个仓库安装 Skills，分别用于查课本、找 SVG 图标、画户型图、做演示文稿和设计红包封面。
-先识别当前运行环境，阅读各自的 SKILL.md，选择适合的安装方式，保留已有的本地修改。
-安装后逐一验证能否正常使用，并为每个 Skill 提供一句试用提示词。
-验证岁笺时，进入其安装目录运行 python -X utf8 scripts/studio.py --list，报告三款模板的名称。无需 API Key。
-如果有任何 Skill 无法安装或运行，请说明具体原因。
-
+请为当前 AI 助手安装 textbook-shelf Skill。
 https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
+先读 SKILL.md，按当前环境安装完整目录，保留已有的本地修改。
+安装后查找人教版八年级物理上册的「光的折射」，给出互动课链接和已核对的 PDF 页码。
+验证通过后给我一句试用提示词。若无法完成，请说明原因。
+```
+
+### SVG Picker · 图标库
+
+```text
+请为当前 AI 助手安装 svg-picker Skill。
 https://github.com/taorobotics/svg-picker/tree/main/skills/svg-picker
+先读 SKILL.md，按当前环境安装完整目录，保留已有的本地修改。
+安装后用一个简单的 SVG 圆形图标生成离线预览页，给我文件路径。
+验证通过后给我一句试用提示词。若无法完成，请说明原因。
+```
+
+### Lino CAD · 户型绘图
+
+```text
+请为当前 AI 助手安装 lino-cad Skill。
 https://github.com/taorobotics/lino-cad/tree/main/skills/lino-cad
+先读 SKILL.md，按当前环境安装完整目录，保留已有的本地修改。
+安装后画一套开间 12 米、进深 9 米的三室两卫户型，检查导出的 DXF 和 SVG。
+验证通过后给我一句试用提示词。若无法完成，请说明原因。
+```
+
+### Lino Slides · 演示文稿
+
+```text
+请为当前 AI 助手安装 lino-slides Skill。
 https://github.com/taorobotics/lino-slides/tree/main/skills/lino-slides
+先读 SKILL.md，按当前环境安装完整目录，保留已有的本地修改。
+安装后用自带的 examples/light.md 生成 PPTX 和离线互动网页，确认两者都是 6 页。
+验证通过后给我一句试用提示词。若无法完成，请说明原因。
+```
+
+### 岁笺 · 红包封面
+
+岁笺可以离线编辑和导出。安装和验证无需 API Key，联网生成画稿时请在编辑器中填写自己的密钥，切勿发给助手。
+
+```text
+请为当前 AI 助手安装 hongbao-studio Skill。
 https://github.com/taorobotics/hongbao-studio/tree/main/skills/hongbao-studio
+先读 SKILL.md，按当前环境安装完整目录，保留已有的本地修改。
+安装后在 Skill 目录运行 python -X utf8 scripts/studio.py --list，列出三款模板名。
+验证通过后给我一句试用提示词。若无法完成，请说明原因。
 ```
 
 ## <img src=".github/readme/section-2.svg" alt="02" width="66" align="absmiddle"> 本地预览与维护
