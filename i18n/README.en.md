@@ -24,11 +24,11 @@
 <p align="center">
   <a href="https://class.quizwink.com/?lang=en"><img src="../.github/readme/en/class.svg" width="32%" alt="Lino Class · Open the classroom whiteboard to demonstrate the Pythagorean theorem or select notes to generate practice questions with AI"></a>
   <a href="https://slides.quizwink.com/?lang=en"><img src="../.github/readme/en/slides.svg" width="32%" alt="Lino Slides · Turn outlines or Markdown into editable PowerPoint slides and interactive web presentations"></a>
-  <a href="https://quizwink.com/hongbao/?lang=en"><img src="../.github/readme/en/hongbao.svg" width="32%" alt="Suijian · Design red packet covers and greeting cards with your own artwork"></a>
+  <a href="https://hongbao.quizwink.com/?lang=en"><img src="../.github/readme/en/hongbao.svg" width="32%" alt="Suijian · Design red packet covers and greeting cards with your own artwork"></a>
   <br>
   <a href="https://github.com/taorobotics/lino-class"><img src="../.github/readme/en/class-source.svg" width="16%" alt="Lino Class · Source"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.en.md"><img src="../.github/readme/en/class-guide.svg" width="16%" alt="Lino Class · Teacher’s guide"></a>
   <a href="https://github.com/taorobotics/lino-slides"><img src="../.github/readme/en/slides-source.svg" width="16%" alt="Lino Slides · Source"></a><a href="https://slides.quizwink.com/?lang=en#skill"><img src="../.github/readme/slides-skills.svg" width="16%" alt="Lino Slides · Get Skill"></a>
-  <a href="https://github.com/taorobotics/hongbao-studio"><img src="../.github/readme/en/hongbao-source.svg" width="16%" alt="Suijian · Source"></a><a href="https://quizwink.com/hongbao/?lang=en#skill"><img src="../.github/readme/hongbao-skills.svg" width="16%" alt="Suijian · Get Skill"></a>
+  <a href="https://github.com/taorobotics/hongbao-studio"><img src="../.github/readme/en/hongbao-source.svg" width="16%" alt="Suijian · Source"></a><a href="https://hongbao.quizwink.com/?lang=en#skill"><img src="../.github/readme/hongbao-skills.svg" width="16%" alt="Suijian · Get Skill"></a>
 </p>
 
 <p align="center"><strong>Lino Class</strong> works in English, Japanese, Simplified Chinese and Traditional Chinese. Drag a vertex to explore the Pythagorean theorem. Review the questions, then present them or print a worksheet. <a href="https://github.com/taorobotics/lino-class/blob/main/docs/demo.en.gif">Watch the demo</a></p>

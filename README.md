@@ -24,11 +24,11 @@
 <p align="center">
   <a href="https://class.quizwink.com/?lang=zh"><img src=".github/readme/zh/class.svg" width="32%" alt="Lino Class · 打开课堂白板，拖动图形讲解勾股定理，框选板书让 AI 出题"></a>
   <a href="https://slides.quizwink.com/"><img src=".github/readme/zh/slides.svg" width="32%" alt="Lino Slides，把大纲或 Markdown 做成可编辑的 PPTX 和互动网页"></a>
-  <a href="https://quizwink.com/hongbao/"><img src=".github/readme/zh/hongbao.svg" width="32%" alt="岁笺 · 红包封面 · 用自己的画设计羊年红包封面和新春贺卡"></a>
+  <a href="https://hongbao.quizwink.com/"><img src=".github/readme/zh/hongbao.svg" width="32%" alt="岁笺 · 红包封面 · 用自己的画设计羊年红包封面和新春贺卡"></a>
   <br>
   <a href="https://github.com/taorobotics/lino-class"><img src=".github/readme/zh/class-source.svg" width="16%" alt="Lino Class · 源码"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.md"><img src=".github/readme/zh/class-guide.svg" width="16%" alt="Lino Class · 教师指南"></a>
   <a href="https://github.com/taorobotics/lino-slides"><img src=".github/readme/zh/slides-source.svg" width="16%" alt="Lino Slides · 源码"></a><a href="https://slides.quizwink.com/#skill"><img src=".github/readme/slides-skills.svg" width="16%" alt="Lino Slides · 安装 Skill"></a>
-  <a href="https://github.com/taorobotics/hongbao-studio"><img src=".github/readme/zh/hongbao-source.svg" width="16%" alt="岁笺 · 红包封面 · 源码"></a><a href="https://quizwink.com/hongbao/#skill"><img src=".github/readme/hongbao-skills.svg" width="16%" alt="岁笺 · 红包封面 · 安装 Skill"></a>
+  <a href="https://github.com/taorobotics/hongbao-studio"><img src=".github/readme/zh/hongbao-source.svg" width="16%" alt="岁笺 · 红包封面 · 源码"></a><a href="https://hongbao.quizwink.com/#skill"><img src=".github/readme/hongbao-skills.svg" width="16%" alt="岁笺 · 红包封面 · 安装 Skill"></a>
 </p>
 
 <p align="center"><strong>Lino Class</strong> 可用简体中文、繁体中文、英语或日语出题。拖动图形演示勾股定理，核对答案后即可授课，或打印学生练习单。 <a href="https://github.com/taorobotics/lino-class/blob/main/docs/demo.gif">看操作演示</a></p>

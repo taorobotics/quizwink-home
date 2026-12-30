@@ -1,18 +1,18 @@
 # 岁笺 · 羊年红包封面
 
-[在线制作](https://quizwink.com/hongbao/)　·　[安装 Skill](https://quizwink.com/hongbao/#skill)　·　[GitHub 源码](https://github.com/taorobotics/hongbao-studio)　·　[Quizwink 开源工具箱](https://quizwink.com/)
+[在线制作](https://hongbao.quizwink.com/)　·　[安装 Skill](https://hongbao.quizwink.com/#skill)　·　[GitHub 源码](https://github.com/taorobotics/hongbao-studio)　·　[Quizwink 开源工具箱](https://quizwink.com/)
 
 三款羊年画稿分别采用朱漆描金、青绿山水和羊毛针毡风格。可用自己的 JPG、PNG 或 WebP 替换画稿，调整留白和取景，预览拆红包、聊天气泡、纯图和贺卡。导出的封面不含模拟控件，贺卡保留祝福语。
 
-网页支持[简体中文](https://quizwink.com/hongbao/)、[繁體中文](https://quizwink.com/hongbao/?lang=zh-Hant)、[English](https://quizwink.com/hongbao/?lang=en) 和[日本語](https://quizwink.com/hongbao/?lang=ja)。离线使用时，下载并解压[完整源码包](hongbao-studio.zip)，双击其中的 `index.html`。
+网页支持[简体中文](https://hongbao.quizwink.com/)、[繁體中文](https://hongbao.quizwink.com/?lang=zh-Hant)、[English](https://hongbao.quizwink.com/?lang=en) 和[日本語](https://hongbao.quizwink.com/?lang=ja)。离线使用时，下载并解压[完整源码包](hongbao-studio.zip)，双击其中的 `index.html`。
 
-在[动态封面](https://quizwink.com/hongbao/#motion)中，点画面可播放或暂停金光绕角、仙鹤过月和梅花轻落。三款原版 MP4 都是 960 × 1280、24 帧/秒、3 秒静音视频，不套用自选原图和祝福。GIF 仅供预览。完整源码包附有用自选画稿重绘动效的脚本，上传前请核对[微信制作规范](https://cover.weixin.qq.com/cgi-bin/mmcover-bin/readtemplate?t=page/index.html#/doc?page=design)。
+在[动态封面](https://hongbao.quizwink.com/#motion)中，点画面可播放或暂停金光绕角、仙鹤过月和梅花轻落。三款原版 MP4 都是 960 × 1280、24 帧/秒、3 秒静音视频，不套用自选原图和祝福。GIF 仅供预览。完整源码包附有用自选画稿重绘动效的脚本，上传前请核对[微信制作规范](https://cover.weixin.qq.com/cgi-bin/mmcover-bin/readtemplate?t=page/index.html#/doc?page=design)。
 
 <a name="skill"></a>
 
 ## 安装 Skill
 
-在[岁笺的 Skill 面板](https://quizwink.com/hongbao/#skill)复制安装指令，或直接将下方提示词发给支持 Agent Skills 的助手。手动安装时，可下载[独立 Skill 压缩包](hongbao-studio-skill.zip)，解压后安装整个 `hongbao-studio` 目录。运行脚本需要 Python 3.10 或更高版本。
+在[岁笺的 Skill 面板](https://hongbao.quizwink.com/#skill)复制安装指令，或直接将下方提示词发给支持 Agent Skills 的助手。手动安装时，可下载[独立 Skill 压缩包](hongbao-studio-skill.zip)，解压后安装整个 `hongbao-studio` 目录。运行脚本需要 Python 3.10 或更高版本。
 
 ```text
 请从以下仓库安装岁笺 Skill，先阅读 SKILL.md。

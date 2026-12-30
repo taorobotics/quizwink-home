@@ -5,7 +5,9 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from playwright.sync_api import sync_playwright
 
-URL = (Path(__file__).resolve().parents[1] / "site" / "index.html").as_uri()
+SITE = Path(__file__).resolve().parents[1] / "site"
+URL = (SITE / "index.html").as_uri()
+PORTAL_HOSTS = ("quizwink.com", "www.quizwink.com")
 LOCALES = ("zh-CN", "zh-Hant", "en", "ja")
 PROJECTS = {
     "edu": ("edu", "AI_Education"),
@@ -83,7 +85,7 @@ def check_motion(browser, mobile, errors, url):
     page.close()
 
 
-def check_links(page, locale):
+def check_links(page, locale, scripts):
     cards = page.locator(".projects > article")
     assert cards.count() == page.locator(".launch").count() == page.locator(".code").count() == len(PROJECTS)
     for i, (name, (site, repo)) in enumerate(PROJECTS.items()):
@@ -92,7 +94,10 @@ def check_links(page, locale):
         launch = card.locator(f'.launch[data-site="{site}"]')
         expected = f"https://{site}.quizwink.com/"
         if site == "hongbao":
-            expected = "hongbao/index.html" + ("" if locale == "zh-CN" else "?lang=" + locale)
+            if scripts and urlsplit(page.url).hostname not in PORTAL_HOSTS:
+                expected = "hongbao/index.html"
+            if locale != "zh-CN":
+                expected += "?lang=" + locale
             assert "AI" in card.locator(".details p").inner_text()
             assert card.locator(".scene .hb-lamb").is_visible()
             assert card.locator("h2").inner_text() == {
@@ -124,7 +129,7 @@ def check_links(page, locale):
     assert page.locator(".offer").evaluate_all("items => items.map(a => a.href)") == SPONSORS
 
 
-def check_layout(page, width, locale):
+def check_layout(page, width, locale, scripts):
     assert page.evaluate("document.documentElement.scrollWidth") == width, (locale, width)
     assert page.locator(".details, .actions, .pitch").evaluate_all(
         "items => items.every(el => el.scrollWidth <= el.clientWidth + 1)"
@@ -146,7 +151,7 @@ def check_layout(page, width, locale):
             assert abs(box["left"] + end["right"] - width) < 2, (locale, width, i)
     if width in (390, 768, 1440):
         # Trial clicks check actual pointer hit targets, including the stretched launch overlay.
-        check_links(page, locale)
+        check_links(page, locale, scripts)
         for link in page.locator(".launch, .code, .offer").all():
             link.click(trial=True, timeout=3000)
 
@@ -176,7 +181,7 @@ def check_languages(browser, errors, url, scripts):
             assert trigger.evaluate("el => document.activeElement === el")
         assert page.locator("header button, .motion-switch").count() == 0
         assert page.evaluate(NO_MOTION)
-        check_links(page, locale)
+        check_links(page, locale, scripts)
         descriptions.add(page.locator("article.classroom .details p").inner_text().strip())
         if not scripts and requested != "zh-CN":
             continue
@@ -190,9 +195,45 @@ def check_languages(browser, errors, url, scripts):
             else:
                 trigger.click()
             assert not page.locator(".language nav").is_visible()
-            check_layout(page, width, locale)
+            check_layout(page, width, locale, scripts)
     assert len(descriptions) == (4 if scripts else 1), descriptions
     page.close()
+
+
+def check_hongbao_hosts(browser, errors):
+    """Serve the local homepage under simulated hosts. No external requests or link clicks."""
+    assert (SITE / "hongbao/index.html").is_file()
+
+    def local_only(route):
+        target = urlsplit(route.request.url)
+        if target.hostname not in (*PORTAL_HOSTS, "preview.invalid"):
+            errors.append(f"Unexpected external request: {target.hostname}")
+            return route.abort()
+        path = target.path.removeprefix("/preview/").lstrip("/") or "index.html"
+        file = SITE / path
+        if file.resolve().is_relative_to(SITE) and file.is_file():
+            return route.fulfill(path=file)
+        return route.abort()
+
+    for scripts in (True, False):
+        page = browser.new_page(java_script_enabled=scripts, reduced_motion="reduce", service_workers="block")
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        page.route("**/*", local_only)
+        for host in (*PORTAL_HOSTS, "preview.invalid"):
+            preview = host == "preview.invalid"
+            base = f"https://{host}/" + ("preview/" if preview else "")
+            for locale in LOCALES:
+                query = "" if locale == "zh-CN" else "?lang=" + locale
+                page.goto(base + query)
+                expected = "hongbao/index.html" if preview and scripts else "https://hongbao.quizwink.com/"
+                if scripts:
+                    expected += query
+                for width in (390, 1440):
+                    page.set_viewport_size({"width": width, "height": 860})
+                    link = page.locator(".hongbao .launch")
+                    assert link.is_visible()
+                    assert link.get_attribute("href") == expected, (host, scripts, locale, width)
+        page.close()
 
 
 def validate(browser, url=URL):
@@ -200,6 +241,7 @@ def validate(browser, url=URL):
     query = [(k, v) for k, v in parse_qsl(parts.query) if k != "lang"]
     url = urlunsplit(parts._replace(query=urlencode(query), fragment=""))
     errors = []
+    check_hongbao_hosts(browser, errors)
     for scripts in (True, False):
         check_languages(browser, errors, url, scripts)
     for mobile in (False, True):

@@ -134,14 +134,14 @@
   reduced.addEventListener('change', syncMotion);
   document.addEventListener('visibilitychange', syncMotion);
 
+  const onDomain = ['quizwink.com', 'www.quizwink.com'].includes(location.hostname);
   for (const link of document.querySelectorAll('[data-site]')) {
     const key = link.dataset.site;
-    if (key === 'hongbao') {
-      // This editor ships beside the homepage, including in offline copies.
-      if (locale !== 'zh-CN') link.setAttribute('href', link.getAttribute('href') + '?lang=' + locale);
+    if (key === 'hongbao' && !onDomain) {
+      // Keep the bundled editor reachable in local copies and previews under a subpath.
+      link.setAttribute('href', 'hongbao/index.html' + (locale === 'zh-CN' ? '' : '?lang=' + locale));
       continue;
     }
-    const onDomain = ['quizwink.com', 'www.quizwink.com'].includes(location.hostname);
     const dest = new URL(onDomain ? 'https://' + key + '.quizwink.com/' : link.href);
     if (key === 'class') {
       dest.searchParams.set('lang', locale === 'zh-CN' ? 'zh' : locale);

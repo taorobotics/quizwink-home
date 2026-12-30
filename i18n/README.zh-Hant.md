@@ -24,11 +24,11 @@
 <p align="center">
   <a href="https://class.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/class.svg" width="32%" alt="Lino Class · 開啟課堂白板，拖曳圖形講解畢氏定理，框選板書讓 AI 出題"></a>
   <a href="https://slides.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/slides.svg" width="32%" alt="Lino Slides，將大綱或 Markdown 製成可編輯的 PPTX 和互動網頁"></a>
-  <a href="https://quizwink.com/hongbao/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/hongbao.svg" width="32%" alt="歲箋 · 紅包封面 · 用自己的畫設計羊年紅包封面和新春賀卡"></a>
+  <a href="https://hongbao.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/hongbao.svg" width="32%" alt="歲箋 · 紅包封面 · 用自己的畫設計羊年紅包封面和新春賀卡"></a>
   <br>
   <a href="https://github.com/taorobotics/lino-class"><img src="../.github/readme/zh-Hant/class-source.svg" width="16%" alt="Lino Class · 原始碼"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.zh-Hant.md"><img src="../.github/readme/zh-Hant/class-guide.svg" width="16%" alt="Lino Class · 教師指南"></a>
   <a href="https://github.com/taorobotics/lino-slides"><img src="../.github/readme/zh-Hant/slides-source.svg" width="16%" alt="Lino Slides · 原始碼"></a><a href="https://slides.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/slides-skills.svg" width="16%" alt="Lino Slides · 安裝 Skill"></a>
-  <a href="https://github.com/taorobotics/hongbao-studio"><img src="../.github/readme/zh-Hant/hongbao-source.svg" width="16%" alt="歲箋 · 紅包封面 · 原始碼"></a><a href="https://quizwink.com/hongbao/?lang=zh-Hant#skill"><img src="../.github/readme/hongbao-skills.svg" width="16%" alt="歲箋 · 紅包封面 · 安裝 Skill"></a>
+  <a href="https://github.com/taorobotics/hongbao-studio"><img src="../.github/readme/zh-Hant/hongbao-source.svg" width="16%" alt="歲箋 · 紅包封面 · 原始碼"></a><a href="https://hongbao.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/hongbao-skills.svg" width="16%" alt="歲箋 · 紅包封面 · 安裝 Skill"></a>
 </p>
 
 <p align="center"><strong>Lino Class</strong> 可用繁體中文、簡體中文、英文或日文出題。拖曳圖形示範畢氏定理，核對答案後即可授課，或列印學生練習單。 <a href="https://github.com/taorobotics/lino-class/blob/main/docs/demo.zh-Hant.gif">看操作示範</a></p>

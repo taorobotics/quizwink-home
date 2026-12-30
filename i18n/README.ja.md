@@ -24,11 +24,11 @@
 <p align="center">
   <a href="https://class.quizwink.com/?lang=ja"><img src="../.github/readme/ja/class.svg" width="32%" alt="Lino Class · 授業用ホワイトボードを開く。図形を動かして三平方の定理を説明したり、板書を選んで AI で問題を作成したりできます。"></a>
   <a href="https://slides.quizwink.com/?lang=ja"><img src="../.github/readme/ja/slides.svg" width="32%" alt="Lino Slides。構成案や Markdown から、編集できる PPTX とウェブ資料を作成。"></a>
-  <a href="https://quizwink.com/hongbao/?lang=ja"><img src="../.github/readme/ja/hongbao.svg" width="32%" alt="歳箋・紅包カバー · 自分の絵で紅包カバーや年賀状を作成"></a>
+  <a href="https://hongbao.quizwink.com/?lang=ja"><img src="../.github/readme/ja/hongbao.svg" width="32%" alt="歳箋・紅包カバー · 自分の絵で紅包カバーや年賀状を作成"></a>
   <br>
   <a href="https://github.com/taorobotics/lino-class"><img src="../.github/readme/ja/class-source.svg" width="16%" alt="Lino Class · ソース"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.ja.md"><img src="../.github/readme/ja/class-guide.svg" width="16%" alt="Lino Class · 教師向けガイド"></a>
   <a href="https://github.com/taorobotics/lino-slides"><img src="../.github/readme/ja/slides-source.svg" width="16%" alt="Lino Slides · ソース"></a><a href="https://slides.quizwink.com/?lang=ja#skill"><img src="../.github/readme/slides-skills.svg" width="16%" alt="Lino Slides · スキル"></a>
-  <a href="https://github.com/taorobotics/hongbao-studio"><img src="../.github/readme/ja/hongbao-source.svg" width="16%" alt="歳箋・紅包カバー · ソース"></a><a href="https://quizwink.com/hongbao/?lang=ja#skill"><img src="../.github/readme/hongbao-skills.svg" width="16%" alt="歳箋・紅包カバー · スキル"></a>
+  <a href="https://github.com/taorobotics/hongbao-studio"><img src="../.github/readme/ja/hongbao-source.svg" width="16%" alt="歳箋・紅包カバー · ソース"></a><a href="https://hongbao.quizwink.com/?lang=ja#skill"><img src="../.github/readme/hongbao-skills.svg" width="16%" alt="歳箋・紅包カバー · スキル"></a>
 </p>
 
 <p align="center"><strong>Lino Class</strong> は日本語、英語、中国語（簡体字・繁体字）で出題できます。図形を動かして三平方の定理を説明し、解答を確認したら、授業で投影したりプリントにしたりできます。 <a href="https://github.com/taorobotics/lino-class/blob/main/docs/demo.ja.gif">操作デモを見る</a></p>
