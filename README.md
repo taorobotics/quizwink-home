@@ -26,15 +26,15 @@
   <a href="https://shop.linoroute.com/"><img src=".github/readme/zh/linoroute-shop.svg" width="49%" alt="LinoRoute · AI 会员代充，查看会员套餐"></a>
 </p>
 
-## <img src=".github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 安装三个 Skills
+## <img src=".github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 三个 Skills 的安装提示词
 
-复制整段提示词，发给支持 Skills 的 AI 助手。只想安装一个时，点击对应项目下方的 **Skills**。
+把整段提示词发给 AI 助手，请它一次安装三个 Skills。点击任一项目卡片下方的 **Skills**，可查看该项目的安装提示词和使用示例。
 
 ```text
-请在当前 AI 助手中安装以下三个 Skills，分别用于查课本、找 SVG 图标和画户型图。
-先阅读各自的 SKILL.md，按当前平台的方式安装，保留已有的本地修改。
-安装后检查每个 Skill 是否可用，各给我一句可以直接试用的提示词。
-如果当前平台无法安装，请告诉我具体原因和手动安装方法。
+请帮我安装以下三个 Skills，分别用于查课本、找 SVG 图标和画户型图。
+先识别当前运行环境，阅读各自的 SKILL.md，选择适合的安装方式，保留已有的本地修改。
+安装后逐一验证能否正常使用，并为每个 Skill 提供一句试用提示词。
+如果有任何 Skill 无法安装或运行，请说明具体原因。
 
 https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
 https://github.com/taorobotics/svg-picker/tree/main/skills/svg-picker

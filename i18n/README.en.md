@@ -26,16 +26,15 @@
   <a href="https://shop.linoroute.com/"><img src="../.github/readme/en/linoroute-shop.svg" width="49%" alt="LinoRoute · AI Memberships · View plans"></a>
 </p>
 
-## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> Install Skills
+## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> One prompt to install all three Skills
 
-Copy this prompt into an AI assistant that supports Skills. To install just one, select **Skills** under its project card.
+Send the full prompt to your AI assistant to install all three Skills at once. Select **Skills** under any project card for its installation prompt and usage examples.
 
 ```text
-Install these three Skills in my current AI assistant to look up Chinese textbooks,
-find SVG icons and draw floor plans. Read each SKILL.md first.
-Use the installation method for this platform and preserve existing local edits.
-Check that each Skill works and give me one example prompt per Skill.
-If you cannot install a Skill here, explain why and give me manual steps.
+Install the three Skills below to look up Chinese textbooks, find SVG icons and draw floor plans.
+Check the current environment and read each SKILL.md to choose an installation method.
+Preserve existing local edits. Test each Skill and give me one example prompt for each.
+If any Skill cannot be installed or run, explain the specific reason.
 
 https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
 https://github.com/taorobotics/svg-picker/tree/main/skills/svg-picker

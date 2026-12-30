@@ -26,16 +26,15 @@
   <a href="https://shop.linoroute.com/"><img src="../.github/readme/ja/linoroute-shop.svg" width="49%" alt="LinoRoute · AI サブスク代行のプラン"></a>
 </p>
 
-## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> スキルの導入
+## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 3 つのスキルをまとめて導入するプロンプト
 
-下のプロンプトをコピーして、スキルに対応した AI アシスタントに送ります。個別に導入する場合は、各カードの下の **Skills** を選んでください。
+以下のプロンプトを全文コピーして AI アシスタントに送ってください。各プロジェクトのカード下にある **Skills** を選ぶと、個別の導入プロンプトと使用例を確認できます。
 
 ```text
-この AI アシスタントに、教科書の検索、SVG アイコンの検索、間取りの作成に使う
-次の 3 つのスキルをインストールしてください。各 SKILL.md を読み、
-ローカルの変更を残したまま、この環境に合った手順でインストールしてください。
-動作を確認し、すぐに試せるプロンプトを 1 つずつ教えてください。
-インストールできない場合は、理由と手動での導入手順を教えてください。
+教科書の検索、SVG アイコンの検索、間取りの作成に使う次の 3 つのスキルをインストールしてください。
+現在の実行環境を確認し、各 SKILL.md を読んで適切な導入方法を選び、ローカルの変更は残してください。
+導入後は各スキルの動作を確認し、すぐに試せるプロンプトを 1 つずつ教えてください。
+インストールや実行ができないスキルがあれば、具体的な理由を教えてください。
 
 https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
 https://github.com/taorobotics/svg-picker/tree/main/skills/svg-picker
