@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="18" viewBox="0 0 94 18">
+ <defs><linearGradient id="fade"><stop stop-color="#519cf5" stop-opacity="0"/><stop offset="1" stop-color="#519cf5" stop-opacity=".85"/></linearGradient></defs>
+ <g transform="translate(94) scale(-1 1)">
+  <rect y="8" width="67" height="2" rx="1" fill="url(#fade)"/>
+  <circle cx="73" cy="9" r="2.1" fill="#62adff"/>
+  <path d="M85 0Q86 8 94 9 86 10 85 18 84 10 76 9 84 8 85 0" fill="#ffb522"/>
+ </g>
+</svg>

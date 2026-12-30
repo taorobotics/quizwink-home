@@ -14,27 +14,21 @@
   <a href="https://svg.quizwink.com/?lang=en"><img src="../.github/readme/en/picker.svg" width="32%" alt="SVG Picker · Find logos and interface icons, copy SVG code or download a collection"></a>
   <a href="https://cad.quizwink.com/?lang=en"><img src="../.github/readme/en/cad.svg" width="32%" alt="Lino CAD · Describe a floor plan in Chinese, preview it in 3D and export an editable DXF drawing"></a>
   <br>
-  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/en/source.svg" width="16%" alt="Textbook Shelf · Source"></a><a href="https://edu.quizwink.com/?lang=en#skill"><img src="../.github/readme/install.svg" width="16%" alt="Textbook Shelf · Get Skill"></a>
-  <a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/en/source.svg" width="16%" alt="SVG Picker · Source"></a><a href="https://svg.quizwink.com/?lang=en#skill"><img src="../.github/readme/install.svg" width="16%" alt="SVG Picker · Get Skill"></a>
-  <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/en/source.svg" width="16%" alt="Lino CAD · Source"></a><a href="https://cad.quizwink.com/?lang=en#skill"><img src="../.github/readme/install.svg" width="16%" alt="Lino CAD · Get Skill"></a>
+  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/en/books-source.svg" width="16%" alt="Textbook Shelf · Source"></a><a href="https://edu.quizwink.com/?lang=en#skill"><img src="../.github/readme/books-skills.svg" width="16%" alt="Textbook Shelf · Get Skill"></a>
+  <a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/en/picker-source.svg" width="16%" alt="SVG Picker · Source"></a><a href="https://svg.quizwink.com/?lang=en#skill"><img src="../.github/readme/picker-skills.svg" width="16%" alt="SVG Picker · Get Skill"></a>
+  <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/en/cad-source.svg" width="16%" alt="Lino CAD · Source"></a><a href="https://cad.quizwink.com/?lang=en#skill"><img src="../.github/readme/cad-skills.svg" width="16%" alt="Lino CAD · Get Skill"></a>
 </p>
 
-<h3 align="center">Sponsors</h3>
+<h3 align="center"><img src="../.github/readme/rule-left.svg" width="58" alt="">&ensp;Sponsors&ensp;<img src="../.github/readme/rule-right.svg" width="58" alt=""></h3>
 
 <p align="center">
-  <a href="https://linoroute.com/"><img src="../.github/readme/linoroute-gateway.svg" width="49%" alt="LinoRoute · AI API Gateway"></a>
-  <a href="https://shop.linoroute.com/"><img src="../.github/readme/linoroute-membership.svg" width="49%" alt="LinoRoute · AI Memberships"></a>
+  <a href="https://linoroute.com/"><img src="../.github/readme/en/linoroute-api.svg" width="49%" alt="LinoRoute · AI API Gateway · Explore the API"></a>
+  <a href="https://shop.linoroute.com/"><img src="../.github/readme/en/linoroute-shop.svg" width="49%" alt="LinoRoute · AI Memberships · View plans"></a>
 </p>
 
-<p align="center">
-  <a href="https://linoroute.com/"><strong>AI API Gateway</strong></a>　·　
-  <a href="https://shop.linoroute.com/"><strong>AI Memberships</strong></a>
-</p>
+## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> Install Skills
 
----
-
-<details>
-<summary><strong>One prompt for all three Skills</strong></summary>
+Copy this prompt into an AI assistant that supports Skills. To install just one, select **Skills** under its project card.
 
 ```text
 Install these three Skills in my current AI assistant to look up Chinese textbooks,
@@ -48,32 +42,35 @@ https://github.com/taorobotics/svg-picker/tree/main/skills/svg-picker
 https://github.com/taorobotics/lino-cad/tree/main/skills/lino-cad
 ```
 
-</details>
+## <img src="../.github/readme/section-2.svg" alt="02" width="66" align="absmiddle"> Development
 
-<details>
-<summary><strong>Local preview and illustrations</strong></summary>
-
-Open [site/index.html](../site/index.html) directly or run the following from the repository root and visit the [local preview](http://127.0.0.1:8080/).
+**Preview the site** Open [site/index.html](../site/index.html) directly or run this command from the repository root and visit the [local preview](http://127.0.0.1:8080/).
 
 ```sh
 python -m http.server 8080 --bind 127.0.0.1 --directory site
 ```
 
-The homepage uses HTML, CSS, JavaScript and SVG. Animations start automatically and respect the system’s reduced motion preference. All three tools and their repositories remain accessible with JavaScript disabled. GitHub Actions publishes only `site/` on pushes to `main`.
-
-Edit the illustration layers in [index.html](../site/index.html) and the animations in [motion.css](../site/motion.css). After changing Chinese or Japanese copy, place `NotoSansSC.ttf`, `NotoSansTC.ttf` and `NotoSansJP.ttf` in the same folder and rebuild the subsets with Python 3.10 or later. For README artwork alone, install the dependencies and run just the last command.
+**Update the artwork** Edit the homepage illustration layers in [index.html](../site/index.html) and the animations in [motion.css](../site/motion.css). Run these commands with Python 3.10 or later to rebuild the README artwork in all four languages.
 
 ```sh
 python -m pip install "fonttools[woff]"
+python tools/readme_art.py
+```
+
+**Update the fonts** After editing Chinese or Japanese text, put `NotoSansSC.ttf`, `NotoSansTC.ttf` and `NotoSansJP.ttf` in one directory. Replace `/path/to/fonts` with that path to rebuild the font subsets and artwork.
+
+```sh
 python tools/subset_fonts.py /path/to/fonts
 python tools/readme_art.py
 ```
 
-</details>
+> On pushes to `main`, [GitHub Actions](../.github/workflows/pages.yml) publishes only `site/`. Animations start automatically and respect the system’s reduced motion setting. Links to the tools and their repositories work with JavaScript disabled.
 
-<details>
-<summary><strong>License and credits</strong></summary>
+## <img src="../.github/readme/section-3.svg" alt="03" width="66" align="absmiddle"> Licensing
 
-Original code and illustrations use the [MIT license](../LICENSE). [Manrope](../site/fonts/OFL-Manrope.txt) and [Noto Sans SC, TC and JP](../site/fonts/OFL-NotoSansSC.txt) use SIL OFL 1.1. The GitHub icon comes from [TheSVG](https://thesvg.org/icon/github) via SVG Picker. LinoRoute artwork comes from [SVG Picker](https://github.com/taorobotics/svg-picker). Trademarks belong to their respective owners.
-
-</details>
+| Asset | License or source |
+| :--- | :--- |
+| Original code and illustrations | [MIT license](../LICENSE) |
+| Typefaces | [Manrope](../site/fonts/OFL-Manrope.txt) and [Noto Sans SC, TC and JP](../site/fonts/OFL-NotoSansSC.txt) use SIL OFL 1.1. |
+| GitHub icon | [TheSVG](https://thesvg.org/icon/github) via SVG Picker. |
+| LinoRoute artwork | Brand assets from [SVG Picker](https://github.com/taorobotics/svg-picker). Trademarks belong to their respective owners. |

@@ -4,6 +4,7 @@ Run with Python 3.10+, fonttools and brotli. No network or system fonts needed.
 """
 from functools import lru_cache
 from pathlib import Path
+import re
 import xml.etree.ElementTree as XML
 
 from fontTools.pens.svgPathPen import SVGPathPen
@@ -13,6 +14,30 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'site'
 DEST = ROOT / '.github/readme'
 LANGS = {'zh': 'sc', 'zh-Hant': 'tc', 'en': 'en', 'ja': 'jp'}
+# Surface, rule and ink for the controls under the three project cards.
+ACCENTS = {
+    'books': ('#ebf4ff', '#b9d7ff', '#1357b6'),
+    'picker': ('#fff7df', '#f5d991', '#805000'),
+    'cad': ('#e2f9f5', '#99dfd4', '#006b62'),
+}
+SPONSORS = {
+    'zh': {
+        'api': ('AI API 中转站', '用一个接口调用 GPT、', 'Claude、Gemini 等模型。', '查看接入方式'),
+        'shop': ('AI 会员代充', '开通或续费 ChatGPT、', 'Claude、Gemini 会员。', '查看会员套餐'),
+    },
+    'zh-Hant': {
+        'api': ('AI API 中轉站', '透過單一介面呼叫 GPT、', 'Claude、Gemini 等模型。', '查看串接方式'),
+        'shop': ('AI 會員代儲', '開通或續訂 ChatGPT、', 'Claude、Gemini 會員。', '查看會員方案'),
+    },
+    'en': {
+        'api': ('AI API Gateway', 'Use GPT, Claude and Gemini', 'through a single API.', 'Explore the API'),
+        'shop': ('AI Memberships', 'Start or renew a ChatGPT,', 'Claude or Gemini plan.', 'View plans'),
+    },
+    'ja': {
+        'api': ('AI API ゲートウェイ', 'ひとつの API から GPT、', 'Claude、Gemini を利用。', '接続方法を見る'),
+        'shop': ('AI サブスク代行', 'ChatGPT、Claude、Gemini の', '新規契約や更新をサポート。', 'プランを見る'),
+    },
+}
 # The type lives in the repository as variable WOFF2 subsets. Keep the same
 # lettering in the illustrations on platforms without a local CJK font.
 LABELS = {
@@ -146,28 +171,132 @@ def card(key, lang, title, line1, line2, action):
 '''
 
 
-def action_link(lang, skill=False):
-    # Fixed-height targets below each card stay tappable when the README narrows.
-    text = 'Skill' if skill else {'zh': '源码', 'zh-Hant': '原始碼', 'en': 'Source', 'ja': 'ソース'}[lang]
-    name = 'skill' if skill else 'code'
-    icon = (DEST / f'{name}.svg').read_text('utf-8').split('>', 1)[1].split('</svg>')[0].strip()
-    label = lettering(text, lang, 12, 6, 14, 670, 'currentColor', 54, center=True)
-    symbol_x = -30 if skill or lang == 'zh' else -36
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="40" role="img">
+def action_link(key, lang, *, skill=False):
+    # Each half of a segmented control is a real, independent GitHub link.
+    # Leave the inner edges square and use a fixed height even on phones.
+    paper, line, ink = ACCENTS[key]
+    text = 'Skills' if skill else {'zh': '源码', 'zh-Hant': '原始碼', 'en': 'Source', 'ja': 'ソース'}[lang]
+    label = lettering(text, lang, 12, 5.4, 14, 730, ink, 52, center=True)
+    if skill:
+        icon = '<path d="M0-8Q1-1 8 0Q1 1 0 8Q-1 1-8 0Q-1-1 0-8M7-10Q7-7 10-7Q7-7 7-4Q7-7 4-7Q7-7 7-10"/>'
+    else:
+        mark = art('github').replace('fill="#1b1f23"', 'fill="currentColor"')
+        icon = f'<g transform="translate(-8.5 -8.5) scale(.0166)">{mark}</g>'
+    symbol_x = -24 if not skill and lang == 'zh' else -28
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="44" role="img">
 <title>{text}</title>
 <style>
- svg{{color:#246fc2}}
- @media(prefers-color-scheme:dark){{svg{{color:#69b6ff}}}}
- @media(min-width:100px){{.group{{transform:translateX({'-15' if skill else '15'}%)}}}}
  @media(max-width:86px){{.symbol{{display:none}}.label{{transform:translate(-12px,0)}}}}
- @media(max-width:56px){{.label{{transform:translate(-9px,0) scale(.78)}}}}
+ @media(max-width:56px){{.label{{transform:scale(.88) translate(-12px,0)}}}}
+ @media(max-width:46px){{.label{{transform:scale({'.68' if lang == 'en' and not skill else '.8'}) translate(-12px,0)}}}}
 </style>
-<svg x="50%" y="50%" overflow="visible">
- <g class="group">
-  <g class="symbol" transform="translate({symbol_x} -8) scale(.71)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{icon}</g>
+<svg x="{'0' if skill else '3.25%'}" width="96.75%" height="44" overflow="hidden">
+ <rect x="{'-40%' if skill else '.5'}" y="1" width="{'139.5%' if skill else '140%'}" height="40"
+       rx="12" fill="{paper}" stroke="{line}"/>
+ {f'<path d="M.5 12v18" stroke="{line}" stroke-linecap="round"/>' if skill else ''}
+ <svg x="50%" y="21" overflow="visible">
+  <g class="symbol" transform="translate({symbol_x} 0)" color="{ink}" fill="{ink}">{icon}</g>
   <g class="label">{label}</g>
- </g>
+ </svg>
 </svg>
+</svg>
+'''
+
+
+@lru_cache(None)
+def sponsor_art(key):
+    # Use the same logo and illustration layers as the corresponding homepage offer.
+    html = (SITE / 'index.html').read_text('utf-8')
+    offer = html.split(f'<a class="offer {key}"', 1)[1].split('</a>', 1)[0]
+    logo, illustration = re.findall(r'<svg\b[^>]*>(.*?)</svg>', offer, re.S)
+    return logo.strip(), illustration.strip()
+
+
+def sponsor(lang, key, title, first, second, action):
+    logo, drawing = sponsor_art(key)
+    if key == 'api':
+        paper, glow, line = '#ecf4ff', '#96c6ff', '#a3c9ff'
+        ink, muted, button, caption = '#102956', '#324e78', '#1859df', '#fff'
+    else:
+        paper, glow, line = '#19191d', '#634b20', '#6a5530'
+        ink, muted, button, caption = '#fffdfa', '#efe5d5', '#ffdb73', '#2f2106'
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="528" height="246" viewBox="-4 0 528 246" fill="none" role="img">
+<title>LinoRoute · {title}</title>
+<desc>{first} {second}</desc>
+<style>
+ .compact{{display:none}}
+ @media(max-width:295px){{.full{{display:none}}.compact{{display:inline}}}}
+ @media(prefers-reduced-motion:no-preference){{
+   .product{{animation:drift 6s ease-in-out infinite}}
+   @keyframes drift{{50%{{transform:translateY(-5px)}}}}
+ }}
+</style>
+<defs>
+ <radialGradient id="light" cx=".89" cy=".62" r=".5" gradientTransform="translate(0 -.465) scale(1 1.75)">
+  <stop stop-color="{glow}"/><stop offset="1" stop-color="{paper}"/>
+ </radialGradient>
+ <clipPath id="frame"><rect x="1" y="1" width="518" height="244" rx="22"/></clipPath>
+ <g id="brand">
+  <g transform="scale(.74)">{logo}</g>
+  {lettering('LinoRoute', lang, 37, 22, 22, 800, ink, 148, -.04)}
+ </g>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="520" height="246" fill="url(#light)"/>
+ <g transform="translate(76 24) scale(1.005)">{drawing}</g>
+ <g class="full">
+  <use href="#brand" transform="translate(26 23)"/>
+  {lettering(title, lang, 25, 96, 32, 825, ink, 261, -.028)}
+  {lettering(first, lang, 27, 131, 18, 540, muted, 255, -.012)}
+  {lettering(second, lang, 27, 157, 18, 540, muted, 255, -.012)}
+  <rect x="26" y="180" width="155" height="43" rx="12" fill="{button}"/>
+  {lettering(action, lang, 103.5, 208, 17.5, 750, caption, 135, center=True)}
+ </g>
+ <g class="compact">
+  <use href="#brand" transform="translate(25 24) scale(1.42)"/>
+  {lettering(title, lang, 23, 128, 39, 850, ink, 274, -.035)}
+  <rect x="24" y="161" width="218" height="62" rx="17" fill="{button}"/>
+  {lettering(action, lang, 133, 201, 26, 740, caption, 197, center=True)}
+ </g>
+</g>
+<rect x="1" y="1" width="518" height="244" rx="22" stroke="{line}" stroke-width="1.4"/>
+</svg>
+'''
+
+
+def section(index, key):
+    # Pair a native Markdown heading with a small, language-neutral illustration.
+    drawings = (
+        '''<path d="M11 44 35 29a6 6 0 0 1 6 0l24 15q4 3 0 6L41 64q-3 2-6 0L11 50q-4-3 0-6" fill="#1257c9"/>
+        <path d="M11 36 35 22q3-2 6 0l24 14q4 3 0 6L41 56q-3 2-6 0L11 42q-4-3 0-6" fill="#95dcff"/>
+        <path d="M11 28 35 14q3-2 6 0l24 14q4 3 0 6L41 48q-3 2-6 0L11 34q-4-3 0-6" fill="url(#paint)"/>
+        <path d="M36 19Q38 29 53 30 38 32 36 42 34 32 20 30 34 29 36 19" fill="white"/>
+        <path d="M55 6Q56 15 64 16 56 17 55 25 54 17 46 16 54 15 55 6" fill="#ffb21e" stroke="#fff" stroke-width="1.6"/>''',
+        '''<rect x="10" y="15" width="54" height="44" rx="9" fill="#e2930c"/>
+        <rect x="10" y="12" width="54" height="44" rx="9" fill="url(#paint)"/>
+        <path d="M10 26h54v21q0 9-9 9H19q-9 0-9-9z" fill="#273e69"/>
+        <circle cx="18" cy="19" r="2.6" fill="#fff"/><circle cx="26" cy="19" r="2.6" fill="#fff6c3"/>
+        <path d="m20 34 8 7-8 7m15-1h8" stroke="white" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/>
+        <g transform="translate(56 42) rotate(36)"><rect x="-5" y="-18" width="10" height="34" rx="3" fill="#ffc23a" stroke="#fff8e5" stroke-width="1.4"/>
+        <path d="M-5 14H5L0 25Z" fill="#ffdda1"/><path d="M-2 21H2L0 25Z" fill="#16294b"/><path d="M-5-10H5" stroke="#fff" stroke-width="3"/></g>''',
+        '''<g transform="rotate(-8 35 36)"><rect x="15" y="12" width="41" height="50" rx="7" fill="#067771"/>
+        <rect x="15" y="9" width="41" height="50" rx="7" fill="url(#paint)"/>
+        <path d="M24 21h22m-22 9h17m-17 9h10" stroke="white" stroke-width="3.5" stroke-linecap="round"/></g>
+        <path d="m42 52-3 14 10-4 8 5 1-16" fill="#e3970e"/>
+        <circle cx="50" cy="44" r="15" fill="#ffbf31" stroke="#fff" stroke-width="2.4"/>
+        <path d="m43 44 5 5 9-10" stroke="white" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>''',
+    )
+    colors = (('#55bbff', '#1162ef'), ('#ffe684', '#ffae12'), ('#51e6d7', '#05867e'))
+    light, dark = colors[index - 1]
+    paper, line, ink = ACCENTS[key]
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="146" height="74" viewBox="0 0 146 74">
+<defs><linearGradient id="paint" x1="0" y1="0" x2=".4" y2="1">
+ <stop stop-color="{light}"/><stop offset="1" stop-color="{dark}"/>
+</linearGradient></defs>
+<rect x="1" y="1" width="144" height="72" rx="19" fill="{paper}" stroke="{line}" stroke-width="2"/>
+{drawings[index - 1]}
+{lettering(f'{index:02}', 'en', 102, 51, 38, 815, ink, 55, -.025, center=True)}
 </svg>
 '''
 
@@ -179,14 +308,18 @@ def save(path, data):
 
 
 def main():
-    save(DEST / 'install.svg', action_link('en', skill=True))
+    for index, key in enumerate(ACCENTS, 1):
+        save(DEST / f'{key}-skills.svg', action_link(key, 'en', skill=True))
+        save(DEST / f'section-{index}.svg', section(index, key))
     for lang, labels in LABELS.items():
         folder = DEST / lang
         folder.mkdir(exist_ok=True, parents=True)
         save(folder / 'cover.svg', cover(lang, *labels[0]))
-        save(folder / 'source.svg', action_link(lang))
-        for key, label in zip(('books', 'picker', 'cad'), labels[1:], strict=True):
+        for key, label in zip(ACCENTS, labels[1:], strict=True):
             save(folder / f'{key}.svg', card(key, lang, *label))
+            save(folder / f'{key}-source.svg', action_link(key, lang))
+        for key, copy in SPONSORS[lang].items():
+            save(folder / f'linoroute-{key}.svg', sponsor(lang, key, *copy))
 
 
 if __name__ == '__main__':

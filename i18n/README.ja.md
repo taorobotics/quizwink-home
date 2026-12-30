@@ -14,27 +14,21 @@
   <a href="https://svg.quizwink.com/?lang=ja"><img src="../.github/readme/ja/picker.svg" width="32%" alt="SVG Picker。ロゴやアイコンを検索し、SVG コードをコピーしたり、まとめてダウンロードしたりできます。"></a>
   <a href="https://cad.quizwink.com/?lang=ja"><img src="../.github/readme/ja/cad.svg" width="32%" alt="Lino CAD。中国語で間取りを説明し、3D で確認して、DXF 図面を書き出せます。"></a>
   <br>
-  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/ja/source.svg" width="16%" alt="義務教育の本棚 · ソース"></a><a href="https://edu.quizwink.com/?lang=ja#skill"><img src="../.github/readme/install.svg" width="16%" alt="義務教育の本棚 · スキル"></a>
-  <a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/ja/source.svg" width="16%" alt="SVG Picker · ソース"></a><a href="https://svg.quizwink.com/?lang=ja#skill"><img src="../.github/readme/install.svg" width="16%" alt="SVG Picker · スキル"></a>
-  <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/ja/source.svg" width="16%" alt="Lino CAD · ソース"></a><a href="https://cad.quizwink.com/?lang=ja#skill"><img src="../.github/readme/install.svg" width="16%" alt="Lino CAD · スキル"></a>
+  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/ja/books-source.svg" width="16%" alt="義務教育の本棚 · ソース"></a><a href="https://edu.quizwink.com/?lang=ja#skill"><img src="../.github/readme/books-skills.svg" width="16%" alt="義務教育の本棚 · スキル"></a>
+  <a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/ja/picker-source.svg" width="16%" alt="SVG Picker · ソース"></a><a href="https://svg.quizwink.com/?lang=ja#skill"><img src="../.github/readme/picker-skills.svg" width="16%" alt="SVG Picker · スキル"></a>
+  <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/ja/cad-source.svg" width="16%" alt="Lino CAD · ソース"></a><a href="https://cad.quizwink.com/?lang=ja#skill"><img src="../.github/readme/cad-skills.svg" width="16%" alt="Lino CAD · スキル"></a>
 </p>
 
-<h3 align="center">スポンサー</h3>
+<h3 align="center"><img src="../.github/readme/rule-left.svg" width="58" alt="">&ensp;スポンサー&ensp;<img src="../.github/readme/rule-right.svg" width="58" alt=""></h3>
 
 <p align="center">
-  <a href="https://linoroute.com/"><img src="../.github/readme/linoroute-gateway.svg" width="49%" alt="LinoRoute · API ゲートウェイ"></a>
-  <a href="https://shop.linoroute.com/"><img src="../.github/readme/linoroute-membership.svg" width="49%" alt="LinoRoute · AI サブスク代行"></a>
+  <a href="https://linoroute.com/"><img src="../.github/readme/ja/linoroute-api.svg" width="49%" alt="LinoRoute · AI API ゲートウェイの接続方法"></a>
+  <a href="https://shop.linoroute.com/"><img src="../.github/readme/ja/linoroute-shop.svg" width="49%" alt="LinoRoute · AI サブスク代行のプラン"></a>
 </p>
 
-<p align="center">
-  <a href="https://linoroute.com/"><strong>API ゲートウェイ</strong></a>　·　
-  <a href="https://shop.linoroute.com/"><strong>AI サブスク代行</strong></a>
-</p>
+## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> スキルの導入
 
----
-
-<details>
-<summary><strong>3 つのスキルをまとめて導入</strong></summary>
+下のプロンプトをコピーして、スキルに対応した AI アシスタントに送ります。個別に導入する場合は、各カードの下の **Skills** を選んでください。
 
 ```text
 この AI アシスタントに、教科書の検索、SVG アイコンの検索、間取りの作成に使う
@@ -48,32 +42,35 @@ https://github.com/taorobotics/svg-picker/tree/main/skills/svg-picker
 https://github.com/taorobotics/lino-cad/tree/main/skills/lino-cad
 ```
 
-</details>
+## <img src="../.github/readme/section-2.svg" alt="02" width="66" align="absmiddle"> 開発ガイド
 
-<details>
-<summary><strong>ローカルでの確認と画像の更新</strong></summary>
-
-[site/index.html](../site/index.html) を直接開くか、リポジトリのルートで次のコマンドを実行し、[ローカルのページ](http://127.0.0.1:8080/) を開きます。
+**ローカルで確認**　[site/index.html](../site/index.html) を直接開くか、リポジトリのルートで次のコマンドを実行してから [ローカルのページ](http://127.0.0.1:8080/) を開きます。
 
 ```sh
 python -m http.server 8080 --bind 127.0.0.1 --directory site
 ```
 
-トップページは HTML、CSS、JavaScript、SVG で構成されています。アニメーションは自動で始まり、OS の視差効果を減らす設定に従います。JavaScript を無効にしても、各ツールとソースコードにアクセスできます。`main` にプッシュすると GitHub Actions が `site/` のみを公開します。
-
-イラストのレイヤーは [index.html](../site/index.html)、動きは [motion.css](../site/motion.css) で調整します。中国語や日本語の文言を変更したら、`NotoSansSC.ttf`、`NotoSansTC.ttf`、`NotoSansJP.ttf` を同じディレクトリに置き、Python 3.10 以降でフォントのサブセットを作り直します。README のイラストだけを更新する場合は依存パッケージをインストールしてから最後のコマンドだけを実行します。
+**イラストの更新**　トップページのイラストのレイヤーは [index.html](../site/index.html)、動きは [motion.css](../site/motion.css) で調整します。Python 3.10 以降で次のコマンドを実行すると、4 言語の README 用イラストを再生成できます。
 
 ```sh
 python -m pip install "fonttools[woff]"
+python tools/readme_art.py
+```
+
+**フォントの更新**　中国語や日本語の文言を変えたら、`NotoSansSC.ttf`、`NotoSansTC.ttf`、`NotoSansJP.ttf` を同じディレクトリに置きます。`/path/to/fonts` をそのパスに置き換え、フォントのサブセットとイラストを作り直します。
+
+```sh
 python tools/subset_fonts.py /path/to/fonts
 python tools/readme_art.py
 ```
 
-</details>
+> `main` にプッシュすると、[GitHub Actions](../.github/workflows/pages.yml) が `site/` のみを公開します。アニメーションは自動で始まり、OS の視差効果を減らす設定に従います。JavaScript を無効にしても、各ツールとソースコードにアクセスできます。
 
-<details>
-<summary><strong>ライセンスとクレジット</strong></summary>
+## <img src="../.github/readme/section-3.svg" alt="03" width="66" align="absmiddle"> 利用条件と出典
 
-独自のコードとイラストには [MIT ライセンス](../LICENSE)、[Manrope](../site/fonts/OFL-Manrope.txt) と [Noto Sans SC、TC、JP](../site/fonts/OFL-NotoSansSC.txt) には SIL OFL 1.1 が適用されます。GitHub アイコンは SVG Picker に収録された [TheSVG](https://thesvg.org/icon/github)、LinoRoute のイラストは [SVG Picker](https://github.com/taorobotics/svg-picker) のブランド素材を使用しています。各商標はそれぞれの権利者に帰属します。
-
-</details>
+| 素材 | ライセンスと出典 |
+| :--- | :--- |
+| 独自のコードとイラスト | [MIT ライセンス](../LICENSE) |
+| フォント | [Manrope](../site/fonts/OFL-Manrope.txt) と [Noto Sans SC、TC、JP](../site/fonts/OFL-NotoSansSC.txt) は SIL OFL 1.1 を適用。 |
+| GitHub アイコン | SVG Picker に収録された [TheSVG](https://thesvg.org/icon/github) のアイコン。 |
+| LinoRoute のイラスト | [SVG Picker](https://github.com/taorobotics/svg-picker) のブランド素材を使用。各商標はそれぞれの権利者に帰属します。 |

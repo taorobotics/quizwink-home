@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="74" viewBox="0 0 146 74">
+<defs><linearGradient id="paint" x1="0" y1="0" x2=".4" y2="1">
+ <stop stop-color="#ffe684"/><stop offset="1" stop-color="#ffae12"/>
+</linearGradient></defs>
+<rect x="1" y="1" width="144" height="72" rx="19" fill="#fff7df" stroke="#f5d991" stroke-width="2"/>
+<rect x="10" y="15" width="54" height="44" rx="9" fill="#e2930c"/>
+        <rect x="10" y="12" width="54" height="44" rx="9" fill="url(#paint)"/>
+        <path d="M10 26h54v21q0 9-9 9H19q-9 0-9-9z" fill="#273e69"/>
+        <circle cx="18" cy="19" r="2.6" fill="#fff"/><circle cx="26" cy="19" r="2.6" fill="#fff6c3"/>
+        <path d="m20 34 8 7-8 7m15-1h8" stroke="white" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/>
+        <g transform="translate(56 42) rotate(36)"><rect x="-5" y="-18" width="10" height="34" rx="3" fill="#ffc23a" stroke="#fff8e5" stroke-width="1.4"/>
+        <path d="M-5 14H5L0 25Z" fill="#ffdda1"/><path d="M-2 21H2L0 25Z" fill="#16294b"/><path d="M-5-10H5" stroke="#fff" stroke-width="3"/></g>
+<g fill="#805000" transform="translate(78.668 51) scale(38.000)"><path transform="translate(0.000 0) scale(0.0005 -0.0005)" d="M674 -30Q514 -30 394 37Q274 104 207 224Q140 344 140 504V936Q140 1096 207 1216Q274 1336 394 1403Q514 1470 674 1470Q834 1470 954 1403Q1074 1336 1141 1216Q1208 1096 1208 936V504Q1208 344 1141 224Q1074 104 954 37Q834 -30 674 -30ZM674 228Q746 228 804 262Q862 296 896 354Q930 412 930 484V958Q930 1030 896 1088Q862 1146 804 1180Q746 1214 674 1214Q602 1214 544 1180Q486 1146 452 1088Q418 1030 418 958V484Q418 412 452 354Q486 296 544 262Q602 228 674 228Z"/><path transform="translate(0.649 0) scale(0.0005 -0.0005)" d="M100 2V238L704 774Q772 834 800 887Q828 940 828 986Q828 1052 801 1104Q774 1155 725 1184Q676 1214 610 1214Q541 1214 488 1182Q436 1151 407 1100Q378 1048 380 988H100Q100 1136 165 1244Q230 1352 346 1411Q462 1470 616 1470Q757 1470 868 1408Q980 1347 1044 1237Q1108 1127 1108 982Q1108 875 1078 804Q1048 734 989 674Q930 615 844 540L454 198L432 258H1108V2Z"/></g>
+</svg>
