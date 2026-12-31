@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/cover.svg" width="1200" alt="Quizwink · 七個開源工具，讀課本、找圖示、畫平面圖、用白板上課、做簡報、設計紅包封面、查影片提示詞"></a>
+  <a href="https://quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/cover.svg" width="1200" alt="Quizwink · 八個開源工具，讀課本、找圖示、畫平面圖、用白板上課、做簡報、設計紅包封面、查影片提示詞、寫旁白稿"></a>
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
   <a href="README.ja.md">日本語</a>
 </p>
 
-<p align="center">Quizwink 收錄七個開源工具。查課本、找 SVG 圖示、畫平面圖、用白板上課、做簡報、設計紅包封面，或在 Muse Gallery 查找影片提示詞。</p>
+<p align="center">Quizwink 收錄八個開源工具。查課本、找 SVG 圖示、畫平面圖、用白板上課、做簡報、設計紅包封面，還能用 Muse Gallery 找影片提示詞，用剪小敘寫旁白稿。</p>
 
 <p align="center">
   <a href="https://edu.quizwink.com/"><img src="../.github/readme/zh-Hant/books.svg" width="24%" alt="九年義務教育·書架，依年級和學科查找課本，體驗互動插圖和雙人單字 PK"></a><a href="https://svg.quizwink.com/?lang=zh-TW"><img src="../.github/readme/zh-Hant/picker.svg" width="24%" alt="SVG Picker，搜尋品牌標誌和介面圖示，複製 SVG 或批次下載"></a><a href="https://cad.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/cad.svg" width="24%" alt="Lino CAD，用中文描述格局，預覽 3D 空間，匯出 DXF 圖面"></a><a href="https://class.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/class.svg" width="24%" alt="Lino Class · 開啟課堂白板，拖曳圖形講解畢氏定理，框選板書讓 AI 出題"></a>
@@ -18,13 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://slides.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/slides.svg" width="32%" alt="Lino Slides，將大綱或 Markdown 製成可編輯的 PPTX 和互動網頁"></a>
-  <a href="https://hongbao.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/hongbao.svg" width="32%" alt="歲箋 · 紅包封面 · 用自己的畫設計羊年紅包封面和新春賀卡"></a>
-  <a href="https://muse.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/muse.svg" width="32%" alt="Muse Gallery · 搜尋 Muse Video 2 提示詞，查看原片出處，複製創作範本"></a>
+  <a href="https://slides.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/slides.svg" width="24%" alt="Lino Slides，將大綱或 Markdown 製成可編輯的 PPTX 和互動網頁"></a><a href="https://hongbao.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/hongbao.svg" width="24%" alt="歲箋 · 紅包封面 · 用自己的畫設計羊年紅包封面和新春賀卡"></a><a href="https://muse.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/muse.svg" width="24%" alt="Muse Gallery · 搜尋 Muse Video 2 提示詞，查看原片出處，複製創作範本"></a><a href="https://film.quizwink.com/?lang=zh-Hant"><img src="../.github/readme/zh-Hant/film.svg" width="24%" alt="剪小敘 · 線上編輯旁白稿、匯出 SRT，本機配音並輸出 MP4"></a>
   <br>
-  <a href="https://github.com/taorobotics/lino-slides"><img src="../.github/readme/zh-Hant/slides-source.svg" width="16%" alt="Lino Slides · 原始碼"></a><a href="https://slides.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/slides-skills.svg" width="16%" alt="Lino Slides · 安裝 Skill"></a>
-  <a href="https://github.com/taorobotics/hongbao-studio"><img src="../.github/readme/zh-Hant/hongbao-source.svg" width="16%" alt="歲箋 · 紅包封面 · 原始碼"></a><a href="https://hongbao.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/hongbao-skills.svg" width="16%" alt="歲箋 · 紅包封面 · 安裝 Skill"></a>
-  <a href="https://github.com/taorobotics/muse-prompts"><img src="../.github/readme/zh-Hant/muse-source.svg" width="16%" alt="Muse Gallery · 原始碼"></a><a href="https://muse.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/muse-skills.svg" width="16%" alt="Muse Gallery · 安裝 Skill"></a>
+  <a href="https://github.com/taorobotics/lino-slides"><img src="../.github/readme/zh-Hant/slides-source.svg" width="12%" alt="Lino Slides · 原始碼"></a><a href="https://slides.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/slides-skills.svg" width="12%" alt="Lino Slides · 安裝 Skill"></a><a href="https://github.com/taorobotics/hongbao-studio"><img src="../.github/readme/zh-Hant/hongbao-source.svg" width="12%" alt="歲箋 · 紅包封面 · 原始碼"></a><a href="https://hongbao.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/hongbao-skills.svg" width="12%" alt="歲箋 · 紅包封面 · 安裝 Skill"></a><a href="https://github.com/taorobotics/muse-prompts"><img src="../.github/readme/zh-Hant/muse-source.svg" width="12%" alt="Muse Gallery · 原始碼"></a><a href="https://muse.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/muse-skills.svg" width="12%" alt="Muse Gallery · 安裝 Skill"></a><a href="https://github.com/taorobotics/jianxiaoxu"><img src="../.github/readme/zh-Hant/film-source.svg" width="12%" alt="剪小敘 · 原始碼"></a><a href="https://film.quizwink.com/?lang=zh-Hant#skill"><img src="../.github/readme/film-skills.svg" width="12%" alt="剪小敘 · 安裝 Skill"></a>
 </p>
 
 <p align="center"><strong>Lino Class</strong> 可用繁體中文、簡體中文、英文或日文出題。拖曳圖形示範畢氏定理，核對答案後即可授課，或列印學生練習單。 <a href="https://github.com/taorobotics/lino-class/blob/main/docs/demo.zh-Hant.gif">看操作示範</a></p>
@@ -32,8 +28,7 @@
 <h3 align="center"><img src="../.github/readme/rule-left.svg" width="58" alt="">&ensp;贊助商&ensp;<img src="../.github/readme/rule-right.svg" width="58" alt=""></h3>
 
 <p align="center">
-  <a href="https://linoroute.com/"><img src="../.github/readme/zh-Hant/linoroute-api.svg" width="49%" alt="LinoRoute · AI API 中轉站，查看串接方式"></a>
-  <a href="https://shop.linoroute.com/"><img src="../.github/readme/zh-Hant/linoroute-shop.svg" width="49%" alt="LinoRoute · AI 會員代儲，查看會員方案"></a>
+  <a href="https://linoroute.com/"><img src="../.github/readme/zh-Hant/linoroute-api.svg" width="48%" alt="LinoRoute · AI API 中轉站，查看串接方式"></a><a href="https://shop.linoroute.com/"><img src="../.github/readme/zh-Hant/linoroute-shop.svg" width="48%" alt="LinoRoute · AI 會員代儲，查看會員方案"></a>
 </p>
 
 ## <img src="../.github/readme/section-1.svg" alt="01" width="66" align="absmiddle"> 依專案安裝 Skill
@@ -102,6 +97,19 @@ https://github.com/taorobotics/muse-prompts/tree/main/skills/muse-prompts
 驗證通過後給我一句試用提示詞。若無法完成，請說明原因。
 ```
 
+### 剪小敘 · 影視旁白
+
+網頁版可編輯旁白稿、匯出 SRT，也可用自己的 API 金鑰讓 AI 起草。需要配音、比對鏡頭和輸出 MP4 時，請使用本機版。
+
+```text
+請為目前的 AI 助理安裝 jianxiaoxu Skill。
+https://github.com/taorobotics/jianxiaoxu/tree/main/skills/jianxiaoxu
+先讀 SKILL.md，依目前環境安裝完整目錄，保留本機已有的修改。
+用內建範例離線檢查 SRT，產生含時間碼的分段底稿。
+請你把底稿改寫成旁白稿，再用 Skill 匯出旁白 SRT。
+提供一段含時間碼的結果和檔案路徑。若無法完成，請說明原因。
+```
+
 ## <img src="../.github/readme/section-2.svg" alt="02" width="66" align="absmiddle"> 本機預覽與維護
 
 **預覽首頁**　直接開啟 [site/index.html](../site/index.html)，或在專案根目錄執行下列指令，再開啟 [本機首頁](http://127.0.0.1:8080/)。
@@ -110,7 +118,7 @@ https://github.com/taorobotics/muse-prompts/tree/main/skills/muse-prompts
 python -m http.server 8080 --bind 127.0.0.1 --directory site
 ```
 
-**更新插畫**　在 [index.html](../site/index.html) 編輯首頁插畫圖層，在 [motion.css](../site/motion.css) 調整動效。首頁和 README 中的 Lino Class 插畫共用 [class-motion.css](../site/class-motion.css)，Lino Slides 共用 [slides-motion.css](../site/slides-motion.css)，歲箋共用 [hongbao-motion.css](../site/hongbao-motion.css)，Muse Gallery 共用 [muse-motion.css](../site/muse-motion.css)。使用 Python 3.10 或更新版本執行下列指令，重新產生四種語言的 README 插畫。
+**更新插畫**　在 [index.html](../site/index.html) 編輯首頁插畫圖層，在 [motion.css](../site/motion.css) 調整動效。首頁和 README 中的 Lino Class 插畫共用 [class-motion.css](../site/class-motion.css)，Lino Slides 共用 [slides-motion.css](../site/slides-motion.css)，歲箋共用 [hongbao-motion.css](../site/hongbao-motion.css)，Muse Gallery 共用 [muse-motion.css](../site/muse-motion.css)，剪小敘共用 [film-motion.css](../site/film-motion.css)。使用 Python 3.10 或更新版本執行下列指令，重新產生四種語言的 README 插畫。
 
 ```sh
 python -m pip install "fonttools[woff]"
@@ -124,7 +132,7 @@ python tools/subset_fonts.py /path/to/fonts
 python tools/readme_art.py
 ```
 
-> 推送至 `main` 後，[GitHub Actions](../.github/workflows/pages.yml) 只發布 `site/`。首頁動效自動播放，並遵循系統的「減少動態效果」設定。停用 JavaScript 後，首頁仍會顯示七個工具和原始碼連結。使用歲箋編輯器時需啟用 JavaScript。
+> 推送至 `main` 後，[GitHub Actions](../.github/workflows/pages.yml) 只發布 `site/`。首頁動效自動播放，並遵循系統的「減少動態效果」設定。停用 JavaScript 後，首頁仍會顯示八個工具和原始碼連結。使用歲箋編輯器時需啟用 JavaScript。
 
 ## <img src="../.github/readme/section-3.svg" alt="03" width="66" align="absmiddle"> 授權與素材來源
 

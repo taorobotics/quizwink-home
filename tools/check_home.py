@@ -17,6 +17,7 @@ PROJECTS = {
     "slides": ("slides", "lino-slides"),
     "hongbao": ("hongbao", "hongbao-studio"),
     "muse": ("muse", "muse-prompts"),
+    "film": ("film", "jianxiaoxu"),
 }
 SPONSORS = ["https://linoroute.com/", "https://shop.linoroute.com/"]
 CLASS_SCENE = "article.classroom .scene"
@@ -57,9 +58,14 @@ def check_motion(browser, mobile, errors, url):
     wait_motion(page, ".hongbao .scene", "running")
     page.locator("article.muse").scroll_into_view_if_needed()
     wait_motion(page, ".muse .scene", "running")
+    page.locator("article.film").scroll_into_view_if_needed()
+    wait_motion(page, ".film .jx-high", "running")
+    wait_motion(page, ".film .jx-upper", "running")
     page.emulate_media(reduced_motion="reduce")
     page.wait_for_function(NO_MOTION)
     page.emulate_media(reduced_motion="no-preference")
+    wait_motion(page, ".film .jx-high", "running")
+    page.locator("article.muse").scroll_into_view_if_needed()
     wait_motion(page, ".muse .scene", "running")
     page.locator("article.hongbao").scroll_into_view_if_needed()
     wait_motion(page, ".hongbao .scene", "running")
@@ -86,6 +92,7 @@ def check_motion(browser, mobile, errors, url):
         wait_motion(page, ".sky", "paused")
         page.locator("header").scroll_into_view_if_needed()
         wait_motion(page, CLASS_SCENE, "paused")
+        wait_motion(page, ".film .jx-upper", "paused")
     wait_motion(page, ".sky", "running")
     page.close()
 
@@ -111,7 +118,7 @@ def check_links(page, locale, scripts):
             }[locale]
         elif site == "class":
             expected += "?lang=" + ("zh" if locale == "zh-CN" else locale)
-        elif site in ("svg", "cad", "slides", "muse") and locale != "zh-CN":
+        elif site in ("svg", "cad", "slides", "muse", "film") and locale != "zh-CN":
             lang = "zh-TW" if (site, locale) == ("svg", "zh-Hant") else locale
             expected += "?lang=" + lang
         assert launch.get_attribute("href") == expected, (locale, name, launch.get_attribute("href"))
@@ -131,6 +138,13 @@ def check_links(page, locale, scripts):
     assert page.locator("article.muse h2").inner_text().strip() == "Muse Gallery"
     assert page.locator("article.muse .mg-clap").is_visible()
     assert "Muse Video 2" in page.locator("article.muse .details p").inner_text()
+    film = page.locator("article.film")
+    assert film.locator("h2").inner_text() == {
+        "zh-CN": "剪小叙", "zh-Hant": "剪小敘", "en": "Jianxiaoxu", "ja": "Jianxiaoxu",
+    }[locale]
+    assert film.locator(".jx-upper").is_visible()
+    copy = film.locator(".details p").inner_text()
+    assert "SRT" in copy and "MP4" in copy
     assert page.locator("[data-i]").evaluate_all(
         "items => items.every(el => el.textContent.trim() && el.textContent.trim() !== 'undefined')"
     ), locale
@@ -145,14 +159,24 @@ def check_layout(page, width, locale, scripts):
     boxes = page.locator(".projects > article").evaluate_all(
         "items => items.map(el => el.getBoundingClientRect().toJSON())"
     )
-    expected_rows = ([1] * 7 if width <= 664 else [2, 2, 2, 1] if width < 980
-                     else [4, 3] if width < 1680 else [7])
+    columns = 1 if width <= 664 else 2 if width < 980 else 4
+    expected_rows = [columns] * (8 // columns)
+    assert len(boxes) == sum(expected_rows)
+    partners = page.locator(".partners > .offer").evaluate_all(
+        "items => items.map(el => el.getBoundingClientRect().toJSON())"
+    )
     offset = 0
     previous_bottom = 0
     for count in expected_rows:
         row = boxes[offset:offset + count]
         assert row[0]["top"] >= previous_bottom, (locale, width, offset)
         assert abs(row[0]["left"] + row[-1]["right"] - width) < 2, (locale, width, offset)
+        assert abs(row[0]["left"] - partners[0]["left"]) < 1, (locale, width, offset)
+        assert abs(row[-1]["right"] - partners[-1]["right"]) < 1, (locale, width, offset)
+        if columns > 1:
+            mid = columns // 2
+            assert abs(row[mid-1]["right"] - partners[0]["right"]) < 1, (locale, width, offset)
+            assert abs(row[mid]["left"] - partners[1]["left"]) < 1, (locale, width, offset)
         for i, box in enumerate(row):
             assert box["width"] > 0 and 0 <= box["left"] < box["right"] <= width, (locale, width, i)
             assert abs(box["top"] - row[0]["top"]) < 1, (locale, width, i)
@@ -160,9 +184,6 @@ def check_layout(page, width, locale, scripts):
                 assert row[i-1]["right"] <= box["left"], (locale, width, i)
         previous_bottom = max(box["bottom"] for box in row)
         offset += count
-    if 665 <= width < 980:
-        assert abs(boxes[-1]["left"] - boxes[0]["left"]) < 1
-        assert abs(boxes[-1]["right"] - boxes[1]["right"]) < 1
     if width in (390, 768, 1440):
         # Trial clicks check actual pointer hit targets, including the stretched launch overlay.
         check_links(page, locale, scripts)
@@ -199,7 +220,7 @@ def check_languages(browser, errors, url, scripts):
         descriptions.add(page.locator("article.classroom .details p").inner_text().strip())
         if not scripts and requested != "zh-CN":
             continue
-        for width in (320, 390, 664, 665, 768, 791, 979, 980, 1259, 1260, 1280, 1440, 1679, 1680, 1760, 1920):
+        for width in (320, 390, 664, 665, 768, 791, 979, 980, 1259, 1260, 1280, 1440, 1679, 1680, 1760, 1920, 2560):
             page.set_viewport_size({"width": width, "height": 860})
             trigger.click()
             popup = page.locator(".language nav").bounding_box()
@@ -244,8 +265,9 @@ def check_hongbao_hosts(browser, errors):
                     expected += query
                 for width in (390, 1440):
                     page.set_viewport_size({"width": width, "height": 860})
-                    muse = page.locator(".muse .launch")
-                    assert muse.get_attribute("href") == "https://muse.quizwink.com/" + (query if scripts else "")
+                    for site in ("muse", "film"):
+                        launch = page.locator(f".{site} .launch")
+                        assert launch.get_attribute("href") == f"https://{site}.quizwink.com/" + (query if scripts else "")
                     link = page.locator(".hongbao .launch")
                     assert link.is_visible()
                     assert link.get_attribute("href") == expected, (host, scripts, locale, width)
@@ -276,4 +298,4 @@ if __name__ == "__main__":
             validate(browser, args.url)
         finally:
             browser.close()
-    print("Seven projects, sponsors, locales, static fallback, responsive layouts and motion passed.")
+    print("Eight projects, sponsors, locales, static fallback, responsive layouts and motion passed.")

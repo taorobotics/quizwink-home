@@ -1,7 +1,7 @@
 (() => {
   const words = {
     'zh-Hant': {
-      title:'開源工具箱', lead:'從備課、繪圖到影片創作，七個開源工具，打開瀏覽器就能用。',
+      title:'開源工具箱', lead:'從備課、繪圖到影片創作，八個開源工具，打開瀏覽器就能用。',
       book:'九年義務教育·書架', edu:'依年級和學科找課本，\n體驗互動插圖和雙人單字 PK。',
       svg:'搜尋品牌標誌和介面圖示，\n複製 SVG 程式碼或批次下載。',
       cad:'用中文描述格局，預覽 3D 空間，\n匯出可編輯的 DXF 圖面。',
@@ -9,13 +9,14 @@
       slides:'將大綱或 Markdown 製成\n可編輯的 PPTX 和互動網頁。', slidesCTA:'製作簡報',
       hongbaoTitle:'歲箋 · 紅包封面', hongbao:'用 AI 設計羊年紅包封面，\n下載靜態圖或原版動畫。', hongbaoCTA:'做封面',
       muse:'查找 Muse Video 2 提示詞，\n查看原片出處，複製範本。', museCTA:'找靈感',
+      filmTitle:'剪小敘', film:'線上編輯旁白稿，匯出 SRT。\n本機配音剪輯，輸出 MP4。', filmCTA:'寫旁白',
       eduCTA:'打開書架', svgCTA:'查找圖示', cadCTA:'開始繪圖', source:'原始碼',
       sponsor:'贊助商', api:'AI API 中轉站', shop:'AI 會員代儲',
       apiInfo:'透過單一介面呼叫 GPT、Claude、Gemini 等模型。', apiCTA:'查看串接方式',
       shopInfo:'開通或續訂 ChatGPT、Claude、Gemini 會員。', shopCTA:'查看會員方案'
     },
     en: {
-      title:'Open-source tools', lead:'Seven tools for teaching, design and video creation, all in your browser.',
+      title:'Open-source tools', lead:'Eight tools for teaching, design and video creation, all in your browser.',
       book:'Textbook Shelf', edu:'Explore Chinese textbooks for grades 1–9, interactive diagrams and word games.',
       svg:'Search for logos and interface icons. Copy the SVG code or download a collection.',
       cad:'Describe a floor plan in Chinese, preview it in 3D and export an editable DXF file.',
@@ -23,13 +24,14 @@
       slides:'Turn outlines or Markdown into editable PowerPoint slides and interactive web presentations.', slidesCTA:'Make slides',
       hongbaoTitle:'Suijian', hongbao:'Create red packet art with AI. Save a still or an original animation.', hongbaoCTA:'Design',
       muse:'Find Muse Video 2 prompts, view the original posts and copy templates.', museCTA:'Explore',
+      filmTitle:'Jianxiaoxu', film:'Write scripts and export SRT online. Add voice and render MP4 locally.', filmCTA:'Edit script',
       eduCTA:'Open shelf', svgCTA:'Find icons', cadCTA:'Open CAD', source:'Source',
       sponsor:'Sponsors', api:'AI API Gateway', shop:'AI Memberships',
       apiInfo:'Use GPT, Claude and Gemini through one API.', apiCTA:'Explore the API',
       shopInfo:'Start or renew a ChatGPT, Claude or Gemini subscription.', shopCTA:'View plans'
     },
     ja: {
-      title:'オープンソースの道具箱', lead:'授業の準備から図面や動画の制作まで、ブラウザで使える 7 つのツール。',
+      title:'オープンソースの道具箱', lead:'授業の準備から図面や動画の制作まで、ブラウザで使える 8 つのツール。',
       book:'義務教育の本棚', edu:'中国の小学・中学の教科書を学年と教科で検索。動く図解や二人対戦の英単語クイズも楽しめます。',
       svg:'ブランドロゴや UI アイコンを検索し、SVG コードをコピーしたり、まとめてダウンロードしたりできます。',
       cad:'中国語で間取りを説明し、3D で確認して、編集可能な DXF 図面を書き出せます。',
@@ -37,6 +39,7 @@
       slides:'構成案や Markdown から、編集できる PPTX とインタラクティブなウェブ資料を作成。', slidesCTA:'スライド作成',
       hongbaoTitle:'歳箋・紅包カバー', hongbao:'AI で未年の紅包カバーを作成。静止画や付属の動画を保存。', hongbaoCTA:'作成する',
       muse:'Muse Video 2 のプロンプトを検索。元の動画を確認し、テンプレートをコピー。', museCTA:'動画を探す',
+      filmTitle:'Jianxiaoxu', film:'ブラウザで台本を編集し SRT 出力。ローカルで音声を付けて MP4 に。', filmCTA:'台本作成',
       eduCTA:'本棚を開く', svgCTA:'アイコン検索', cadCTA:'図面を描く', source:'ソース',
       sponsor:'スポンサー', api:'AI API ゲートウェイ', shop:'AI サブスク代行',
       apiInfo:'ひとつの API から GPT、Claude、Gemini を利用できます。', apiCTA:'接続方法を見る',

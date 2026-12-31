@@ -23,6 +23,7 @@ ACCENTS = {
     'slides': ('#fff1ed', '#f5c9cb', '#5b41bd'),
     'hongbao': ('#fff2e7', '#ffc093', '#b42324'),
     'muse': ('#e9f5ff', '#aeddff', '#1655bc'),
+    'film': ('#effae3', '#bee7ad', '#075d48'),
 }
 SPONSORS = {
     'zh': {
@@ -54,6 +55,7 @@ LABELS = {
         ('Lino Slides', '把大纲或 Markdown 做成', '可编辑的 PPTX 和互动网页。', '制作演示'),
         ('岁笺 · 红包封面', '用 AI 设计羊年红包封面，', '下载静态图或原版动画。', '做封面'),
         ('Muse Gallery', '查找 Muse Video 2 提示词，', '查看原片出处，复制模板。', '找灵感'),
+        ('剪小叙', '在线编辑解说稿，导出 SRT。', '本地配音剪辑，生成 MP4。', '写解说'),
     ],
     'zh-Hant': [
         ('開源工具箱', '從備課、繪圖到影片創作'),
@@ -64,6 +66,7 @@ LABELS = {
         ('Lino Slides', '將大綱或 Markdown 製成', '可編輯的 PPTX 和互動網頁。', '製作簡報'),
         ('歲箋 · 紅包封面', '用 AI 設計羊年紅包封面，', '下載靜態圖或原版動畫。', '做封面'),
         ('Muse Gallery', '查找 Muse Video 2 提示詞，', '查看原片出處，複製範本。', '找靈感'),
+        ('剪小敘', '線上編輯旁白稿，匯出 SRT。', '本機配音剪輯，輸出 MP4。', '寫旁白'),
     ],
     'en': [
         ('Open-source tools', 'Tools for teaching, design and video'),
@@ -74,6 +77,7 @@ LABELS = {
         ('Lino Slides', 'Turn outlines into editable PPTX', 'and interactive web slides.', 'Make slides'),
         ('Suijian', 'Create red packet art with AI.', 'Save a still or an original animation.', 'Design'),
         ('Muse Gallery', 'Find Muse Video 2 prompts.', 'View originals and copy templates.', 'Explore'),
+        ('Jianxiaoxu', 'Write scripts and export SRT online.', 'Add voice and render MP4 locally.', 'Edit script'),
     ],
     'ja': [
         ('オープンソースの道具箱', '授業の準備から図面や動画の制作まで'),
@@ -84,6 +88,7 @@ LABELS = {
         ('Lino Slides', '構成案や Markdown から', 'PPTX とウェブ資料を作成。', 'スライド作成'),
         ('歳箋・紅包カバー', 'AI で未年の紅包カバーを作成。', '静止画や付属の動画を保存。', '作成する'),
         ('Muse Gallery', 'Muse Video 2 のプロンプトを検索。', '元の動画を確認し、テンプレートをコピー。', '動画を探す'),
+        ('Jianxiaoxu', 'ブラウザで台本を編集し SRT 出力。', 'ローカルで音声を付けて MP4 に。', '台本作成'),
     ],
 }
 
@@ -121,7 +126,7 @@ def lettering(text, lang, x, y, size, weight, color, limit, tracking=0, *, cente
 
 
 def art(name):
-    if name in ('class', 'slides', 'hongbao', 'muse'):
+    if name in ('class', 'slides', 'hongbao', 'muse', 'film'):
         selector = 'classroom' if name == 'class' else name
         # Use one drawing and one motion sequence for the site and all four README cards.
         html = (SITE / 'index.html').read_text('utf-8')
@@ -157,6 +162,7 @@ def card(key, lang, title, line1, line2, action):
         'slides': ('#5945da', '#4633b3', 'white'),
         'hongbao': ('#c82e32', '#9c1d21', 'white'),
         'muse': ('#105fd6', '#09469f', 'white'),
+        'film': ('#075d48', '#003b32', 'white'),
     }[key]
     icon = {
         'books': '<path d="M12 6C9 4 5 4 2 5v14q5-1.8 10 1 5-2.8 10-1V5q-5-1.8-10 1Zm0 0v14"/>',
@@ -165,6 +171,7 @@ def card(key, lang, title, line1, line2, action):
         'class': '<rect x="2.5" y="3" width="19" height="13.5" rx="2"/><path d="m9 16.5-3 5m9-5 3 5M7 12l4-4 3 3 3-3"/>',
         'slides': '<rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M6 8h5M6 11h2m4 5v-2m3 2v-5m3 5V8"/>',
         'muse': '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 4v16M17 4v16M2 9h5m10 0h5M2 15h5m10 0h5M7 12h10"/>',
+        'film': '<path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/>',
         'hongbao': '<rect x="4" y="2" width="16" height="20" rx="3"/><path d="M4 7Q12 15 20 7"/><circle cx="12" cy="12" r="2.4" fill="#c82e32"/>',
     }[key]
     track = -.035 if title.isascii() else -.015
@@ -351,7 +358,7 @@ def save(path, data):
 
 
 def main():
-    for key in ('books', 'picker', 'cad', 'slides', 'hongbao', 'muse'):
+    for key in ('books', 'picker', 'cad', 'slides', 'hongbao', 'muse', 'film'):
         save(DEST / f'{key}-skills.svg', action_link(key, 'en', skill=True))
     for index, key in enumerate(('books', 'picker', 'cad'), 1):
         save(DEST / f'section-{index}.svg', section(index, key))

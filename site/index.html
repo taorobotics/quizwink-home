@@ -3,19 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Quizwink 开源工具箱，收录九年义务教育·书架、SVG Picker、Lino CAD、Lino Class、Lino Slides、岁笺和 Muse Gallery。查课本、找图标、画户型、用白板上课、做演示、设计红包封面，搜索 Muse Video 2 视频提示词。">
+  <meta name="description" content="Quizwink 开源工具箱，收录九年义务教育·书架、SVG Picker、Lino CAD、Lino Class、Lino Slides、岁笺、Muse Gallery 和剪小叙。查课本、找图标、画户型、用白板上课、做演示、设计红包封面、搜索 Muse Video 2 提示词、写视频解说稿。">
   <meta name="theme-color" content="#a8dfff">
   <meta property="og:title" content="Quizwink · 开源工具箱">
-  <meta property="og:description" content="从备课、绘图到视频创作，七个开源工具，打开浏览器就能用。">
+  <meta property="og:description" content="从备课、绘图到视频创作，八个开源工具，打开浏览器就能用。">
   <title>Quizwink · 开源工具箱</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="home.css?v=9">
+  <link rel="stylesheet" href="home.css?v=10">
   <link rel="stylesheet" href="class-motion.css?v=5">
   <link rel="stylesheet" href="slides-motion.css?v=5">
   <link rel="stylesheet" href="hongbao-motion.css?v=1">
   <link rel="stylesheet" href="muse-motion.css?v=1">
+  <link rel="stylesheet" href="film-motion.css?v=1">
   <link rel="stylesheet" href="motion.css?v=5">
-  <script defer src="home.js?v=10"></script>
+  <script defer src="home.js?v=11"></script>
 </head>
 <body>
   <div class="sky" aria-hidden="true">
@@ -68,7 +69,7 @@
           <path d="M7 20 14 5M19 26l16-12M26 37l14-1"/>
         </svg>
       </div>
-      <p data-i="lead">从备课、绘图到视频创作，七个开源工具，打开浏览器就能用。</p>
+      <p data-i="lead">从备课、绘图到视频创作，八个开源工具，打开浏览器就能用。</p>
     </section>
     <div class="projects">
       <article class="edu">
@@ -699,6 +700,90 @@
           <div class="actions">
             <a class="launch" href="https://muse.quizwink.com/" aria-labelledby="muse muse-action" data-site="muse"><span class="button-face"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 4v16M17 4v16M2 9h5m10 0h5M2 15h5m10 0h5M7 12h10"/></svg><span id="muse-action" data-i="museCTA">找灵感</span></span></a>
             <a class="code" href="https://github.com/taorobotics/muse-prompts" aria-labelledby="muse muse-code"><img src="github.svg" width="19" height="19" alt=""><span id="muse-code" data-i="source">源码</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="film">
+        <div class="scene">
+          <svg class="poster" aria-hidden="true" viewBox="0 0 360 216" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="jx-sky" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fffbe5"/><stop offset=".57" stop-color="#e9f9bd"/><stop offset="1" stop-color="#b1ebc6"/></linearGradient>
+              <linearGradient id="jx-chip" x1=".18" y1=".08" x2=".73" y2="1"><stop stop-color="#18ae77"/><stop offset=".45" stop-color="#007558"/><stop offset="1" stop-color="#003c3a"/></linearGradient>
+              <linearGradient id="jx-rim" x2=".72" y2=".8"><stop stop-color="#8effd0"/><stop offset=".55" stop-color="#00bc7f"/><stop offset="1" stop-color="#063f38"/></linearGradient>
+              <linearGradient id="jx-lime" x2=".3" y2="1"><stop stop-color="#f8ff8d"/><stop offset=".47" stop-color="#d7f73b"/><stop offset="1" stop-color="#94d621"/></linearGradient>
+              <linearGradient id="jx-handle" x1="0" y1=".1" x2=".8" y2=".95"><stop stop-color="#25c785"/><stop offset=".5" stop-color="#008767"/><stop offset="1" stop-color="#005048"/></linearGradient>
+              <linearGradient id="jx-steel" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fffef9"/><stop offset=".65" stop-color="#b9d8d2"/><stop offset=".7" stop-color="white"/><stop offset="1" stop-color="#d3eee3"/></linearGradient>
+              <radialGradient id="jx-shadow"><stop stop-color="#126047" stop-opacity=".35"/><stop offset="1" stop-color="#148863" stop-opacity="0"/></radialGradient>
+              <path id="jx-smile" d="M64 108C55 53 92 40 132 34C170 28 201 23 193 44L184 65Q181 75 191 69L214 55Q221 50 229 66C253 124 218 150 170 153L128 154Q116 155 119 170Q121 184 106 176C83 164 69 141 64 108Z"/>
+              <path id="jx-star" d="M0-14Q2-2 12 0Q2 2 0 14Q-2 2-12 0Q-2-2 0-14"/>
+              <g id="jx-half">
+                <path fill="#639d8f" d="M7 9L-50-3Q-64-6-69-14L-66-16L7-5Z"/>
+                <path fill="url(#jx-steel)" stroke="#fffff8" stroke-width="1.2" d="M15 11L-51-6Q-63-9-68-17L4-8Q9-7 15-2Z"/>
+                <path d="M-67-17L-49-11L3-4L6-8Z" fill="white"/>
+                <path d="M7 1L23 16" stroke="#005644" stroke-width="11"/>
+                <ellipse cx="33" cy="23" rx="16.5" ry="10.5" stroke="#00443c" stroke-width="9" transform="rotate(12 33 23)"/>
+                <ellipse cx="34" cy="21" rx="16.5" ry="10.5" stroke="url(#jx-handle)" stroke-width="8.6" transform="rotate(12 34 21)"/>
+                <path d="M21 14Q30 7 44 13" stroke="#c0ffe1" stroke-opacity=".8" stroke-width="1.6" stroke-linecap="round"/>
+              </g>
+            </defs>
+            <path fill="url(#jx-sky)" d="M-50-10H410V220H-50Z"/>
+            <ellipse cx="180" cy="184" rx="120" ry="17" fill="url(#jx-shadow)"/>
+            <g stroke="#41ae70" opacity=".26" stroke-width="3.3" stroke-linecap="round">
+              <path d="M-6 85v12M2 80v22M10 85v12M18 79v24M26 65v52M34 77v28M42 70v42M50 80v22M58 68v46M66 85v12"/>
+              <path d="M312 82v18M320 73v36M328 78v26M336 60v62M344 76v30M352 85v12M360 81v20M368 76v30"/>
+            </g>
+            <g data-depth="9">
+              <use href="#jx-smile" y="6" fill="#053b36"/>
+              <use href="#jx-smile" y="3" fill="url(#jx-rim)"/>
+              <use href="#jx-smile" fill="url(#jx-chip)" stroke="url(#jx-rim)" stroke-width="1.6"/>
+              <path d="M70 80Q78 48 133 39Q167 33 178 34" stroke="#c9ffee" stroke-width="2" stroke-linecap="round" opacity=".73"/>
+              <g transform="rotate(-6 141 89)" stroke-linecap="round" stroke-width="8">
+                <g stroke="#e8fc61">
+                  <path class="jx-low" d="M93 86v6M141 75v28M189 86v6"/>
+                  <path class="jx-mid" d="M105 80v18M129 73v32M165 79v20"/>
+                  <path class="jx-high" d="M117 68v42M153 70v38M177 77v24"/>
+                </g>
+                <path d="M116 121Q141 140 166 121" stroke="#023f35" stroke-opacity=".5" transform="translate(0 2)"/>
+                <path d="M116 121Q141 140 166 121" stroke="#fffdf1"/>
+              </g>
+              <g class="jx-shine" stroke-linecap="round" stroke-width="12.5">
+                <path d="M206 44l7-19m7 25 17-12" stroke="#77b62d" transform="translate(0 2)"/>
+                <path d="M206 44l7-19m7 25 17-12" stroke="url(#jx-lime)"/>
+              </g>
+            </g>
+            <g data-depth="19">
+              <g transform="translate(269 94) rotate(19)">
+                <g class="jx-lower"><use href="#jx-half" transform="scale(1 -1)"/></g>
+                <g class="jx-upper"><use href="#jx-half"/></g>
+                <circle r="7.6" fill="#43837b"/><circle r="6.2" cy="-.7" fill="url(#jx-lime)"/>
+                <path d="M-1.8 1.1L1.8-2.5" stroke="#389060" stroke-width="2.3" stroke-linecap="round"/>
+              </g>
+            </g>
+            <g data-depth="15">
+              <g transform="translate(153 139) rotate(4)">
+                <rect y="4" width="134" height="39" rx="11" fill="#66ad85"/>
+                <rect y="2" width="134" height="39" rx="11" fill="#b9e9c9"/>
+                <rect width="134" height="39" rx="11" fill="#fffdf2" stroke="white" stroke-width="2"/>
+                <g stroke-linecap="round" stroke-width="5">
+                  <path d="M13 13H46M57 13H90M101 13H120M13 25H35M46 25H71" stroke="#08694e"/>
+                  <path d="M82 25H109" stroke="#b2d921"/>
+                </g>
+              </g>
+            </g>
+            <g data-depth="22">
+              <use href="#jx-star" transform="translate(51 49) scale(1.18)" fill="white" stroke="white" stroke-width="2"/>
+              <use href="#jx-star" transform="translate(70 30) scale(.56)" fill="#9dd42e"/>
+              <use href="#jx-star" transform="translate(309 152)" fill="white" stroke="white" stroke-width="2"/>
+              <use href="#jx-star" transform="translate(48 144) scale(.67)" fill="#99d432"/>
+            </g>
+          </svg>
+        </div>
+        <div class="details">
+          <h2 id="film" data-i="filmTitle">剪小叙</h2>
+          <p data-i="film">在线编辑解说稿，导出 SRT。<br>本地配音剪辑，生成 MP4。</p>
+          <div class="actions">
+            <a class="launch" href="https://film.quizwink.com/" aria-labelledby="film film-action" data-site="film"><span class="button-face"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></svg><span id="film-action" data-i="filmCTA">写解说</span></span></a>
+            <a class="code" href="https://github.com/taorobotics/jianxiaoxu" aria-labelledby="film film-code"><img src="github.svg" width="19" height="19" alt=""><span id="film-code" data-i="source">源码</span></a>
           </div>
         </div>
       </article>

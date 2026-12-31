@@ -1,0 +1,12 @@
+/* The web and README illustrations share the same snip and voice waveform. */
+@media (prefers-reduced-motion:no-preference){
+  .animated :is(.jx-low,.jx-mid,.jx-high){transform-origin:141px 89px;animation:jx-voice 1.26s ease-in-out infinite}
+  .animated .jx-mid{animation-delay:-.45s}
+  .animated .jx-high{animation-delay:-.85s}
+  .animated .jx-upper{animation:jx-cut 5s ease-in-out infinite}
+  .animated .jx-lower{animation:jx-cut 5s ease-in-out infinite;--snip:11deg}
+  .animated .jx-shine{transform-origin:199px 52px;animation:jx-pop 5s ease-in-out infinite}
+  @keyframes jx-voice{0%,100%{transform:none}34%{transform:scaleY(.58)}68%{transform:scaleY(1.12)}}
+  @keyframes jx-cut{0%,16%,34%,100%{transform:none}23%,25%{transform:rotate(var(--snip,-11deg))}}
+  @keyframes jx-pop{0%,21%,36%,100%{transform:none}26%{transform:scale(1.17)}}
+}
