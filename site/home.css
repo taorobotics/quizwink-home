@@ -6,19 +6,19 @@
 }
 @font-face{
   font-family:"Noto Sans SC";
-  src:url("fonts/noto-sans-sc.woff2?v=6") format("woff2");
+  src:url("fonts/noto-sans-sc.woff2?v=7") format("woff2");
   font-weight:100 900;
   font-display:swap;
 }
 @font-face{
   font-family:"Noto Sans TC";
-  src:url("fonts/noto-sans-tc.woff2?v=6") format("woff2");
+  src:url("fonts/noto-sans-tc.woff2?v=7") format("woff2");
   font-weight:100 900;
   font-display:swap;
 }
 @font-face{
   font-family:"Noto Sans JP";
-  src:url("fonts/noto-sans-jp.woff2?v=6") format("woff2");
+  src:url("fonts/noto-sans-jp.woff2?v=7") format("woff2");
   font-weight:100 900;
   font-display:swap;
 }
@@ -122,7 +122,8 @@ h1 span{display:inline-block;paint-order:stroke fill}
 .rays{left:calc(100% + .25em);top:-9%;width:clamp(32px,3.1vw,48px);filter:drop-shadow(0 2px 0 white)}
 .intro p{margin:17px auto 0;max-width:94%;color:#2c5277;font-size:clamp(15px,1.25vw,18px);font-weight:530;letter-spacing:.025em;text-wrap:balance}
 /* Illustrated project links */
-.projects,.partners{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--gutter)}
+.projects,.partners{display:grid;gap:var(--gutter)}
+.projects{grid-template-columns:repeat(7,minmax(0,1fr))}
 article{
   --accent:#1767dc; --on:#fff; --glow:#1963d83d;
   position:relative;isolation:isolate;display:flex;flex-direction:column;
@@ -139,6 +140,8 @@ article::before{
 .slides .scene{background:linear-gradient(130deg,#fff0dd,#ffbabb)}
 .classroom{--accent:#2858dd;--glow:#2858dd40}
 .classroom .scene{background:linear-gradient(145deg,#e3f5ff,#9fbaff)}
+.muse{--accent:#105fd6;--glow:#1579e83d}
+.muse .scene{background:linear-gradient(140deg,#93daff,#dfeeff 54%,#ffcfab)}
 .hongbao{--accent:#c82e32;--glow:#df282a47}
 .hongbao .scene{background:linear-gradient(140deg,#fff0e0,#ffc0a0)}
 .scene{position:relative;overflow:hidden;border-radius:20px 20px 12px 12px;aspect-ratio:1.88;isolation:isolate;pointer-events:none}
@@ -192,36 +195,32 @@ aside h2::after{scale:-1 1}
 .pitch-art{position:absolute;right:0;width:45%;height:93%;overflow:visible;pointer-events:none}
 footer{padding:30px 0 25px;text-align:center;font-size:13px;color:#5d748c;font-weight:560}
 
-@media (min-width:1440px){
-  .details{padding-inline:clamp(10px,calc(3vw - 33px),16px)}
-  .details h2,:lang(zh) .edu h2{font-size:clamp(20px,1.39vw,25px)}
-  .details p{font-size:clamp(13.5px,.9vw,15px)}
+/* Fit seven in one row on wide screens. On laptops center three below four. */
+@media (min-width:1680px), (min-width:980px) and (max-width:1259px){
+  .details{padding-inline:clamp(10px,calc(1.8vw - 20px),14px)}
+  .details h2,:lang(zh) .edu h2{font-size:clamp(20px,1.2vw,22px)}
+  .details p{font-size:clamp(13.5px,.78vw,14px)}
+  .code,.launch{font-size:13px}
   .button-face{padding-inline:10px;gap:5px}
   .code{padding-inline:6px;gap:4px}
-  .code:lang(zh){padding-inline:10px;gap:6px}
   .actions{gap:4px}
-}
-@media (min-width:1440px) and (max-width:1759px){
-  :root{--width:94%;--gutter:16px}
-  .code,.launch{font-size:13px}
-}
-@media (min-width:1440px) and (max-width:1659px){
-  .code,.code:lang(zh){padding-inline:3px}
-  .button-face{padding-inline:8px}
   :is(:lang(en),:lang(ja)) .button-face svg{display:none}
-}
-@media (min-width:1440px) and (max-width:1800px){
+  :is(:lang(en),:lang(ja)) .code{padding-inline:4px}
   :lang(zh) .cad p{white-space:normal}
   :lang(zh) .cad p br{display:none}
 }
-/* Six tools fit into full rows at every breakpoint. */
-@media (min-width:980px) and (max-width:1439px){
-  :root{--width:min(1120px,94%)}
-  .projects{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (min-width:980px) and (max-width:1679px){
+  :root{--width:min(1390px,94%)}
+  .projects{grid-template-columns:repeat(8,minmax(0,1fr))}
+  .projects article{grid-column:span 2}
+  .projects article:nth-child(5){grid-column:2 / span 2}
 }
 @media (min-width:665px) and (max-width:979px){
-  :root{--width:min(878px,92%);--gutter:20px}
   .projects{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .projects .muse{grid-column:1/-1;flex-direction:row}
+  .muse .scene{width:calc(50% - var(--gutter) / 2 - 5px);border-radius:20px 12px 12px 20px}
+  .muse .details{justify-content:center;padding-inline-start:calc(var(--gutter) + 14px)}
+  .muse .actions{margin-top:0}
 }
 @media (max-width:979px){
   :root{--width:min(878px,94%);--gutter:16px}

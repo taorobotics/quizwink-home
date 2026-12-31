@@ -1,0 +1,9 @@
+/* Shared by the inline homepage drawing and the four README cards. */
+@media (prefers-reduced-motion:no-preference){
+  .animated .mg-clap{transform-origin:12px 0;animation:mg-slate 6s ease-in-out infinite}
+  .animated .mg-sun{animation:mg-light 9s ease-in-out infinite}
+  .animated .mg-glints{animation:mg-shimmer 3s ease-in-out infinite}
+  @keyframes mg-slate{0%,16%,24%,100%{transform:none}10%,11%{transform:rotate(11deg)}20%{transform:rotate(1deg)}}
+  @keyframes mg-light{50%{transform:translateY(4px)}}
+  @keyframes mg-shimmer{50%{opacity:.4}}
+}

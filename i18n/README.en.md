@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://quizwink.com/?lang=en"><img src="../.github/readme/en/cover.svg" width="1200" alt="Quizwink · Six open-source tools for textbooks, SVG icons, floor plans, whiteboards, slides and red packet covers"></a>
+  <a href="https://quizwink.com/?lang=en"><img src="../.github/readme/en/cover.svg" width="1200" alt="Quizwink · Seven open-source tools for textbooks, icons, floor plans, whiteboards, slides, red packet covers and video prompts"></a>
 </p>
 
 <p align="center">
@@ -9,26 +9,22 @@
   <a href="README.ja.md">日本語</a>
 </p>
 
-<p align="center">Quizwink brings together six open-source tools. Browse textbooks, find SVG icons, draw floor plans, teach with a whiteboard, make slides and design red packet covers.</p>
+<p align="center">Quizwink brings together seven open-source tools. Browse textbooks, find SVG icons, draw floor plans, teach with a whiteboard, make slides, design red packet covers or find video prompts in Muse Gallery.</p>
 
 <p align="center">
-  <a href="https://edu.quizwink.com/"><img src="../.github/readme/en/books.svg" width="32%" alt="Textbook Shelf · Browse Chinese textbooks for grades 1–9, explore interactive diagrams and play vocabulary duels"></a>
-  <a href="https://svg.quizwink.com/?lang=en"><img src="../.github/readme/en/picker.svg" width="32%" alt="SVG Picker · Find logos and interface icons, copy SVG code or download a collection"></a>
-  <a href="https://cad.quizwink.com/?lang=en"><img src="../.github/readme/en/cad.svg" width="32%" alt="Lino CAD · Describe a floor plan in Chinese, preview it in 3D and export an editable DXF drawing"></a>
+  <a href="https://edu.quizwink.com/"><img src="../.github/readme/en/books.svg" width="24%" alt="Textbook Shelf · Browse Chinese textbooks for grades 1–9, explore interactive diagrams and play vocabulary duels"></a><a href="https://svg.quizwink.com/?lang=en"><img src="../.github/readme/en/picker.svg" width="24%" alt="SVG Picker · Find logos and interface icons, copy SVG code or download a collection"></a><a href="https://cad.quizwink.com/?lang=en"><img src="../.github/readme/en/cad.svg" width="24%" alt="Lino CAD · Describe a floor plan in Chinese, preview it in 3D and export an editable DXF drawing"></a><a href="https://class.quizwink.com/?lang=en"><img src="../.github/readme/en/class.svg" width="24%" alt="Lino Class · Open the classroom whiteboard to demonstrate the Pythagorean theorem or select notes to generate practice questions with AI"></a>
   <br>
-  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/en/books-source.svg" width="16%" alt="Textbook Shelf · Source"></a><a href="https://edu.quizwink.com/?lang=en#skill"><img src="../.github/readme/books-skills.svg" width="16%" alt="Textbook Shelf · Get Skill"></a>
-  <a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/en/picker-source.svg" width="16%" alt="SVG Picker · Source"></a><a href="https://svg.quizwink.com/?lang=en#skill"><img src="../.github/readme/picker-skills.svg" width="16%" alt="SVG Picker · Get Skill"></a>
-  <a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/en/cad-source.svg" width="16%" alt="Lino CAD · Source"></a><a href="https://cad.quizwink.com/?lang=en#skill"><img src="../.github/readme/cad-skills.svg" width="16%" alt="Lino CAD · Get Skill"></a>
+  <a href="https://github.com/taorobotics/AI_Education"><img src="../.github/readme/en/books-source.svg" width="12%" alt="Textbook Shelf · Source"></a><a href="https://edu.quizwink.com/?lang=en#skill"><img src="../.github/readme/books-skills.svg" width="12%" alt="Textbook Shelf · Get Skill"></a><a href="https://github.com/taorobotics/svg-picker"><img src="../.github/readme/en/picker-source.svg" width="12%" alt="SVG Picker · Source"></a><a href="https://svg.quizwink.com/?lang=en#skill"><img src="../.github/readme/picker-skills.svg" width="12%" alt="SVG Picker · Get Skill"></a><a href="https://github.com/taorobotics/lino-cad"><img src="../.github/readme/en/cad-source.svg" width="12%" alt="Lino CAD · Source"></a><a href="https://cad.quizwink.com/?lang=en#skill"><img src="../.github/readme/cad-skills.svg" width="12%" alt="Lino CAD · Get Skill"></a><a href="https://github.com/taorobotics/lino-class"><img src="../.github/readme/en/class-source.svg" width="12%" alt="Lino Class · Source"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.en.md"><img src="../.github/readme/en/class-guide.svg" width="12%" alt="Lino Class · Teacher’s guide"></a>
 </p>
 
 <p align="center">
-  <a href="https://class.quizwink.com/?lang=en"><img src="../.github/readme/en/class.svg" width="32%" alt="Lino Class · Open the classroom whiteboard to demonstrate the Pythagorean theorem or select notes to generate practice questions with AI"></a>
   <a href="https://slides.quizwink.com/?lang=en"><img src="../.github/readme/en/slides.svg" width="32%" alt="Lino Slides · Turn outlines or Markdown into editable PowerPoint slides and interactive web presentations"></a>
   <a href="https://hongbao.quizwink.com/?lang=en"><img src="../.github/readme/en/hongbao.svg" width="32%" alt="Suijian · Design red packet covers and greeting cards with your own artwork"></a>
+  <a href="https://muse.quizwink.com/?lang=en"><img src="../.github/readme/en/muse.svg" width="32%" alt="Muse Gallery · Find Muse Video 2 prompts, visit the original videos and copy templates"></a>
   <br>
-  <a href="https://github.com/taorobotics/lino-class"><img src="../.github/readme/en/class-source.svg" width="16%" alt="Lino Class · Source"></a><a href="https://github.com/taorobotics/lino-class/blob/main/docs/GUIDE.en.md"><img src="../.github/readme/en/class-guide.svg" width="16%" alt="Lino Class · Teacher’s guide"></a>
   <a href="https://github.com/taorobotics/lino-slides"><img src="../.github/readme/en/slides-source.svg" width="16%" alt="Lino Slides · Source"></a><a href="https://slides.quizwink.com/?lang=en#skill"><img src="../.github/readme/slides-skills.svg" width="16%" alt="Lino Slides · Get Skill"></a>
   <a href="https://github.com/taorobotics/hongbao-studio"><img src="../.github/readme/en/hongbao-source.svg" width="16%" alt="Suijian · Source"></a><a href="https://hongbao.quizwink.com/?lang=en#skill"><img src="../.github/readme/hongbao-skills.svg" width="16%" alt="Suijian · Get Skill"></a>
+  <a href="https://github.com/taorobotics/muse-prompts"><img src="../.github/readme/en/muse-source.svg" width="16%" alt="Muse Gallery · Source"></a><a href="https://muse.quizwink.com/?lang=en#skill"><img src="../.github/readme/muse-skills.svg" width="16%" alt="Muse Gallery · Get Skill"></a>
 </p>
 
 <p align="center"><strong>Lino Class</strong> works in English, Japanese, Simplified Chinese and Traditional Chinese. Drag a vertex to explore the Pythagorean theorem. Review the questions, then present them or print a worksheet. <a href="https://github.com/taorobotics/lino-class/blob/main/docs/demo.en.gif">Watch the demo</a></p>
@@ -106,6 +102,18 @@ and report the names of the three templates.
 Give me one prompt to try if the test passes. If anything fails, explain why.
 ```
 
+### Muse Gallery · Video prompts
+
+```text
+Install the muse-prompts Skill for this AI assistant.
+https://github.com/taorobotics/muse-prompts/tree/main/skills/muse-prompts
+Read SKILL.md first. Install the full directory using the method supported
+by this environment. Preserve existing local edits.
+Search the offline catalog for “rain”. Return one Muse Gallery template
+and the link to the original video.
+Give me one prompt to try if the test passes. If anything fails, explain why.
+```
+
 ## <img src="../.github/readme/section-2.svg" alt="02" width="66" align="absmiddle"> Development
 
 **Preview the site** Open [site/index.html](../site/index.html) directly or run this command from the repository root and visit the [local preview](http://127.0.0.1:8080/).
@@ -114,7 +122,7 @@ Give me one prompt to try if the test passes. If anything fails, explain why.
 python -m http.server 8080 --bind 127.0.0.1 --directory site
 ```
 
-**Update the artwork** Edit the homepage illustration layers in [index.html](../site/index.html) and the animations in [motion.css](../site/motion.css). The homepage and README share [class-motion.css](../site/class-motion.css) for Lino Class, [slides-motion.css](../site/slides-motion.css) for Lino Slides and [hongbao-motion.css](../site/hongbao-motion.css) for Suijian. Run these commands with Python 3.10 or later to rebuild the README artwork in all four languages.
+**Update the artwork** Edit the homepage illustration layers in [index.html](../site/index.html) and the animations in [motion.css](../site/motion.css). The homepage and README share [class-motion.css](../site/class-motion.css) for Lino Class, [slides-motion.css](../site/slides-motion.css) for Lino Slides, [hongbao-motion.css](../site/hongbao-motion.css) for Suijian and [muse-motion.css](../site/muse-motion.css) for Muse Gallery. Run these commands with Python 3.10 or later to rebuild the README artwork in all four languages.
 
 ```sh
 python -m pip install "fonttools[woff]"
@@ -128,7 +136,7 @@ python tools/subset_fonts.py /path/to/fonts
 python tools/readme_art.py
 ```
 
-> On pushes to `main`, [GitHub Actions](../.github/workflows/pages.yml) publishes only `site/`. Animations start automatically and respect the system’s reduced motion setting. Links to all six tools and their source code remain available with JavaScript disabled. The Suijian editor requires JavaScript.
+> On pushes to `main`, [GitHub Actions](../.github/workflows/pages.yml) publishes only `site/`. Animations start automatically and respect the system’s reduced motion setting. Links to all seven tools and their source code remain available with JavaScript disabled. The Suijian editor requires JavaScript.
 
 ## <img src="../.github/readme/section-3.svg" alt="03" width="66" align="absmiddle"> Licensing
 
